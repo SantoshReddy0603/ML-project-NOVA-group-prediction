@@ -1,0 +1,17 @@
+{
+  "n_features": 2569,
+  "by_group": {
+    "N": 21,
+    "A": 311,
+    "I": 1587,
+    "C": 456,
+    "M": 194
+  },
+  "fit_seconds": 60.7,
+  "test_transform_seconds": 9.1,
+  "rows": {
+    "train": 239997,
+    "test": 60003
+  },
+  "nnz_per_row_test": 146.5
+}

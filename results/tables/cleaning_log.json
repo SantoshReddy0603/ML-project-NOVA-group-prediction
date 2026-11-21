@@ -1,0 +1,26 @@
+{
+  "raw_rows": 1116015,
+  "after_code_dedup": 1115994,
+  "salt_filled_from_sodium": 1,
+  "invalid_fat_100g": 4754,
+  "invalid_saturated_fat_100g": 676,
+  "invalid_carbohydrates_100g": 10650,
+  "invalid_sugars_100g": 5169,
+  "invalid_fiber_100g": 316,
+  "invalid_proteins_100g": 975,
+  "invalid_salt_100g": 806,
+  "invalid_energy_kcal": 11939,
+  "sat_fat_gt_fat": 936,
+  "sugars_gt_carbs": 1563,
+  "macro_sum_gt_105": 19619,
+  "near_duplicates_dropped": 25902,
+  "rows": 1090092,
+  "groups": 917143,
+  "class_counts": {
+    "1": 126036,
+    "2": 63946,
+    "3": 198088,
+    "4": 702022
+  },
+  "seconds": 175.4
+}

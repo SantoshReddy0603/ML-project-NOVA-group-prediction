@@ -1,0 +1,1798 @@
+tag,n,p4,with_marker,relation
+en:emulsifier,70856,1.0,1.0,OFF marker
+en:whey,67645,1.0,1.0,OFF marker
+en:maltodextrin,65891,1.0,0.99993929368199,OFF marker
+en:glucose-syrup,64597,1.0,1.0,OFF marker
+en:artificial-flavouring,56963,1.0,0.9999824447448343,co-occurs with a marker
+en:glucose-fructose-syrup,45511,1.0,1.0,co-occurs with a marker
+en:milk-proteins,44503,1.0,0.9999775296047457,OFF marker
+en:gluten,34410,1.0,0.9999418773612322,OFF marker
+en:natural-and-artificial-flavouring,33114,1.0,1.0,co-occurs with a marker
+en:thickener,32899,1.0,1.0,OFF marker
+en:lactose,31605,1.0,0.9999367188735959,OFF marker
+en:wheat-gluten,28898,1.0,0.9999307910582047,co-occurs with a marker
+en:vanilla-flavouring,26500,1.0,1.0,co-occurs with a marker
+en:whey-powder,25453,1.0,1.0,co-occurs with a marker
+en:high-fructose-corn-syrup,23878,1.0,1.0,OFF marker
+en:invert-sugar,22433,1.0,1.0,OFF marker
+en:natural-vanilla-flavouring,21735,1.0,1.0,co-occurs with a marker
+en:invert-sugar-syrup,14045,1.0,1.0,co-occurs with a marker
+en:whey-protein,13954,1.0,0.9999283359610147,co-occurs with a marker
+en:gelling-agent,12564,1.0,1.0,OFF marker
+en:e481,9641,1.0,0.9998962763198839,co-occurs with a marker
+en:flavour-enhancer,9064,1.0,1.0,OFF marker
+en:smoke-flavouring,8539,1.0,1.0,co-occurs with a marker
+en:humectant,8162,1.0,1.0,OFF marker
+en:e476,7541,1.0,1.0,co-occurs with a marker
+en:e435,6403,1.0,0.9996876464157426,co-occurs with a marker
+en:glazing-agent,6374,1.0,1.0,OFF marker
+en:e433,5879,1.0,0.999659806089471,co-occurs with a marker
+en:hydrogenated-oil,5262,1.0,1.0,OFF marker
+en:e461,5255,1.0,1.0,co-occurs with a marker
+en:hydrogenated-vegetable-oil,4947,1.0,0.9997978572872448,co-occurs with a marker
+en:sweet-whey,4780,1.0,1.0,co-occurs with a marker
+en:e132,4536,1.0,1.0,co-occurs with a marker
+en:fruit-juice-concentrate,4512,1.0,1.0,OFF marker
+en:natural-colours,4507,1.0,1.0,co-occurs with a marker
+en:natural-smoke-flavouring,4478,1.0,1.0,co-occurs with a marker
+en:e160,4384,1.0,1.0,co-occurs with a marker
+en:oat-fibre,4094,1.0,1.0,co-occurs with a marker
+en:milk-protein-concentrate,3977,1.0,1.0,co-occurs with a marker
+en:whey-protein-isolate,3897,1.0,1.0,co-occurs with a marker
+en:natural-lemon-flavouring,3794,1.0,1.0,co-occurs with a marker
+en:e445,3750,1.0,1.0,co-occurs with a marker
+en:corn-maltodextrin,3677,1.0,1.0,co-occurs with a marker
+en:e904,3474,1.0,1.0,co-occurs with a marker
+en:sweet-whey-powder,3387,1.0,1.0,co-occurs with a marker
+en:natural-orange-flavouring,3181,1.0,1.0,co-occurs with a marker
+en:fruit-juice-from-concentrate,3115,1.0,1.0,co-occurs with a marker
+en:e475,3075,1.0,1.0,co-occurs with a marker
+en:lactose-and-milk-proteins,2975,1.0,1.0,co-occurs with a marker
+en:firming-agent,2878,1.0,1.0,OFF marker
+en:dehydrated-glucose-syrup,2625,1.0,1.0,co-occurs with a marker
+en:e161b,2543,1.0,1.0,co-occurs with a marker
+en:grape-sugar,2535,1.0,1.0,co-occurs with a marker
+en:whey-product,2521,1.0,1.0,OFF marker
+en:e635,2383,1.0,1.0,co-occurs with a marker
+en:e965ii,2281,1.0,1.0,co-occurs with a marker
+en:milk-protein-isolate,2021,1.0,1.0,co-occurs with a marker
+en:hydrogenated-fat,2016,1.0,1.0,OFF marker
+en:e472b,1914,1.0,1.0,co-occurs with a marker
+en:e953,1860,1.0,1.0,co-occurs with a marker
+en:e420ii,1745,1.0,1.0,co-occurs with a marker
+en:hydrogenated-palm-oil,1743,1.0,1.0,co-occurs with a marker
+fr:denree-alimentaire-colorante,1716,1.0,1.0,co-occurs with a marker
+en:strawberry-flavouring,1687,1.0,1.0,co-occurs with a marker
+en:e153,1649,1.0,1.0,co-occurs with a marker
+en:hydrogenated-vegetable-fat,1612,1.0,1.0,co-occurs with a marker
+en:e1422,1581,1.0,1.0,co-occurs with a marker
+en:bulking-agent,1570,1.0,1.0,OFF marker
+en:butter-natural-flavouring,1515,1.0,1.0,co-occurs with a marker
+en:e492,1499,1.0,1.0,co-occurs with a marker
+en:whey-permeate,1478,1.0,1.0,co-occurs with a marker
+en:glucose-fructose,1425,1.0,1.0,co-occurs with a marker
+en:wheat-dextrose,1400,1.0,1.0,co-occurs with a marker
+en:corn-dextrose,1386,1.0,1.0,co-occurs with a marker
+en:e442,1336,1.0,1.0,co-occurs with a marker
+en:golden-syrup,1321,1.0,1.0,co-occurs with a marker
+en:artificial,1315,1.0,1.0,co-occurs with a marker
+en:nature-identical-flavouring,1287,1.0,1.0,co-occurs with a marker
+en:chicken-flavouring,1272,1.0,1.0,co-occurs with a marker
+en:natural-pepper-flavouring,1236,1.0,1.0,co-occurs with a marker
+en:mint-flavouring,1224,1.0,1.0,co-occurs with a marker
+en:e473,1222,1.0,1.0,co-occurs with a marker
+en:e407a,1192,1.0,1.0,co-occurs with a marker
+en:e477,1156,1.0,1.0,co-occurs with a marker
+en:e160e,1120,1.0,1.0,co-occurs with a marker
+en:wheat-glucose-syrup,1097,1.0,1.0,co-occurs with a marker
+en:sweetened-condensed-skimmed-milk,1088,1.0,1.0,co-occurs with a marker
+en:lemon-flavouring,1087,1.0,1.0,co-occurs with a marker
+en:natural-mint-flavouring,1081,1.0,1.0,co-occurs with a marker
+en:e1104,1065,1.0,1.0,co-occurs with a marker
+en:emulgator,1038,1.0,1.0,co-occurs with a marker
+en:e470b,1027,1.0,1.0,co-occurs with a marker
+en:natural-strawberry-flavouring,1026,1.0,1.0,co-occurs with a marker
+en:tapioca-maltodextrin,1016,1.0,1.0,co-occurs with a marker
+en:natural-raspberry-flavouring,999,1.0,1.0,co-occurs with a marker
+en:made-from-corn,993,1.0,1.0,co-occurs with a marker
+en:butter-flavouring,935,1.0,1.0,co-occurs with a marker
+en:e131,920,1.0,0.9989130434782608,co-occurs with a marker
+en:potato-maltodextrin,919,1.0,1.0,co-occurs with a marker
+en:e641,891,1.0,1.0,co-occurs with a marker
+en:e640,889,1.0,0.9988751406074241,co-occurs with a marker
+en:e472c,882,1.0,1.0,co-occurs with a marker
+en:e122,861,1.0,0.9988385598141696,co-occurs with a marker
+en:vegetable-mono-and-diglycerides,840,1.0,1.0,co-occurs with a marker
+en:e150c,836,1.0,1.0,co-occurs with a marker
+en:casein,827,1.0,1.0,OFF marker
+en:natural-garlic-flavouring,807,1.0,1.0,co-occurs with a marker
+en:onion-flavouring,802,1.0,1.0,co-occurs with a marker
+en:caffeine-flavour,789,1.0,1.0,co-occurs with a marker
+en:natural-milk-flavouring,777,1.0,1.0,co-occurs with a marker
+en:concentrated-whey-protein,760,1.0,1.0,OFF marker
+en:ethoxylated-mono-and-diglycerides,754,1.0,1.0,co-occurs with a marker
+en:coconut-flavouring,751,1.0,1.0,co-occurs with a marker
+en:orange-extract,742,1.0,1.0,co-occurs with a marker
+en:modified-rice-starch,734,1.0,1.0,OFF marker
+en:soy-preparation,733,1.0,1.0,OFF marker
+en:stabilisator,730,1.0,1.0,co-occurs with a marker
+en:e640i,730,1.0,0.9986301369863013,co-occurs with a marker
+en:xanthan-gum-and-guar-gum,729,1.0,1.0,co-occurs with a marker
+en:natural-caramel-flavouring,714,1.0,1.0,co-occurs with a marker
+en:milk-flavouring,691,1.0,1.0,co-occurs with a marker
+en:zucker,691,1.0,1.0,co-occurs with a marker
+en:e444,689,1.0,1.0,co-occurs with a marker
+en:with-other-natural-flavouring,687,1.0,1.0,co-occurs with a marker
+en:soy-milk,686,1.0,1.0,co-occurs with a marker
+en:corn-glucose-syrup,686,1.0,1.0,co-occurs with a marker
+en:oligosaccharides,658,1.0,1.0,co-occurs with a marker
+en:natural-lime-flavouring,655,1.0,1.0,co-occurs with a marker
+en:natural-apple-flavouring,655,1.0,1.0,co-occurs with a marker
+en:e472a,652,1.0,1.0,co-occurs with a marker
+en:e124,632,1.0,1.0,co-occurs with a marker
+en:rapsolje,625,1.0,1.0,co-occurs with a marker
+en:citrus-flavouring,623,1.0,1.0,co-occurs with a marker
+en:476,613,1.0,1.0,co-occurs with a marker
+en:bourbon-vanilla-natural-flavouring,611,1.0,1.0,co-occurs with a marker
+en:1442,602,1.0,1.0,co-occurs with a marker
+en:e355,592,1.0,1.0,co-occurs with a marker
+en:malt-flavouring,587,1.0,1.0,co-occurs with a marker
+en:krydder,585,1.0,1.0,co-occurs with a marker
+en:cane-invert-syrup,577,1.0,1.0,co-occurs with a marker
+en:soy-fiber,574,1.0,1.0,co-occurs with a marker
+en:hydrolysed-proteins,574,1.0,0.9947735191637631,OFF marker
+en:reduced-lactose-whey,568,1.0,1.0,co-occurs with a marker
+en:natural-citrus-flavouring,567,1.0,1.0,co-occurs with a marker
+en:celery-flavouring,561,1.0,1.0,co-occurs with a marker
+en:cheese-flavouring,558,1.0,1.0,co-occurs with a marker
+en:partially-inverted-sugar-syrup,547,1.0,1.0,co-occurs with a marker
+en:white-mineral-oil,545,1.0,1.0,co-occurs with a marker
+en:mechanically-separated-meat,543,1.0,1.0,OFF marker
+fr:aroma,531,1.0,0.943502824858757,not a marker
+en:glukosesirup,529,1.0,1.0,co-occurs with a marker
+en:isomalto-oligosaccharide,524,1.0,1.0,co-occurs with a marker
+en:anti-foaming-agent,509,1.0,1.0,OFF marker
+en:e443,506,1.0,1.0,co-occurs with a marker
+en:natural-coconut-flavouring,506,1.0,1.0,co-occurs with a marker
+en:l-carnitine-l-tartrate,505,1.0,1.0,co-occurs with a marker
+en:e1450,500,1.0,1.0,co-occurs with a marker
+en:natural-flavouring,251900,0.9999960301707027,0.9999801508535133,co-occurs with a marker
+en:glucose,197664,0.9999848227294803,0.9999645863687875,OFF marker
+en:colour,103105,0.9999806022986276,0.9999806022986276,OFF marker
+en:dextrose,99155,0.9999798295597802,0.9999697443396702,OFF marker
+en:monosaccharide,217041,0.9999769628779815,0.9999677480291742,co-occurs with a marker
+en:flavouring,398196,0.9999673527609519,0.9998945243046138,OFF marker
+en:sweetener,20933,0.999952228538671,0.999808914154684,OFF marker
+en:e410,21800,0.9999082568807339,0.9998165137614679,co-occurs with a marker
+en:fructose,58894,0.9998981220497843,0.9999490610248922,OFF marker
+en:e133,24077,0.9998753997591062,0.9992523985546372,co-occurs with a marker
+en:e903,15123,0.9998677511075845,0.9998677511075845,co-occurs with a marker
+en:e471,59283,0.9998481858205557,0.9998313175783952,co-occurs with a marker
+en:e129,27064,0.9998152527342595,0.9997413538279634,co-occurs with a marker
+en:wheat-fiber,4134,0.9997581035316885,1.0,co-occurs with a marker
+en:e171,11385,0.9997364953886693,0.999385155906895,co-occurs with a marker
+en:e464,3044,0.9996714848883048,0.9990144546649146,co-occurs with a marker
+en:e450i,20783,0.9996631862579993,0.9996150700091421,co-occurs with a marker
+en:e418,5912,0.9996617050067659,0.9996617050067659,co-occurs with a marker
+en:e452vi,2875,0.9996521739130435,0.9996521739130435,co-occurs with a marker
+en:modified-corn-starch,44887,0.999643549357275,1.0,co-occurs with a marker
+en:corn-fiber,2771,0.9996391194514616,1.0,co-occurs with a marker
+en:modified-starch,100283,0.9995911570256175,1.0,OFF marker
+en:gum-base,2434,0.9995891536565324,0.9995891536565324,co-occurs with a marker
+en:e110,17946,0.9995542182101861,0.9993313273152792,co-occurs with a marker
+en:soluble-corn-fiber,2231,0.9995517705064993,1.0,co-occurs with a marker
+en:monk-fruit-extract,2213,0.9995481247175779,1.0,co-occurs with a marker
+en:confectioner-s-glaze,4350,0.9995402298850574,0.9997701149425288,co-occurs with a marker
+en:cellulose-gel,2065,0.9995157384987894,0.9995157384987894,co-occurs with a marker
+en:e901,4123,0.9995149163230658,0.9992723744845986,co-occurs with a marker
+en:e162,3734,0.9994643813604713,0.9994643813604713,co-occurs with a marker
+en:modified-potato-starch,7283,0.9994507757792118,1.0,co-occurs with a marker
+en:e401,8868,0.9994361750112765,0.9994361750112765,co-occurs with a marker
+en:e452,12194,0.9994259471871412,0.999261932097753,co-occurs with a marker
+en:e1442,1732,0.9994226327944573,0.9994226327944573,co-occurs with a marker
+en:modified-tapioca-starch,5125,0.9994146341463415,1.0,co-occurs with a marker
+en:e950,19874,0.9993961960350206,0.9994465130321022,co-occurs with a marker
+en:e955,27892,0.9993905062383479,0.9992112433672737,co-occurs with a marker
+en:e450,44064,0.9993872549019608,0.9994099491648512,co-occurs with a marker
+en:fructose-syrup,1574,0.9993646759847522,1.0,co-occurs with a marker
+en:e420,18722,0.9993590428373037,0.9972225189616494,co-occurs with a marker
+en:e421,1505,0.9993355481727575,0.998671096345515,co-occurs with a marker
+en:e451,10526,0.9993349800494015,0.999239977199316,co-occurs with a marker
+en:e127,5876,0.9993192648059904,0.9991490810074881,co-occurs with a marker
+en:e1400,8629,0.9993046702978329,0.9991887820141384,co-occurs with a marker
+en:e491,2840,0.9992957746478873,0.9996478873239436,co-occurs with a marker
+en:sukker,1403,0.9992872416250891,0.9992872416250891,co-occurs with a marker
+en:e627,9775,0.9992838874680307,0.9992838874680307,co-occurs with a marker
+en:e631,10920,0.9992673992673993,0.9993589743589744,co-occurs with a marker
+en:modified-wheat-starch,1356,0.9992625368731564,1.0,co-occurs with a marker
+en:e150a,32632,0.9992338808531502,0.9992338808531502,co-occurs with a marker
+en:e140,1284,0.9992211838006231,0.9992211838006231,co-occurs with a marker
+en:e422,26615,0.99921097125681,0.9966560210407664,co-occurs with a marker
+en:e407,41172,0.9991741960555718,0.999149907704265,co-occurs with a marker
+en:471,1209,0.9991728701406121,0.9991728701406121,co-occurs with a marker
+en:e150d,6019,0.9991692972254528,0.9991692972254528,co-occurs with a marker
+en:potato-fiber,1200,0.9991666666666666,1.0,co-occurs with a marker
+en:e141,2397,0.999165623696287,1.0,co-occurs with a marker
+en:chicory-fibre,3589,0.9991641125661744,1.0,co-occurs with a marker
+en:tapioca-dextrin,2342,0.9991460290350128,0.9991460290350128,co-occurs with a marker
+en:e466,19559,0.9991308349097602,0.9990285801932615,co-occurs with a marker
+en:fructooligosaccharide,1137,0.9991204925241864,0.9973614775725593,co-occurs with a marker
+en:vanillin-flavour,1109,0.9990982867448152,0.9990982867448152,co-occurs with a marker
+en:pea-fiber,2136,0.9990636704119851,1.0,co-occurs with a marker
+en:e951,9239,0.9990258686004979,0.9990258686004979,co-occurs with a marker
+en:e405,1011,0.9990108803165183,0.9990108803165183,co-occurs with a marker
+en:e417,1948,0.9989733059548255,0.9989733059548255,co-occurs with a marker
+en:vegetable-fiber,34851,0.9989670310751485,0.9999426128375083,co-occurs with a marker
+en:vegetable-glycerin,1893,0.9989434759640782,0.9984152139461173,co-occurs with a marker
+en:450,906,0.9988962472406181,0.9988962472406181,co-occurs with a marker
+en:e100,13516,0.9988902042024268,0.9988902042024268,co-occurs with a marker
+en:e965,7487,0.9987979163884065,0.9987979163884065,co-occurs with a marker
+en:e472e,9126,0.9987946526408065,0.9987946526408065,co-occurs with a marker
+en:e415,72019,0.9987781002235521,0.9980560685374693,co-occurs with a marker
+en:e460i,2379,0.9987389659520807,0.9987389659520807,co-occurs with a marker
+en:e621,22076,0.9987316542851966,0.9987316542851966,co-occurs with a marker
+en:e140i,785,0.9987261146496815,0.9987261146496815,co-occurs with a marker
+en:e452i,3849,0.9987009612886464,0.998181345804105,co-occurs with a marker
+en:e102,26548,0.9986816332680428,0.9982672894379991,co-occurs with a marker
+en:inulin,7508,0.9986680873734683,0.9996004262120405,co-occurs with a marker
+en:e414,23751,0.9986105848174813,0.9986105848174813,co-occurs with a marker
+en:bamboo-fibre,1398,0.9985693848354793,1.0,co-occurs with a marker
+en:acacia-fibre,694,0.9985590778097982,1.0,co-occurs with a marker
+en:e931,694,0.9985590778097982,0.9985590778097982,co-occurs with a marker
+en:e428,24416,0.9985255570117956,0.9984846002621232,co-occurs with a marker
+en:451,640,0.9984375,0.9984375,co-occurs with a marker
+en:a-milk-derivative,1277,0.9984338292873923,0.9984338292873923,co-occurs with a marker
+en:apple-fiber,635,0.9984251968503937,1.0,co-occurs with a marker
+en:e900,1260,0.9984126984126984,0.973015873015873,not a marker
+en:fruit-and-plant-concentrates,627,0.9984051036682615,0.9984051036682615,co-occurs with a marker
+en:yogurt-coating,626,0.9984025559105432,1.0,co-occurs with a marker
+en:331,619,0.9983844911147012,0.9983844911147012,co-occurs with a marker
+en:e412,58635,0.9983798072823399,0.9983798072823399,co-occurs with a marker
+en:e1414,552,0.9981884057971014,0.9981884057971014,co-occurs with a marker
+en:e900a,1103,0.9981867633726201,0.9691749773345422,not a marker
+en:e451i,1636,0.9981662591687042,0.9975550122249389,co-occurs with a marker
+en:322,543,0.998158379373849,0.998158379373849,co-occurs with a marker
+en:e120,10350,0.9980676328502416,0.9980676328502416,co-occurs with a marker
+en:milk-chocolate-chips,510,0.9980392156862745,0.9980392156862745,co-occurs with a marker
+en:e450iii,2380,0.9978991596638656,0.9983193277310924,co-occurs with a marker
+en:e905a,938,0.997867803837953,0.9946695095948828,not a marker
+en:calcium-caseinate,1788,0.9977628635346756,0.9977628635346756,co-occurs with a marker
+en:chromium-chloride,1292,0.9976780185758514,0.9976780185758514,co-occurs with a marker
+en:e325,5531,0.9976496112818658,0.9972880130175376,co-occurs with a marker
+en:vann,1254,0.9976076555023924,0.9976076555023924,co-occurs with a marker
+en:e172,1571,0.9974538510502864,0.9980903882877148,co-occurs with a marker
+en:e905,1158,0.9974093264248705,0.9913644214162349,not a marker
+en:sodium-molybdate,1446,0.9972337482710927,0.9972337482710927,co-occurs with a marker
+en:e141ii,693,0.9971139971139971,1.0,co-occurs with a marker
+en:citrus-fibre,3366,0.9970291146761735,1.0,co-occurs with a marker
+en:konserveringsmiddel,667,0.9970014992503748,0.9970014992503748,co-occurs with a marker
+en:beef-gelatin,2595,0.9969171483622351,0.9969171483622351,co-occurs with a marker
+en:phylloquinone,1619,0.9969116738727609,0.9969116738727609,co-occurs with a marker
+en:e340i,970,0.9969072164948454,0.9969072164948454,co-occurs with a marker
+en:lait,631,0.9968304278922345,0.9968304278922345,co-occurs with a marker
+en:e968,4342,0.9967756794104099,0.9967756794104099,co-occurs with a marker
+en:1422,589,0.9966044142614601,0.99830220713073,co-occurs with a marker
+en:animal-protein,46252,0.9964974487589726,0.9964542073856266,co-occurs with a marker
+en:hydrolysed-pea-protein,567,0.9964726631393298,0.9964726631393298,co-occurs with a marker
+en:e440a,37324,0.996436609152288,0.996436609152288,co-occurs with a marker
+en:sodium-caseinate,6684,0.9964093357271095,0.9964093357271095,co-occurs with a marker
+th:สีธรรมชาติ,551,0.9963702359346642,0.9963702359346642,co-occurs with a marker
+en:sucre,2172,0.996316758747698,0.996316758747698,co-occurs with a marker
+en:soya-lecithin,97551,0.9962788695144078,0.9962788695144078,co-occurs with a marker
+en:sprinkles,534,0.9962546816479401,0.99812734082397,co-occurs with a marker
+en:e326,6620,0.9962235649546828,0.9962235649546828,co-occurs with a marker
+en:fd,528,0.9962121212121212,0.990530303030303,not a marker
+en:carnitine,1571,0.9961807765754297,0.9942711648631445,not a marker
+en:calcium-stearoyl-lactylate,508,0.9960629921259843,0.9960629921259843,co-occurs with a marker
+en:e1200,3786,0.9960380348652932,0.9963021658742737,co-occurs with a marker
+en:e160b,22961,0.9960367579809242,0.9959932058708244,co-occurs with a marker
+en:caseinate,8383,0.995944172730526,0.995944172730526,co-occurs with a marker
+en:palm-kernel-fat,2165,0.9958429561200923,0.9958429561200923,co-occurs with a marker
+en:412,711,0.9957805907172996,0.9957805907172996,co-occurs with a marker
+en:e322,142935,0.9956133907020673,0.9956063945149893,co-occurs with a marker
+en:40,909,0.9955995599559956,0.9966996699669967,co-occurs with a marker
+en:e406,5961,0.9954705586311021,0.9956383157188391,co-occurs with a marker
+en:e954,2190,0.9954337899543378,0.9926940639269406,not a marker
+en:e212,3011,0.9953503819329127,0.9953503819329127,co-occurs with a marker
+en:medium-chain-triglycerides,1075,0.9953488372093023,0.9953488372093023,co-occurs with a marker
+en:monoglycerides,5337,0.995315720442196,0.995315720442196,co-occurs with a marker
+en:e1103,2128,0.9953007518796992,0.9957706766917294,co-occurs with a marker
+en:l-carnitine,1060,0.9952830188679245,0.9933962264150943,not a marker
+en:e350,837,0.995221027479092,0.995221027479092,co-occurs with a marker
+en:e343i,1035,0.9951690821256038,0.9951690821256038,co-occurs with a marker
+en:fiber,37495,0.9950660088011735,0.9999466595546073,OFF marker
+en:e322i,122811,0.9950411608080709,0.9950330182149807,co-occurs with a marker
+en:e343,1204,0.9950166112956811,0.9950166112956811,co-occurs with a marker
+en:copper-gluconate,982,0.994908350305499,0.9959266802443992,co-occurs with a marker
+th:วัตถุปรุงแต่งรสอาหาร,578,0.9948096885813149,0.9948096885813149,not a marker
+en:parfum,765,0.9947712418300654,0.9294117647058824,not a marker
+en:palm-kernel-oil-and-fat,22911,0.9946750469206931,0.9950242241717953,co-occurs with a marker
+en:palm-kernel-oil,20848,0.9946277820414429,0.9950115118956255,co-occurs with a marker
+en:creaming-powder,558,0.9946236559139785,0.9946236559139785,not a marker
+en:pork-gelatin,2408,0.9946013289036545,0.9946013289036545,not a marker
+en:e160c,27338,0.9944765527836711,0.9945497110249469,not a marker
+en:fractionated-palm-kernel-oil,1067,0.9943767572633552,0.9953139643861293,co-occurs with a marker
+en:guarana-seed-extract,533,0.9943714821763602,0.9943714821763602,not a marker
+en:415,885,0.9943502824858758,0.9943502824858758,not a marker
+en:e572,2104,0.9942965779467681,0.9938212927756654,not a marker
+en:acide-citrique,524,0.9942748091603053,0.9942748091603053,not a marker
+en:confectioners-glaze,1037,0.9942140790742526,0.9951783992285439,co-occurs with a marker
+en:e952,1880,0.9941489361702127,0.9941489361702127,not a marker
+fr:milk,508,0.9940944881889764,0.9940944881889764,not a marker
+en:hydrogenated-palm-kernel-oil,2632,0.993920972644377,0.993920972644377,not a marker
+en:e290,6488,0.9938347718865598,0.9935265104808878,not a marker
+en:hydrolysed-corn-protein,2580,0.993798449612403,0.993798449612403,not a marker
+en:e930,802,0.9937655860349127,0.9937655860349127,not a marker
+en:e553,917,0.9934569247546347,0.9869138495092693,not a marker
+en:manganese-sulfate,2275,0.9934065934065934,0.9938461538461538,not a marker
+en:hydrolyzed-corn,586,0.9931740614334471,0.9948805460750854,not a marker
+en:distilled-monoglycerides,1150,0.9930434782608696,0.9930434782608696,not a marker
+en:sweetened-condensed-milk,5022,0.9930306650736759,0.9930306650736759,not a marker
+en:e967,2863,0.9930143206426825,0.988822913028292,not a marker
+fr:sugar,1271,0.992918961447679,0.992918961447679,not a marker
+en:e553b,838,0.9928400954653938,0.9856801909307876,not a marker
+en:hydrolyzed-corn-gluten,549,0.9927140255009107,0.9927140255009107,not a marker
+en:potato-protein,811,0.9926017262638718,0.9938347718865598,not a marker
+en:e520,540,0.9925925925925926,0.9925925925925926,not a marker
+en:rapeseed-lecithin,1742,0.9925373134328358,0.9925373134328358,not a marker
+en:marshmallow,936,0.9925213675213675,0.9925213675213675,not a marker
+en:melted-cheese,1048,0.9923664122137404,0.9923664122137404,not a marker
+en:plant-concentrate,1031,0.9922405431619786,0.9922405431619786,not a marker
+en:taurine,3898,0.9920472036942022,0.9899948691636736,not a marker
+en:e460,11370,0.9919964819700967,0.9919085312225154,not a marker
+en:sodium-selenite,2364,0.9919627749576988,0.9885786802030457,not a marker
+en:phenoxyethanol,617,0.9918962722852512,0.9773095623987034,not a marker
+en:ice-cream,1097,0.99179580674567,0.99179580674567,not a marker
+en:fragrance,973,0.9917780061664954,0.9331963001027749,not a marker
+en:e160a,30117,0.9916990404090713,0.991732244247435,not a marker
+en:beta-carotene-dye,1545,0.9915857605177993,0.9915857605177993,not a marker
+en:molybdenum,1649,0.9915100060642814,0.9915100060642814,not a marker
+en:e460ii,3524,0.9914869466515324,0.9914869466515324,not a marker
+en:corn-syrup-solids,9881,0.9913976318186418,0.991701244813278,not a marker
+en:ingredientes,579,0.9913644214162349,0.9844559585492227,not a marker
+en:inositol,2315,0.9909287257019438,0.9913606911447084,not a marker
+en:e960,8599,0.9906965926270497,0.9906965926270497,not a marker
+en:kernel,642,0.9906542056074766,0.9906542056074766,not a marker
+en:autolyzed-yeast-extract,3934,0.9905948144382308,0.9905948144382308,not a marker
+en:corn-protein,738,0.9905149051490515,0.9905149051490515,not a marker
+th:วัตถุเจือปนอาหาร,816,0.9901960784313726,0.9901960784313726,not a marker
+en:torula-yeast,2646,0.9901738473167044,0.9901738473167044,not a marker
+en:preserves-freshness,609,0.9901477832512315,0.9901477832512315,not a marker
+en:e519,1887,0.9899311075781664,0.9872813990461049,not a marker
+en:palm-and-palm-kernel-oil,991,0.9899091826437941,0.9899091826437941,not a marker
+en:cultured-nonfat-milk,693,0.98989898989899,0.98989898989899,not a marker
+en:hydrogenated-coconut-oil,1084,0.9898523985239852,0.9907749077490775,not a marker
+en:caffeine,7344,0.9897875816993464,0.9899237472766884,not a marker
+en:sunflower-lecithin,22241,0.9896587383660806,0.9897037003731847,not a marker
+en:e570,1231,0.9894394800974817,0.9829406986190089,not a marker
+en:dl-alpha-tocopheryl-acetate,1697,0.9893930465527401,0.9893930465527401,not a marker
+en:chromium,2154,0.989322191272052,0.989322191272052,not a marker
+en:buttermilk-solids,1023,0.989247311827957,0.9902248289345064,not a marker
+en:vegetable-oil-blend,649,0.9892141756548536,0.9892141756548536,not a marker
+en:sel,1835,0.989100817438692,0.989100817438692,not a marker
+en:almondmilk,540,0.9888888888888889,0.9888888888888889,not a marker
+ja:増粘多糖類,530,0.9886792452830189,0.9886792452830189,not a marker
+en:cocoa-processed-with-alkali,6331,0.9886273890380667,0.9887853419680935,not a marker
+en:eau,1645,0.9884498480243161,0.9805471124620061,not a marker
+en:chocolate-coating,1628,0.9883292383292384,0.9883292383292384,not a marker
+en:spirulina-concentrate,2296,0.9882404181184669,0.9882404181184669,not a marker
+en:e332ii,6760,0.9881656804733728,0.9881656804733728,not a marker
+en:allulose,586,0.9880546075085325,0.9880546075085325,not a marker
+en:surimi,665,0.98796992481203,0.98796992481203,not a marker
+en:processed-with-alkali,1140,0.987719298245614,0.987719298245614,not a marker
+en:wheat-protein-isolate,727,0.9876203576341128,1.0,co-occurs with a marker
+en:e163,8875,0.9876056338028169,0.9876056338028169,not a marker
+en:menthol,1024,0.9873046875,0.9658203125,not a marker
+en:cultured-whey,629,0.9872813990461049,0.9888712241653418,not a marker
+en:e160ai,16568,0.9872646064703042,0.9873249637856109,not a marker
+en:d-biotin,702,0.9871794871794872,0.9871794871794872,not a marker
+en:pepperoni,1166,0.9871355060034306,0.9871355060034306,not a marker
+en:citrus-pectin,698,0.9871060171919771,0.9871060171919771,not a marker
+en:liquorice-extract,997,0.9869608826479438,0.9869608826479438,not a marker
+fr:salt,1222,0.9869067103109657,0.9869067103109657,not a marker
+fr:water,1295,0.9868725868725868,0.9467181467181467,not a marker
+en:d-calcium-pantothenate,1057,0.9867549668874173,0.9877010406811731,not a marker
+en:choline-chloride,828,0.9867149758454107,0.9867149758454107,not a marker
+en:e332,7783,0.9865090582037774,0.9865090582037774,not a marker
+en:guar,730,0.9863013698630136,0.9863013698630136,not a marker
+en:e517,1677,0.9862850327966607,0.9862850327966607,not a marker
+en:hydrolysed-vegetable-protein,9326,0.9859532489813425,0.9863821574093931,not a marker
+en:e510,918,0.985838779956427,0.9836601307189542,not a marker
+en:yeast-nutrients,629,0.985691573926868,0.985691573926868,not a marker
+en:manganese,3347,0.9856587989244099,0.9838661487899611,not a marker
+en:soy-protein-isolate,6970,0.9856527977044476,0.9862266857962697,not a marker
+en:hydrolysed-soy-protein,3921,0.9854628921193573,0.9852078551389951,not a marker
+en:interesterified-soybean-oil,770,0.9844155844155844,0.9844155844155844,not a marker
+en:alum,705,0.9843971631205674,0.9843971631205674,not a marker
+en:sugar-syrup,17618,0.9843342036553525,0.9843342036553525,not a marker
+en:condensed-milk,2775,0.9841441441441442,0.9841441441441442,not a marker
+en:sodium-selenate,691,0.984081041968162,0.984081041968162,not a marker
+en:prebiotics,1193,0.9840737636211232,0.9823973176865046,not a marker
+en:i,555,0.9837837837837838,0.9837837837837838,not a marker
+en:glaze,851,0.9835487661574618,0.9835487661574618,not a marker
+en:e338,6831,0.9834577660664617,0.9837505489679402,not a marker
+en:candied-orange-peel,1024,0.9833984375,0.9833984375,not a marker
+en:exhausted-ground-vanilla-pod,656,0.9832317073170732,0.9832317073170732,not a marker
+en:strawberry-juice-from-concentrate,651,0.9831029185867896,0.9831029185867896,not a marker
+en:psyllium,2862,0.982879105520615,0.983927323549965,not a marker
+en:vitamin-k,3131,0.9824337272436922,0.9824337272436922,not a marker
+en:vitamin-and-mineral-blend,852,0.9823943661971831,0.9823943661971831,not a marker
+en:e297,4581,0.9823182711198428,0.9823182711198428,not a marker
+en:salami,1575,0.9822222222222222,0.9822222222222222,not a marker
+en:autolyzed-yeast,662,0.9818731117824774,0.9818731117824774,not a marker
+en:cooked-ham,1531,0.9817112998040496,0.9823644676681907,not a marker
+en:cream-cheese,3059,0.9816933638443935,0.9816933638443935,not a marker
+en:to-retard-spoilage,600,0.9816666666666667,0.9816666666666667,not a marker
+en:exhausted-vanilla-pod,980,0.9816326530612245,0.9816326530612245,not a marker
+en:vitamin-e-acetate,867,0.9815455594002307,0.9815455594002307,not a marker
+en:fractionated-palm-oil,810,0.9814814814814815,0.9814814814814815,not a marker
+en:e327,4667,0.9811442039854296,0.9811442039854296,not a marker
+en:concentrated-black-carrot,634,0.9810725552050473,0.9810725552050473,not a marker
+en:6,1523,0.9809586342744583,0.9816152330925805,not a marker
+en:e304i,1680,0.9809523809523809,0.9803571428571428,not a marker
+en:e341ii,2141,0.9808500700607193,0.9808500700607193,not a marker
+en:textured-plant-protein,1250,0.9808,0.9808,not a marker
+en:buttermilk-powder,830,0.980722891566265,0.980722891566265,not a marker
+en:e296,22002,0.9806381238069266,0.9809562767021179,not a marker
+en:e530,2771,0.9805124503789245,0.980873330927463,not a marker
+en:elderberry-extract,513,0.9805068226120858,0.9805068226120858,not a marker
+en:fd-c-red-no,512,0.98046875,0.98046875,not a marker
+en:copper,1783,0.9803701626472238,0.9775659001682557,not a marker
+en:inc,951,0.9800210304942166,0.9800210304942166,not a marker
+en:vegetable-gum,600,0.98,0.9816666666666667,not a marker
+en:e340,9857,0.9798113016130668,0.9798113016130668,not a marker
+en:bht-for-freshness,543,0.9797421731123389,0.9834254143646409,not a marker
+en:vegetable-pigment,3685,0.9796472184531886,0.9796472184531886,not a marker
+en:chicken-base,536,0.9794776119402985,0.9794776119402985,not a marker
+en:cellulase,730,0.9794520547945206,0.9794520547945206,not a marker
+en:safflower-concentrate,1459,0.9794379712131597,0.9794379712131597,not a marker
+en:e262ii,6636,0.9793550331525015,0.9805605786618445,not a marker
+en:calcium-d-pantothenate,1644,0.9793187347931873,0.9793187347931873,not a marker
+en:selenium,3711,0.9792508757747238,0.9765561843168957,not a marker
+en:fruit-concentrate,2117,0.9792158715162966,0.9792158715162966,not a marker
+en:e440,5236,0.9789915966386554,0.9789915966386554,not a marker
+en:praline,658,0.9787234042553191,0.9787234042553191,not a marker
+en:e960a,1361,0.9786921381337252,0.9786921381337252,not a marker
+en:e340ii,5060,0.9786561264822135,0.9786561264822135,not a marker
+en:hydrolyzed-collagen,842,0.9786223277909739,0.9774346793349169,not a marker
+en:e1101,981,0.9785932721712538,0.9836901121304791,not a marker
+en:vegetable-oil-shortening,700,0.9785714285714285,0.9785714285714285,not a marker
+en:e927a,789,0.9784537389100126,0.9784537389100126,not a marker
+en:graham-flour,969,0.978328173374613,0.978328173374613,not a marker
+en:corn-syrup,67583,0.9782193746948197,0.978589290206117,not a marker
+en:e261,1734,0.9780853517877739,0.9780853517877739,not a marker
+en:e541,6071,0.9779278537308516,0.9784220062592653,not a marker
+en:yogurt-powder,1708,0.977751756440281,0.9789227166276346,not a marker
+en:retinyl-acetate,1482,0.9777327935222672,0.9770580296896086,not a marker
+en:palm,15612,0.9776454009736101,0.977901614142967,not a marker
+en:carrot-concentrate,3080,0.9775974025974026,0.9775974025974026,not a marker
+en:molasses-powder,533,0.9774859287054409,0.9774859287054409,not a marker
+en:white-chocolate,4263,0.9774806474313863,0.9774806474313863,not a marker
+en:calcium-disodium-edta-added-to-protect-flavor,568,0.977112676056338,0.977112676056338,not a marker
+en:contains 2% and less of,695,0.9769784172661871,0.9769784172661871,not a marker
+en:e490,3685,0.9766621438263229,0.9679782903663501,not a marker
+en:cheese-powder,1488,0.9764784946236559,0.9764784946236559,not a marker
+en:hydrogenated-cottonseed-oil,926,0.9762419006479481,0.9762419006479481,not a marker
+en:protein-blend,1430,0.9762237762237762,0.9769230769230769,not a marker
+en:shea-butter,7127,0.9760067349515925,0.9744633085449699,not a marker
+en:e321,6882,0.975879104911363,0.973263586166812,not a marker
+en:sugar-coating,1436,0.9756267409470752,0.9756267409470752,not a marker
+en:vanillin,8668,0.9755422242731887,0.9760036917397323,not a marker
+en:natural,691,0.975397973950796,0.975397973950796,not a marker
+en:zinc-gluconate,1097,0.97538742023701,0.9744758432087511,not a marker
+fr:plasma-de-porc,523,0.9751434034416826,0.9751434034416826,not a marker
+en:sodium-citrate,24221,0.97473266999711,0.9746088105363114,not a marker
+en:choline,946,0.9746300211416491,0.9746300211416491,not a marker
+en:e331iii,3100,0.974516129032258,0.9748387096774194,not a marker
+en:stabiliser,40144,0.9744918294141092,0.9745416500597848,not a marker
+en:strawberry-juice-concentrate,1842,0.9744842562432139,0.9744842562432139,not a marker
+en:fruit-pectin,6147,0.9744590857328779,0.9744590857328779,not a marker
+en:preparation,4808,0.9744176372712147,0.9744176372712147,not a marker
+en:e927,850,0.9741176470588235,0.9705882352941176,not a marker
+en:choline-bitartrate,767,0.9739243807040417,0.9739243807040417,not a marker
+en:e310,1057,0.9735099337748344,0.978240302743614,not a marker
+en:partially-hydrogenated-soybean-oil,2921,0.9732968161588497,0.9746662102019856,not a marker
+en:acacia,822,0.9732360097323601,0.9732360097323601,not a marker
+en:e304,2690,0.9732342007434944,0.9728624535315985,not a marker
+en:500,1040,0.9730769230769231,0.9730769230769231,not a marker
+en:sal-tree,1070,0.9728971962616823,0.9728971962616823,not a marker
+en:black-carrot-juice,1844,0.972885032537961,0.972885032537961,not a marker
+en:hydrogenated-soy-oil,1585,0.9728706624605679,0.9722397476340694,not a marker
+en:enriched-macaroni-product,662,0.972809667673716,0.972809667673716,not a marker
+en:e281,3300,0.9724242424242424,0.9727272727272728,not a marker
+en:rebaudioside-a,533,0.9718574108818011,0.9699812382739212,not a marker
+en:semi-sweet-chocolate,1747,0.9713795077275329,0.9713795077275329,not a marker
+en:black-carrot,3843,0.9713765287535779,0.9713765287535779,not a marker
+en:green-tea-extract,1781,0.9713644020213363,0.9708029197080292,not a marker
+en:e320,4398,0.9713506139154161,0.9740791268758526,not a marker
+en:e263,941,0.971307120085016,0.973432518597237,not a marker
+en:protein,86539,0.9712961786015554,0.9757681507759507,not a marker
+en:cocoa-powder-processed-with-alkali,1281,0.9711163153786104,0.9711163153786104,not a marker
+en:turmeric-oleoresin,582,0.9707903780068728,0.9725085910652921,not a marker
+en:white-wine-extract,547,0.9707495429616088,0.9707495429616088,not a marker
+en:calcium-pantothenate,3056,0.9705497382198953,0.9708769633507853,not a marker
+en:cake,712,0.9705056179775281,0.9705056179775281,not a marker
+en:e339iii,1311,0.9702517162471396,0.969488939740656,not a marker
+en:pork-protein,874,0.9702517162471396,0.9691075514874142,not a marker
+en:annatto-extract-color,571,0.9702276707530648,0.9702276707530648,not a marker
+en:chicken-breast-with-rib-meat,998,0.969939879759519,0.9719438877755511,not a marker
+en:e333,3866,0.9697361614071391,0.9697361614071391,not a marker
+en:fd-c-yellow-no,521,0.9692898272552783,0.9692898272552783,not a marker
+en:e331,18491,0.969228273213996,0.9694445946676762,not a marker
+en:powdered-egg-white,2567,0.9692247760031165,0.971172574990261,not a marker
+en:milk-chocolate,14833,0.9691229016382391,0.9691229016382391,not a marker
+en:smoked-lardoons,735,0.9687074829931973,0.9687074829931973,not a marker
+en:milkfat,33703,0.9686378067234371,0.9686971486217845,not a marker
+en:e307,1591,0.9685732243871779,0.9685732243871779,not a marker
+en:e551,13548,0.9683348095659876,0.9661942722173015,not a marker
+en:modified-palm-oil,1286,0.9681181959564541,0.9681181959564541,not a marker
+en:soy-protein,22087,0.9679902204916919,0.9702087200615747,not a marker
+en:e341i,15313,0.9679357408737674,0.9685234767844315,not a marker
+en:aromatic-caramel,530,0.9679245283018868,0.9679245283018868,not a marker
+en:fish-meat,653,0.9678407350689127,0.9678407350689127,not a marker
+en:fat-reduced-cocoa,16283,0.9675735429589142,0.9676963704477062,not a marker
+en:pretzels,801,0.9675405742821473,0.968789013732834,not a marker
+en:e552,1654,0.9673518742442564,0.966142684401451,not a marker
+en:cheese-sauce,671,0.9672131147540983,0.9672131147540983,not a marker
+en:biscuit,2102,0.967174119885823,0.967174119885823,not a marker
+en:pork-bone,547,0.9670932358318098,0.9670932358318098,not a marker
+en:zinc-sulfate,2853,0.9670522257273045,0.966701717490361,not a marker
+en:cocoa-solids,2350,0.9668085106382979,0.9668085106382979,not a marker
+en:margarine,9022,0.9667479494568831,0.9673021502992685,not a marker
+en:concentrated-black-carrot-juice,835,0.9664670658682635,0.9664670658682635,not a marker
+en:cultured-skim-milk,652,0.9662576687116564,0.9662576687116564,not a marker
+en:dv,592,0.9662162162162162,0.9695945945945946,not a marker
+en:e339ii,6152,0.9661898569570871,0.9663524057217165,not a marker
+en:condensed-skimmed-milk,559,0.9660107334525939,0.9660107334525939,not a marker
+en:thiamin-hydrochloride,3557,0.9659825695811076,0.9668259769468653,not a marker
+en:buttermilk,13856,0.9658631639722863,0.9660796766743649,not a marker
+en:cyanocobalamin,6285,0.9657915672235481,0.9657915672235481,not a marker
+en:e341,31135,0.9656977677854505,0.9660831861249398,not a marker
+en:calcium-stearate,1096,0.9653284671532847,0.9653284671532847,not a marker
+en:fat-reduced-cocoa-powder,18974,0.9653209655317804,0.9655317803309792,not a marker
+en:e508,12939,0.9652214236030605,0.9649122807017544,not a marker
+en:contains-2-and-less-of-each-of-the-following,2953,0.9651202167287504,0.9657974940738232,not a marker
+en:e262,17158,0.9649726075300151,0.9660799626996154,not a marker
+en:xylanase,539,0.9647495361781077,0.9647495361781077,not a marker
+en:refined-palm-oil,560,0.9642857142857143,0.9642857142857143,not a marker
+en:ingredients,4152,0.9641136801541426,0.963150289017341,not a marker
+en:vegetable-margarine,1353,0.9637841832963784,0.9660014781966001,not a marker
+en:mixed-cheese,767,0.9634941329856584,0.9634941329856584,not a marker
+en:black-tea-extract,732,0.9631147540983607,0.9631147540983607,not a marker
+en:milk-minerals,1300,0.963076923076923,0.9638461538461538,not a marker
+en:stevia-extract,1532,0.9627937336814621,0.9627937336814621,not a marker
+en:e319,4519,0.9626023456516929,0.9630449214427971,not a marker
+en:e262i,3301,0.9624356255680097,0.9630415025749772,not a marker
+en:trehalose,783,0.9616858237547893,0.9642401021711366,not a marker
+en:e150,11029,0.9616465681385439,0.9612838879318161,not a marker
+en:caramel-syrup,4455,0.9616161616161616,0.9618406285072951,not a marker
+en:non-hydrogenated-vegetable-fats,546,0.9615384615384616,0.9633699633699634,not a marker
+en:butterfat,19789,0.9614937591591288,0.9615442922835918,not a marker
+en:peanut-flour,2129,0.9614842649131048,0.9614842649131048,not a marker
+en:oligofructose,2169,0.9612724757952974,0.9686491470723836,not a marker
+en:yellow-corn-flour,3584,0.9612165178571429,0.9614955357142857,not a marker
+en:chicken-fat,5529,0.9611141255199855,0.9609332609875203,not a marker
+en:evaporated-milk,718,0.9610027855153204,0.9610027855153204,not a marker
+en:crisp-rice,923,0.9609967497291441,0.9609967497291441,not a marker
+en:sodium,29236,0.9609385688876727,0.9605281160213436,not a marker
+en:biotin,7404,0.9601566720691518,0.9600216099405726,not a marker
+en:elderberry-juice-concentrate,1199,0.9599666388657214,0.9608006672226855,not a marker
+en:pea-protein-isolate,1149,0.9599651871192341,0.9599651871192341,not a marker
+en:tea-extract,624,0.9599358974358975,0.9599358974358975,not a marker
+en:whole-powdered-egg,546,0.9597069597069597,0.9615384615384616,not a marker
+en:special-bread,1016,0.9596456692913385,0.9616141732283464,not a marker
+de:hühnerei-trockeneiweiß,592,0.9594594594594594,0.9594594594594594,not a marker
+en:pasteurized-milk-and-cream,1997,0.9594391587381071,0.9594391587381071,not a marker
+en:caramelised-sugar,3989,0.9593883178741539,0.9601403860616696,not a marker
+en:caramelised-sugar-syrup,3437,0.9592668024439919,0.9595577538551062,not a marker
+en:cocoa-paste-processed-with-alkali,513,0.9590643274853801,0.9590643274853801,not a marker
+en:shea-oil,634,0.9589905362776026,0.9589905362776026,not a marker
+en:carob-seed-flour,11174,0.9587435117236441,0.9599964202613209,not a marker
+en:5,726,0.9586776859504132,0.9586776859504132,not a marker
+en:e340iii,530,0.9584905660377359,0.9584905660377359,not a marker
+en:to-retain-freshness,694,0.9582132564841499,0.9582132564841499,not a marker
+en:strawberry-juice,2451,0.9579763361893104,0.9579763361893104,not a marker
+en:jam,545,0.9577981651376147,0.9577981651376147,not a marker
+en:e920,3385,0.957754800590842,0.957754800590842,not a marker
+en:whole-milk-powder,32491,0.9577421439783325,0.9578652549936906,not a marker
+en:soya-flour,13410,0.9577181208053691,0.9612229679343773,not a marker
+en:sucrose,6101,0.9573840354040322,0.9568923127356171,not a marker
+en:palm-fat,14075,0.9573712255772646,0.9577264653641208,not a marker
+en:nitrite-curing-salt,1102,0.957350272232305,0.957350272232305,not a marker
+en:sausage,702,0.9572649572649573,0.9586894586894587,not a marker
+en:wheat-starch,26109,0.9571412156727566,0.9586349534643226,not a marker
+en:milk-mineral-concentrate,776,0.9561855670103093,0.9561855670103093,not a marker
+en:grain-vinegar,1232,0.9561688311688312,0.9561688311688312,not a marker
+en:carob-bean,12592,0.9557655654383735,0.9571156289707751,not a marker
+en:processing-aid,628,0.9554140127388535,0.9554140127388535,not a marker
+en:yeast-extract,43354,0.9552521105319002,0.9562208792729622,not a marker
+en:ginseng,914,0.9551422319474836,0.9551422319474836,not a marker
+en:skimmed-milk-powder,56760,0.955091613812544,0.9553558844256519,not a marker
+en:e345,1018,0.9548133595284872,0.9548133595284872,not a marker
+en:liquid-sugar,1536,0.9537760416666666,0.9544270833333334,not a marker
+en:yeast-powder,843,0.9537366548042705,0.9549228944246738,not a marker
+en:fish-oil,777,0.9536679536679536,0.9510939510939511,not a marker
+en:emulsifying-salts,1944,0.9531893004115226,0.9531893004115226,not a marker
+en:milk-solids,1587,0.9527410207939508,0.9527410207939508,not a marker
+en:330,1772,0.9525959367945824,0.9531602708803611,not a marker
+en:contains-2-and-less,1147,0.9520488230165649,0.9520488230165649,not a marker
+en:plant-protein,44173,0.9518936907160482,0.9604509542027936,not a marker
+en:lactic-acid-starter-culture,2120,0.9518867924528301,0.9518867924528301,not a marker
+en:e200,12594,0.9518818484992854,0.9521994600603462,not a marker
+en:contains-less-than-2-of-the-following,2149,0.9516053978594695,0.952536063285249,not a marker
+en:e282,13836,0.9515755998843597,0.9520092512286789,not a marker
+en:beef-extract,1210,0.9512396694214876,0.9520661157024793,not a marker
+en:black-pepper-extract,820,0.9512195121951219,0.9524390243902439,not a marker
+en:pork-by-product,1639,0.9505796217205613,0.9505796217205613,not a marker
+en:contains-2-and-less-of,11768,0.9504588715159755,0.950713800135962,not a marker
+en:e339,24171,0.9503537296760581,0.9506433329196144,not a marker
+en:contains-less-than-2-of,5282,0.9502082544490723,0.9507762211283605,not a marker
+en:worcestershire-sauce,1986,0.9501510574018127,0.9501510574018127,not a marker
+en:pantothenic-acid,11698,0.9499914515301761,0.9501624209266541,not a marker
+en:contains-2-and-less-of-the-following,4097,0.9499633878447644,0.9582621430314865,not a marker
+en:beetroot-juice-concentrate,1453,0.9497591190640055,0.9497591190640055,not a marker
+en:phosphate,735,0.9496598639455782,0.9510204081632653,not a marker
+en:stevia,1388,0.9495677233429395,0.946685878962536,not a marker
+en:e525,1069,0.9494855004677268,0.9494855004677268,not a marker
+en:e504i,1503,0.9494344644045243,0.9500998003992016,not a marker
+en:e341iii,5635,0.9490683229813665,0.9494232475598935,not a marker
+en:potassium-iodide,4210,0.9484560570071259,0.9484560570071259,not a marker
+en:e503ii,10298,0.9481452709263934,0.9485336958632744,not a marker
+en:pork-stock,713,0.9481065918653576,0.9481065918653576,not a marker
+en:e554,741,0.9473684210526315,0.9473684210526315,not a marker
+en:milk-powder,85127,0.9472435302547958,0.9474667261855816,not a marker
+en:white-chicken-meat,549,0.9471766848816029,0.9471766848816029,not a marker
+en:palm-oil-and-fat,91822,0.9471695236435712,0.9479100869072771,not a marker
+en:peach-juice,717,0.9470013947001394,0.9470013947001394,not a marker
+en:cultured-pasteurized-grade-a-nonfat-milk,717,0.9470013947001394,0.9470013947001394,not a marker
+en:chocolate,48912,0.9469250899574746,0.9470273143604842,not a marker
+en:beef-fat,2352,0.9468537414965986,0.9472789115646258,not a marker
+en:palm-oil,79630,0.9467537360291347,0.947570011302273,not a marker
+en:hazelnut-praline,653,0.9464012251148545,0.9464012251148545,not a marker
+en:macaroni,577,0.9462738301559792,0.9462738301559792,not a marker
+en:american-cheese,704,0.9460227272727273,0.9460227272727273,not a marker
+en:less-than,1095,0.9452054794520548,0.9452054794520548,not a marker
+en:chocolate-chunk,6667,0.9451027448627569,0.9454027298635068,not a marker
+en:guarana-extract,692,0.9450867052023122,0.9450867052023122,not a marker
+en:raising-agent,36003,0.9448934810987973,0.945504541288226,not a marker
+en:e315,580,0.9448275862068966,0.9448275862068966,not a marker
+en:to-retain-moisture,906,0.9448123620309051,0.9448123620309051,not a marker
+en:e503,19329,0.9447462362253608,0.9449531791608464,not a marker
+en:e316,13879,0.9447366524965776,0.9448087037971036,not a marker
+en:wheat-protein,6219,0.9446856407782601,1.0,OFF marker
+en:amino-acids,1403,0.9436920883820384,0.9422665716322167,not a marker
+en:egg-yolk-powder,2077,0.9436687530091478,0.9436687530091478,not a marker
+en:coconut-fat,5092,0.9436370777690495,0.944815396700707,not a marker
+en:less-than-2-of-the-following,674,0.9436201780415431,0.9436201780415431,not a marker
+en:e500i,4442,0.9434939216569113,0.9434939216569113,not a marker
+en:peppermint-oil,1379,0.943437273386512,0.9427121102248006,not a marker
+en:apple-extract,1058,0.943289224952741,0.944234404536862,not a marker
+en:e504,1885,0.943236074270557,0.9437665782493369,not a marker
+en:1,1563,0.9430582213691618,0.9424184261036468,not a marker
+en:hazelnut-paste,3863,0.9430494434377427,0.9435671757701268,not a marker
+en:d-alpha-tocopheryl-acetate,1661,0.9428055388320289,0.9428055388320289,not a marker
+en:e500,88499,0.9423383315065706,0.9427790144521407,not a marker
+en:hot-sauce,1362,0.9419970631424376,0.9419970631424376,not a marker
+en:chicory-root,1422,0.9416315049226441,0.9409282700421941,not a marker
+en:poultry-skin,1130,0.9415929203539823,0.9415929203539823,not a marker
+en:pyridoxine-hydrochloride,11420,0.9415061295971979,0.9419439579684764,not a marker
+en:vegetable-concentrate,1136,0.9410211267605634,0.9410211267605634,not a marker
+en:ferric-diphosphate,1320,0.9409090909090909,0.9409090909090909,not a marker
+en:chocolate-powder,2009,0.9407665505226481,0.9407665505226481,not a marker
+en:s,976,0.9405737704918032,0.9405737704918032,not a marker
+en:lardon,1026,0.9405458089668616,0.9405458089668616,not a marker
+en:syrup,42728,0.9404839917618424,0.9408584534731324,not a marker
+en:brown-sugar-syrup,1820,0.9401098901098901,0.9401098901098901,not a marker
+en:l,742,0.9393530997304582,0.9393530997304582,not a marker
+en:iodine,4954,0.9390391602745256,0.9384335890189746,not a marker
+en:cocoa-paste,59210,0.9389461239655463,0.9390136801216011,not a marker
+en:corn-starch,106512,0.9389364578639027,0.9394997746732763,not a marker
+en:e211,26710,0.9388244103332085,0.938225383751404,not a marker
+en:lemon-puree,746,0.938337801608579,0.938337801608579,not a marker
+en:natural-sheep-casing,629,0.9379968203497615,0.9379968203497615,not a marker
+en:contains-less-than-2-of-salt,1217,0.9375513557929335,0.9383730484798686,not a marker
+en:chicken-broth,5500,0.9369090909090909,0.9369090909090909,not a marker
+en:vegetable-fat,60978,0.9367148807766735,0.9369444717767064,not a marker
+en:e202,59220,0.9362208713272543,0.9364066193853428,not a marker
+en:carbonated-water,15765,0.9361877576910879,0.9363146209958769,not a marker
+en:egg-powder,2614,0.9361132364192808,0.9368783473603672,not a marker
+en:tomato-powder,891,0.936026936026936,0.936026936026936,not a marker
+en:cocoa-powder,40494,0.9358917370474639,0.9366572825603793,not a marker
+en:pea-starch,1393,0.9353912419239052,0.9368269921033741,not a marker
+en:e500ii,61251,0.9350867740934842,0.935641867071558,not a marker
+en:vitamin-b12,21377,0.93478972727698,0.9349300650231557,not a marker
+en:brandy,796,0.9346733668341709,0.9346733668341709,not a marker
+en:berry-juice,1038,0.9344894026974951,0.9344894026974951,not a marker
+en:natural-vanilla-extract,2349,0.9344401873137506,0.9344401873137506,not a marker
+en:zinc,11869,0.9343668379812958,0.9339455724997894,not a marker
+en:ergocalciferol,2925,0.9343589743589743,0.9343589743589743,not a marker
+en:e210,821,0.9342265529841657,0.925700365408039,not a marker
+en:e334,4970,0.9340040241448692,0.9340040241448692,not a marker
+en:e1100,2141,0.9336758524054181,0.9341429238673518,not a marker
+en:cocoa-butter,76262,0.9331777294065197,0.9332432928588288,not a marker
+en:chicken-skin,793,0.9331651954602774,0.9331651954602774,not a marker
+en:vitamin-b6,23511,0.9328824805410233,0.9331376802347837,not a marker
+en:whole-fresh-eggs,803,0.9327521793275217,0.9327521793275217,not a marker
+en:muesli,907,0.9327453142227122,0.9349503858875413,not a marker
+en:liquid-whole-egg,1186,0.9325463743676222,0.9325463743676222,not a marker
+en:spirulina,5888,0.932235054347826,0.9324048913043478,not a marker
+en:icing-sugar,4345,0.9321058688147296,0.9327963176064442,not a marker
+en:boiled-egg,529,0.9319470699432892,0.9319470699432892,not a marker
+en:broad-bean-flour,1159,0.9318377911993098,0.9335634167385677,not a marker
+en:e503i,1085,0.9317972350230415,0.9317972350230415,not a marker
+en:poultry-broth,5821,0.9312832846589933,0.9312832846589933,not a marker
+en:starch,229181,0.930618157700682,0.931486467028244,not a marker
+en:spice-extract,14915,0.9306067717063359,0.9312772376801878,not a marker
+en:contains-2-and-less-of-salt,1484,0.9305929919137467,0.931266846361186,not a marker
+en:e170,23309,0.9305847526706422,0.9309708696211764,not a marker
+en:fruits-preparation,647,0.9304482225656878,0.9304482225656878,not a marker
+en:cocoa,122061,0.9303954580087006,0.9310099048836238,not a marker
+en:fat,56953,0.9303460748336347,0.9308377082857795,not a marker
+en:e425,1286,0.9300155520995335,0.9307931570762052,not a marker
+en:chicory,6441,0.9299798167986337,0.9301350721937587,not a marker
+en:vitamin-b8,863,0.929316338354577,0.929316338354577,not a marker
+en:waxy-maize-starch,891,0.9292929292929293,0.9292929292929293,not a marker
+en:pea-protein,10262,0.9290586630286494,0.9313973884233093,not a marker
+en:maida,761,0.9290407358738502,0.9290407358738502,not a marker
+en:202,698,0.9283667621776505,0.9283667621776505,not a marker
+en:vanilla-seeds,556,0.9280575539568345,0.9280575539568345,not a marker
+en:baking-powder,8026,0.9279840518315474,0.9289808123598305,not a marker
+en:egg-white,23091,0.9274176085920921,0.9291498852366723,not a marker
+en:flour-treatment-agent,9815,0.9272542027508915,0.9312277126846663,not a marker
+en:e306,11243,0.9272436182513564,0.9283998932669216,not a marker
+en:e170i,22205,0.9271785633866246,0.9275388426030173,not a marker
+en:natural-hickory-smoke-flavor,686,0.9271137026239067,0.9271137026239067,not a marker
+en:molasses,17673,0.927007299270073,0.9273468002037005,not a marker
+en:cultured-dextrose,1369,0.926953981008035,0.926953981008035,not a marker
+en:beetroot-powder,967,0.9265770423991727,0.9265770423991727,not a marker
+en:e385,8017,0.9262816514905825,0.9262816514905825,not a marker
+en:elderberry,3222,0.9261328367473619,0.9264432029795159,not a marker
+en:egg-yolk,25077,0.9260677114487379,0.9267855006579735,not a marker
+en:soya-oil,50180,0.925787166201674,0.9269629334396173,not a marker
+en:skimmed-milk,51068,0.9255502467298504,0.9257852275397509,not a marker
+en:curing-salt,1284,0.9252336448598131,0.9252336448598131,not a marker
+en:strawberry-powder,615,0.9252032520325203,0.9252032520325203,not a marker
+en:safflower,6455,0.9251742835011619,0.926568551510457,not a marker
+en:vitamin-e,14124,0.9247380345511187,0.9212687623902577,not a marker
+en:noodle,2855,0.9246935201401051,0.9250437828371278,not a marker
+en:bacon,6724,0.924301011302796,0.9245984533016062,not a marker
+en:ketchup,766,0.9242819843342036,0.9255874673629243,not a marker
+en:liquid-egg,832,0.9242788461538461,0.9242788461538461,not a marker
+en:blue-cheese,1750,0.924,0.924,not a marker
+en:herb-extract,1609,0.9235550031075201,0.9235550031075201,not a marker
+en:mushroom-extract,653,0.9234303215926493,0.9234303215926493,not a marker
+en:coating,24653,0.923214213280331,0.9246339187928447,not a marker
+en:cheddar,14340,0.9226638772663878,0.9229428172942817,not a marker
+en:chicken-protein,659,0.9226100151745068,0.9226100151745068,not a marker
+en:e521,1381,0.9225199131064447,0.9225199131064447,not a marker
+en:e516,10923,0.9220910006408496,0.9226403002838048,not a marker
+en:mayonnaise,3567,0.9220633585646202,0.9245864872441828,not a marker
+en:carrot-extract,1398,0.9213161659513591,0.9213161659513591,not a marker
+en:beef-broth,2380,0.9210084033613445,0.9222689075630253,not a marker
+fr:Ingrédients,592,0.9206081081081081,0.9206081081081081,not a marker
+en:tortilla,1132,0.9204946996466431,0.9204946996466431,not a marker
+en:anti-caking-agent,11670,0.9203941730934019,0.9203941730934019,not a marker
+en:guarana,1669,0.920311563810665,0.920311563810665,not a marker
+en:sheeps-casing,1228,0.9201954397394136,0.9201954397394136,not a marker
+en:casing,2492,0.9201444622792937,0.9201444622792937,not a marker
+en:mixed-condiments,1613,0.9200247985120893,0.9200247985120893,not a marker
+en:contains-less-than-2-of-each-of-the-following,1035,0.9198067632850242,0.9207729468599034,not a marker
+en:chicken-egg-yolk,1022,0.9197651663405088,0.9207436399217221,not a marker
+en:chick-egg-white-or-protein,608,0.9194078947368421,0.9194078947368421,not a marker
+en:elderberry-juice,1614,0.9188351920693928,0.919454770755886,not a marker
+en:aloe-vera,1021,0.9187071498530852,0.9020568070519099,not a marker
+fr:legume-deshydrate,538,0.9182156133828996,0.9200743494423792,not a marker
+en:to-preserve-freshness,3150,0.9180952380952381,0.9212698412698412,not a marker
+en:natural-extract,2568,0.9178348909657321,0.9178348909657321,not a marker
+en:yeast-extract-powder,983,0.9175991861648016,0.9175991861648016,not a marker
+en:pepper-extract,1099,0.9171974522292994,0.9171974522292994,not a marker
+en:less-than-2-of,4620,0.9170995670995671,0.917965367965368,not a marker
+en:pork-breast,1974,0.916919959473151,0.9174265450861195,not a marker
+en:coconut-oil,30967,0.9163625795201343,0.9164271644008137,not a marker
+en:non-hydrogenated-vegetable-oils,656,0.9161585365853658,0.9161585365853658,not a marker
+en:wasabi,785,0.9159235668789809,0.9159235668789809,not a marker
+en:radish,3875,0.9156129032258065,0.9166451612903226,not a marker
+en:oil,14176,0.9154204288939052,0.9142917607223476,not a marker
+en:tapioca-syrup,4265,0.9153575615474795,0.9160609613130128,not a marker
+en:zinc-oxide,4952,0.914983844911147,0.9153877221324718,not a marker
+en:potassium,1971,0.9147640791476408,0.9167935058346017,not a marker
+en:whole-rice-protein,524,0.9141221374045801,0.916030534351145,not a marker
+en:contains-less-than,582,0.9140893470790378,0.9140893470790378,not a marker
+en:carob-bean-locust-bean,765,0.9137254901960784,0.9137254901960784,not a marker
+en:sodium-chloride,3755,0.9131824234354194,0.9043941411451398,not a marker
+en:onion-powder,7682,0.9131736526946108,0.9134340015620932,not a marker
+de:hähnchenfleisch,621,0.9130434782608695,0.9130434782608695,not a marker
+en:sake,517,0.9129593810444874,0.9148936170212766,not a marker
+en:e301,23911,0.9123834218560495,0.912717995901468,not a marker
+en:free-range-egg-yolk,1367,0.9114850036576445,0.9114850036576445,not a marker
+en:tapioca,26968,0.9100044497181845,0.9111168792643133,not a marker
+en:reduced-iron,34526,0.9098939929328622,0.9109366853965127,not a marker
+en:sour-cream,5644,0.9098157335223246,0.9110559886605244,not a marker
+en:textured-soy-protein,1238,0.9095315024232633,0.9103392568659128,not a marker
+en:wafer,1305,0.9088122605363985,0.9088122605363985,not a marker
+en:vegetable-juice,9266,0.9088063889488452,0.9089143103820418,not a marker
+en:dark-chocolate,11584,0.9085808011049724,0.9085808011049724,not a marker
+en:chicken-egg-white,796,0.9082914572864321,0.9082914572864321,not a marker
+en:breast,2104,0.9082699619771863,0.908745247148289,not a marker
+en:e575,2605,0.9082533589251439,0.9074856046065259,not a marker
+en:collagen,4528,0.9076855123674912,0.907243816254417,not a marker
+en:fruit-extract,4626,0.9074794638996974,0.9059662775616083,not a marker
+en:fortified-wheat-flour,20845,0.907028064284001,0.9080355001199328,not a marker
+en:e501i,2090,0.9066985645933014,0.9066985645933014,not a marker
+en:magnesium,1816,0.9058370044052864,0.9069383259911894,not a marker
+en:blueberry-juice,817,0.9057527539779682,0.9057527539779682,not a marker
+nl:natuurazijn,615,0.9056910569105691,0.9056910569105691,not a marker
+en:beetroot-juice,3361,0.9056828324903302,0.9059803629872062,not a marker
+de:feine-milchschokolade,930,0.9053763440860215,0.9053763440860215,not a marker
+en:bread,4056,0.9050788954635108,0.9072978303747534,not a marker
+en:romano-cheese,3588,0.9046822742474916,0.9057971014492754,not a marker
+en:broad-bean-protein,847,0.9043683589138135,0.9043683589138135,not a marker
+en:iron-fumarate,1252,0.9041533546325878,0.9041533546325878,not a marker
+en:e501,5466,0.9037687522868643,0.9037687522868643,not a marker
+en:topping,653,0.9035222052067381,0.9050535987748851,not a marker
+en:barn-eggs,2115,0.9026004728132387,0.9035460992907801,not a marker
+en:rice-wine,503,0.9025844930417495,0.9025844930417495,not a marker
+en:powdered-almonds,1188,0.9023569023569024,0.9023569023569024,not a marker
+en:whipped-cream,1061,0.9019792648444863,0.9029217719132894,not a marker
+en:e270,34039,0.9018772584388496,0.902024148770528,not a marker
+en:preservative,85898,0.901383035693497,0.9016507951291066,not a marker
+en:mushroom-powder,718,0.9011142061281338,0.9025069637883009,not a marker
+en:raspberry-juice,1908,0.9009433962264151,0.9009433962264151,not a marker
+fr:eclats-de-noisettes,581,0.9001721170395869,0.9001721170395869,not a marker
+en:e250,38891,0.9000025712889872,0.9001825615180891,not a marker
+en:e917,5980,0.9,0.9005016722408027,not a marker
+en:crab,760,0.9,0.9,not a marker
+en:e101i,3676,0.8998911860718172,0.8998911860718172,not a marker
+en:rice-protein,1774,0.8985343855693348,0.9013528748590756,not a marker
+en:paprika-powder,1973,0.8981246832235175,0.9016725798276736,not a marker
+en:peanut-paste,3693,0.8971026265908475,0.8973734091524506,not a marker
+en:ricotta,3492,0.8969072164948454,0.8969072164948454,not a marker
+en:minerals,108101,0.8968372170470208,0.8975865163134477,not a marker
+en:turkey-meat,5076,0.8967691095350669,0.8973601260835303,not a marker
+en:potato-starch,41139,0.8966673959016991,0.8976640171127154,not a marker
+en:flour-blend,648,0.8966049382716049,0.8981481481481481,not a marker
+en:high-oleic-canola-oil,768,0.8958333333333334,0.8958333333333334,not a marker
+en:soy-base,621,0.895330112721417,0.895330112721417,not a marker
+en:filling,7869,0.8952852967340196,0.8965561062396746,not a marker
+en:swiss-cheese,675,0.8948148148148148,0.8962962962962963,not a marker
+en:elder,4532,0.894748455428067,0.8949691085613416,not a marker
+en:acid,46836,0.8946109830045265,0.894952600563669,not a marker
+en:soured-milk,4862,0.8938708350473057,0.8938708350473057,not a marker
+en:sweet-cream,508,0.8937007874015748,0.8937007874015748,not a marker
+en:acidity-regulator,41235,0.8936825512307506,0.8942888323026555,not a marker
+en:mascarpone,1280,0.89296875,0.89296875,not a marker
+en:e234,585,0.8923076923076924,0.8923076923076924,not a marker
+en:monterey-jack,2051,0.8917601170160897,0.8917601170160897,not a marker
+en:vitamin-a,26059,0.8917072796346751,0.8916689051767144,not a marker
+en:sherry,551,0.8911070780399274,0.8911070780399274,not a marker
+en:rice-starch,9377,0.8910099178841847,0.8920763570438307,not a marker
+en:rum,1833,0.8908892525913803,0.8908892525913803,not a marker
+en:greek-yogurt,722,0.8905817174515236,0.8905817174515236,not a marker
+en:almond-paste,1090,0.8889908256880734,0.8889908256880734,not a marker
+en:lemon-powder,1340,0.8888059701492538,0.8895522388059701,not a marker
+en:garlic-powder,7291,0.888492662186257,0.8890412837745165,not a marker
+en:e101,68979,0.8877194508473594,0.888864726945882,not a marker
+en:chicken-fillet,2849,0.8876798876798877,0.8876798876798877,not a marker
+en:rice-bran,1183,0.8875739644970414,0.8875739644970414,not a marker
+en:e330,198951,0.8874697789908068,0.8871430653779071,not a marker
+en:cane-sugar-molasses,1163,0.8865004299226139,0.8865004299226139,not a marker
+en:malt-flour,660,0.8863636363636364,0.8909090909090909,not a marker
+en:breadcrumbs,11605,0.885738905644119,0.8880654890133564,not a marker
+en:dark-chocolate-chunks,1400,0.8857142857142857,0.8857142857142857,not a marker
+en:cane-sugar-syrup,2832,0.885593220338983,0.885593220338983,not a marker
+fr:chapelure-de-ble,856,0.8855140186915887,0.8913551401869159,not a marker
+en:calcium,5435,0.8850045998160073,0.8879484820607175,not a marker
+en:potato-flour,3240,0.8845679012345679,0.8854938271604939,not a marker
+en:rapeseed,17662,0.8844411731400748,0.8854603102706375,not a marker
+en:garlic-extract,904,0.8838495575221239,0.8860619469026548,not a marker
+en:concentrated-pineapple-juice,2104,0.8835551330798479,0.8840304182509505,not a marker
+en:lemon-pulp,704,0.8835227272727273,0.8835227272727273,not a marker
+en:cherry-juice,1588,0.8835012594458438,0.8835012594458438,not a marker
+en:retinyl-palmitate,17313,0.8832091491942471,0.8834401894530122,not a marker
+en:chicken-meat,15158,0.8825042881646655,0.8828341469850903,not a marker
+en:e375,80076,0.8820120885159098,0.8832983665517758,not a marker
+en:whole-egg,16154,0.8819487433453015,0.8826915934133961,not a marker
+en:deactivated-yeast,1498,0.8818424566088118,0.883177570093458,not a marker
+en:vital-wheat-gluten,2866,0.8817166782972784,0.8848569434752268,not a marker
+en:herbs-and-spices,6340,0.8815457413249211,0.8820189274447949,not a marker
+en:distilled-vinegar,15750,0.8815238095238095,0.8817777777777778,not a marker
+en:onion-extract,1281,0.8805620608899297,0.8813427010148321,not a marker
+en:natural-vanilla,1062,0.8804143126177024,0.8813559322033898,not a marker
+en:malt-extract,3719,0.880344178542619,0.88061306802904,not a marker
+en:part-skim-mozzarella,2258,0.8799822852081488,0.8804251550044287,not a marker
+en:acai-berry,799,0.8798498122653317,0.8811013767209012,not a marker
+en:mango-juice,692,0.8786127167630058,0.8786127167630058,not a marker
+en:chicken-breast-fillet,624,0.8782051282051282,0.8782051282051282,not a marker
+en:pear-juice-from-concentrate,509,0.8781925343811395,0.8781925343811395,not a marker
+en:for-freshness,803,0.8779576587795765,0.8779576587795765,not a marker
+en:pasteurised-egg-yolk,1106,0.8779385171790235,0.8779385171790235,not a marker
+en:bacterial-culture,1286,0.8779160186625194,0.8786936236391913,not a marker
+en:low-moisture-mozzarella,2425,0.8775257731958763,0.8779381443298969,not a marker
+en:broth,14503,0.8770599186375233,0.8778873336551059,not a marker
+en:extract,32740,0.8766646304215028,0.8765729993891265,not a marker
+en:cream,73997,0.8764679649174967,0.8769814992499696,not a marker
+en:sorghum-flour,932,0.8755364806866953,0.8776824034334764,not a marker
+en:dehydrated-onion,16125,0.8753488372093023,0.8765891472868217,not a marker
+en:yogurt,10750,0.8752558139534884,0.876,not a marker
+en:concentrated-carrot-juice,1186,0.8752107925801011,0.8752107925801011,not a marker
+en:brown-rice-syrup,3420,0.8751461988304093,0.8760233918128655,not a marker
+en:folic-acid,65902,0.8749355103031774,0.8762253042396285,not a marker
+en:folate,66635,0.8749005777744429,0.8761761836872515,not a marker
+en:low-moisture-part-skim-mozzarella,1873,0.8745328350240257,0.8750667378537106,not a marker
+en:brown-sugar,18274,0.874138119732954,0.8749042355258838,not a marker
+en:dijon-mustard,3987,0.8740907950840231,0.8740907950840231,not a marker
+en:iron,72654,0.8736339361907122,0.8751617254383791,not a marker
+en:added-sugar,546574,0.8733108417158518,0.8739420462736976,not a marker
+en:tamarind,3923,0.8730563344379302,0.8730563344379302,not a marker
+en:lactobacillus-rhamnosus,786,0.8727735368956743,0.8727735368956743,not a marker
+en:e1510,2813,0.8723782438677569,0.8755776750799857,not a marker
+en:poultry-fat,7317,0.8723520568539018,0.8720787207872078,not a marker
+en:egg,102982,0.8721621254199763,0.8730749062943038,not a marker
+en:cocoa-liquor,594,0.8720538720538721,0.8720538720538721,not a marker
+en:sugar,468071,0.871254574626499,0.8719617323012961,not a marker
+en:light-cream,1114,0.8707360861759426,0.8707360861759426,not a marker
+en:thiamin-mononitrate,52223,0.870382781533041,0.8717231871014687,not a marker
+en:maltose,971,0.870236869207003,0.8692070030895983,not a marker
+en:smoked-salt,808,0.870049504950495,0.8725247524752475,not a marker
+en:disaccharide,491076,0.869952919711002,0.8706554586255488,not a marker
+en:e267,707,0.8698727015558698,0.8712871287128713,not a marker
+en:wheat-germ,1921,0.8698594482040604,0.8724622592399792,not a marker
+en:thiamin,74980,0.8697919445185383,0.8711523072819418,not a marker
+en:lupin-flour,558,0.8691756272401434,0.8745519713261649,not a marker
+en:salted-butter,1819,0.8691588785046729,0.8702583837273227,not a marker
+en:skimmed-yogurt,1352,0.8690828402366864,0.8690828402366864,not a marker
+en:edam,1176,0.8690476190476191,0.8869047619047619,not a marker
+en:concentrated-grape-juice,2896,0.8687845303867403,0.8687845303867403,not a marker
+en:sauce,31594,0.8687409001709185,0.8710198138887131,not a marker
+en:powder,616,0.8685064935064936,0.8685064935064936,not a marker
+en:soya-bean,45597,0.8683466017501151,0.8719871921398338,not a marker
+en:turkey-breast,2172,0.8683241252302025,0.8687845303867403,not a marker
+en:pork-collagen,2322,0.8682170542635659,0.8682170542635659,not a marker
+en:vegetable-extract,26129,0.8681924298671974,0.8684986030846952,not a marker
+en:wheat-flour,187268,0.8681461862144093,0.8699137065595831,not a marker
+en:chicken-breast,3742,0.8679850347407804,0.8685195082843399,not a marker
+en:red-beetroot-juice,862,0.8677494199535963,0.8677494199535963,not a marker
+en:blackcurrant,7237,0.8663810971396988,0.8666574547464418,not a marker
+en:barley-malt-flour,19566,0.8662475723193295,0.8703874067259532,not a marker
+en:whipping-cream,710,0.8661971830985915,0.8661971830985915,not a marker
+en:e392,10057,0.8661628716316994,0.8674555036293129,not a marker
+en:soya,64400,0.8657453416149068,0.8687732919254658,not a marker
+en:chorizo,637,0.8649921507064364,0.8649921507064364,not a marker
+en:contains,1036,0.8648648648648649,0.8667953667953668,not a marker
+en:citrus-fruit-extract,2623,0.8646587876477316,0.8646587876477316,not a marker
+en:truffle,995,0.864321608040201,0.864321608040201,not a marker
+en:animal-fat,15616,0.8641777663934426,0.8647540983606558,not a marker
+en:barley-flour,21398,0.8640994485465932,0.8681652490886999,not a marker
+en:bourbon-vanilla-extract,1721,0.8640325392213829,0.8640325392213829,not a marker
+en:malted-wheat-flour,6132,0.8638290932811481,0.8649706457925636,not a marker
+en:ginger-extract,749,0.8638184245660881,0.8638184245660881,not a marker
+en:vanilla-extract,20638,0.8636980327551119,0.8638918499854638,not a marker
+en:e336,3147,0.8636796949475691,0.8662217985382904,not a marker
+en:colza-oil,31242,0.8636771013379425,0.8650214454900454,not a marker
+en:malt-vinegar,1100,0.8636363636363636,0.8636363636363636,not a marker
+en:vitamins,90303,0.8634707595539461,0.863603645504579,not a marker
+en:butter,49720,0.8632944489139179,0.8636162510056316,not a marker
+en:whole-yogurt,517,0.8626692456479691,0.8626692456479691,not a marker
+en:carbonic-acid,2178,0.8617998163452709,0.8617998163452709,not a marker
+en:added-to-preserve-freshness,600,0.8616666666666667,0.8616666666666667,not a marker
+en:peanut-butter,819,0.8608058608058609,0.8608058608058609,not a marker
+en:tapioca-flour,2269,0.8607315998237108,0.8629352137505509,not a marker
+en:oat-flour,7620,0.860498687664042,0.8614173228346457,not a marker
+en:marinade,716,0.8603351955307262,0.8631284916201117,not a marker
+en:chicken,27221,0.8602916865655192,0.8606957863414276,not a marker
+en:white-rice-flour,1127,0.8598047914818101,0.8615794143744454,not a marker
+en:soy-sauce,14597,0.8593546619168322,0.8628485305199699,not a marker
+en:glutinous-rice,858,0.8589743589743589,0.8589743589743589,not a marker
+en:grated-emmental-cheese,709,0.8589562764456982,0.8589562764456982,not a marker
+en:chokeberry,1445,0.8588235294117647,0.859515570934256,not a marker
+fr:ingredients,1536,0.8587239583333334,0.859375,not a marker
+fr:boyau-naturel-de-porc,1561,0.8584240871236387,0.8584240871236387,not a marker
+en:barley-malt-extract,14624,0.8583150984682714,0.8587937636761488,not a marker
+en:canola,12199,0.8581850971391097,0.8591687843265842,not a marker
+en:red-and-green-bell-peppers,860,0.858139534883721,0.858139534883721,not a marker
+en:yogurt-culture,895,0.8581005586592179,0.8581005586592179,not a marker
+en:concentrated-white-grape-juice,774,0.8578811369509044,0.8578811369509044,not a marker
+en:cereal-flour,200908,0.8577856531347682,0.8596123598861171,not a marker
+en:pork,49757,0.8576682677814177,0.8581506119741946,not a marker
+en:almond-butter,953,0.857292759706191,0.857292759706191,not a marker
+en:mirin,692,0.8569364161849711,0.8569364161849711,not a marker
+en:dried-vegetables,593,0.8566610455311973,0.8583473861720068,not a marker
+en:e260,9341,0.8565464083074618,0.8568675730649823,not a marker
+en:yeast,113943,0.8556822270784515,0.8577797670765207,not a marker
+en:vanilla,39497,0.8554320581309973,0.8557865154315517,not a marker
+en:barley-malt-vinegar,726,0.8553719008264463,0.8553719008264463,not a marker
+en:cherry,9742,0.8553685074933278,0.8556764524738246,not a marker
+en:carrot-powder,1098,0.855191256830601,0.855191256830601,not a marker
+en:dried-garlic,7880,0.8550761421319797,0.8553299492385786,not a marker
+en:fresh-cream,7291,0.8550267453024276,0.8565354546701412,not a marker
+en:smoke,6950,0.8545323741007195,0.8564028776978417,not a marker
+en:strawberry-puree,4012,0.8544366899302094,0.8544366899302094,not a marker
+en:turkey,7122,0.8539736029205279,0.8548160629036787,not a marker
+en:rapeseed-oil,107956,0.8537737596798696,0.8552373189077032,not a marker
+en:cereals-containing-gluten,2728,0.8537390029325513,0.8574046920821115,not a marker
+en:e524,2297,0.8537222464083587,0.8480626904658249,not a marker
+en:pork-meat,34416,0.8535855416085542,0.8539632728963273,not a marker
+en:yellow-corn-meal,511,0.8532289628180039,0.8669275929549902,not a marker
+en:mustard-powder,1015,0.8532019704433498,0.8532019704433498,not a marker
+en:rice-flour,38599,0.8528718360579289,0.8538563175211793,not a marker
+en:corn-flour,22893,0.8527497488315205,0.8536670597999388,not a marker
+en:gouda,1039,0.8527430221366699,0.8537054860442733,not a marker
+en:saithe,651,0.8525345622119815,0.8525345622119815,not a marker
+en:pork-rind,1087,0.8518859245630175,0.8518859245630175,not a marker
+en:e336i,1968,0.8516260162601627,0.8556910569105691,not a marker
+en:orange-zest,4983,0.8514950832831627,0.8514950832831627,not a marker
+en:raspberry-puree,1939,0.850954100051573,0.850954100051573,not a marker
+en:crust,2676,0.8505231689088192,0.850896860986547,not a marker
+en:cottonseed-oil,8822,0.8502607118567218,0.8558150079347087,not a marker
+en:canola-oil,36448,0.8501152326602283,0.8507462686567164,not a marker
+en:vitamin-d,26546,0.8499585624952912,0.8500715738717698,not a marker
+en:flour,250797,0.8495396675398829,0.8512063541429922,not a marker
+en:ham,6867,0.8492791612057667,0.8497160332022717,not a marker
+en:dried-carrot,537,0.8491620111731844,0.8491620111731844,not a marker
+en:parmigiano-reggiano,8654,0.8489715738386873,0.8497804483475849,not a marker
+en:algae,10284,0.8487942434850253,0.8489887203422792,not a marker
+en:plant,199191,0.8481608104783851,0.8489339377783133,not a marker
+en:natural-yeast,777,0.8481338481338482,0.8481338481338482,not a marker
+en:pork-sausage,617,0.8476499189627229,0.8476499189627229,not a marker
+en:white-cheddar,688,0.8473837209302325,0.8473837209302325,not a marker
+en:concentrated-juice,1114,0.8464991023339318,0.8464991023339318,not a marker
+en:pasta,7355,0.8463630183548606,0.8467709041468389,not a marker
+en:strawberry,22212,0.846254276967405,0.8463443183864577,not a marker
+en:spring-onion,4808,0.846089850249584,0.8475457570715474,not a marker
+en:cheese,58921,0.8460650701787139,0.8470664109570442,not a marker
+en:cooked-beef-meat,804,0.845771144278607,0.8470149253731343,not a marker
+en:triticale,622,0.8456591639871383,0.8488745980707395,not a marker
+en:rice-semolina,841,0.845422116527943,0.845422116527943,not a marker
+en:unsalted-butter,2238,0.8453976764968723,0.8476318141197497,not a marker
+en:wheat-bran,6041,0.8434034100314517,0.8483694752524417,not a marker
+en:antioxidant,43255,0.8427696220090163,0.8428852155820137,not a marker
+en:whole-wheat-flour,13913,0.8426651333285416,0.8453963918637246,not a marker
+en:cornmeal,6345,0.842080378250591,0.8425531914893617,not a marker
+en:wholemeal-oat-flour,2538,0.8408195429472025,0.8427895981087471,not a marker
+en:puffed-rice,1587,0.8405797101449275,0.8412098298676749,not a marker
+en:pimiento,1468,0.8399182561307902,0.8399182561307902,not a marker
+en:corn-oil,6738,0.8398634609676462,0.8400118729593351,not a marker
+en:lactobacillus-casei,1749,0.8393367638650657,0.8393367638650657,not a marker
+en:pork-belly,535,0.8392523364485981,0.8392523364485981,not a marker
+en:dough,19084,0.8392370572207084,0.8420666526933557,not a marker
+en:white-distilled-vinegar,3045,0.8390804597701149,0.8394088669950739,not a marker
+en:mold-inhibitor,783,0.8390804597701149,0.8390804597701149,not a marker
+en:iodised-salt,17402,0.8390414894839674,0.8423169750603379,not a marker
+en:fromage-blanc,1234,0.8387358184764991,0.8427876823338736,not a marker
+en:palm-fruit-oil,550,0.8381818181818181,0.8381818181818181,not a marker
+en:millet-seed,766,0.8381201044386423,0.8433420365535248,not a marker
+en:coconut-cream,2085,0.8378896882494005,0.8393285371702638,not a marker
+en:e251,2348,0.8364565587734242,0.83603066439523,not a marker
+en:desiccated-coconut,1533,0.8362687540769732,0.8382257012393999,not a marker
+en:provolone,1160,0.8362068965517241,0.8362068965517241,not a marker
+en:rye-sourdough,1139,0.835820895522388,0.8410886742756805,not a marker
+en:meat,46418,0.8349778103321988,0.8353225042009566,not a marker
+en:single-cream,1499,0.8345563709139426,0.8352234823215477,not a marker
+en:beech-wood-smoke,2403,0.8343736995422388,0.8377028714107366,not a marker
+en:hazelnut,22323,0.8334901222953904,0.8338484970658065,not a marker
+en:e300,65048,0.8333845775427376,0.8341993604722666,not a marker
+en:veal-meat,814,0.8329238329238329,0.8329238329238329,not a marker
+en:raspberry,15301,0.8328867394287955,0.8331481602509639,not a marker
+en:animal,70056,0.8325482471165925,0.833104944615736,not a marker
+en:cholecalciferol,13868,0.8323478511681569,0.8321315258148255,not a marker
+en:lemon-peel,3455,0.8315484804630969,0.8321273516642547,not a marker
+en:sorghum,1561,0.8315182575272262,0.8327994875080077,not a marker
+en:disodium-edta,688,0.8313953488372093,0.8008720930232558,not a marker
+en:essential-oil,2946,0.8312966734555329,0.8309572301425662,not a marker
+en:asiago,1177,0.8309260832625318,0.8309260832625318,not a marker
+en:e252,6478,0.8298857672121025,0.8297313985798086,not a marker
+en:e518,723,0.8298755186721992,0.8326417704011065,not a marker
+en:paprika,39545,0.829460108736882,0.8303704640283222,not a marker
+en:beetroot,13205,0.8289284361984097,0.8292313517606967,not a marker
+en:red-beetroot,4324,0.8288621646623496,0.8295559666975023,not a marker
+en:roselle-flower,3138,0.82855321861058,0.82855321861058,not a marker
+en:bifidus,3525,0.8283687943262411,0.8283687943262411,not a marker
+en:e221,1479,0.828262339418526,0.828262339418526,not a marker
+en:beef,26033,0.8281027926093804,0.8289094610686436,not a marker
+en:lactobacillus-acidophilus,3135,0.8274322169059011,0.8271132376395535,not a marker
+en:celery-seed,2509,0.8274212833798326,0.8278198485452372,not a marker
+en:soft-cheese,625,0.8272,0.8272,not a marker
+en:dairy,302383,0.8263196013003377,0.8267329843278226,not a marker
+en:barley,30140,0.8256469807564698,0.8290643662906436,not a marker
+en:emmental,4778,0.8246128087065718,0.8267057346169946,not a marker
+en:whole-milk,16852,0.8238784713980536,0.8245312129124139,not a marker
+en:pork-fat,6091,0.8238384501723854,0.8253160400591036,not a marker
+en:romaine-lettuce,1325,0.8233962264150944,0.8241509433962264,not a marker
+en:red-raspberries,549,0.8233151183970856,0.8233151183970856,not a marker
+en:contains-one-and-more-of-the-following,4261,0.8228115465853086,0.8242196667448956,not a marker
+en:liquorice,3045,0.8226600985221675,0.8220032840722495,not a marker
+en:granulated-sugar,778,0.8226221079691517,0.8264781491002571,not a marker
+en:date-paste,809,0.8220024721878862,0.8220024721878862,not a marker
+en:oyster,528,0.821969696969697,0.821969696969697,not a marker
+en:concentrated-lemon-juice,27817,0.8217996189380594,0.822266959053816,not a marker
+en:lactobacillus,5336,0.821776611694153,0.8214017991004497,not a marker
+en:evaporated-cane-syrup,762,0.821522309711286,0.821522309711286,not a marker
+en:wheat,226850,0.8208640070531188,0.8226493277496143,not a marker
+en:concentrate,23508,0.82035902671431,0.8208269525267994,not a marker
+en:cooked-pasta,1212,0.8201320132013201,0.8201320132013201,not a marker
+en:mononitrate,600,0.82,0.8233333333333334,not a marker
+en:ferric-orthophosphate,2894,0.8189357290946786,0.8199723565998618,not a marker
+en:lime-juice-concentrate,2549,0.818752451941938,0.8191447626520204,not a marker
+en:liquorice-root,936,0.8173076923076923,0.8173076923076923,not a marker
+en:vanilla-pod,5119,0.8169564368040633,0.817737839421762,not a marker
+en:cognac,783,0.8160919540229885,0.8173690932311622,not a marker
+en:mozzarella,10508,0.8159497525694709,0.8189950513894176,not a marker
+en:red-chili-puree,554,0.8158844765342961,0.8158844765342961,not a marker
+en:maturing-ferments,1379,0.8158085569253082,0.8158085569253082,not a marker
+en:horseradish,2015,0.8148883374689826,0.8148883374689826,not a marker
+en:bifidobacterium-lactis,847,0.8146399055489965,0.8146399055489965,not a marker
+en:e501ii,1195,0.8142259414225942,0.8142259414225942,not a marker
+en:rice-vinegar,2757,0.8139281828073993,0.8139281828073993,not a marker
+en:live,639,0.8137715179968701,0.8137715179968701,not a marker
+en:lemon-juice-from-concentrate,5276,0.8136846095526914,0.813874147081122,not a marker
+en:oil-and-fat,412106,0.8133732583364475,0.8143632948804433,not a marker
+en:corn-flakes,1808,0.8130530973451328,0.8141592920353983,not a marker
+en:vegetable-oil-and-fat,389466,0.8120965629862427,0.8131056369490534,not a marker
+fr:couenne-de-porc,1084,0.8118081180811808,0.8118081180811808,not a marker
+en:cottonseed,5511,0.8116494284158955,0.8149156232988568,not a marker
+en:bamboo,1236,0.8114886731391586,0.8122977346278317,not a marker
+en:orange-essential-oil,1319,0.8112206216830933,0.8119787717968158,not a marker
+en:lactobacillus-bulgaricus,3678,0.810494834148994,0.810494834148994,not a marker
+en:chives,6899,0.8089578199739093,0.809682562690245,not a marker
+en:rice-syrup,6668,0.8086382723455309,0.8104379124175165,not a marker
+en:liqueur-wine,1999,0.8084042021010506,0.8089044522261131,not a marker
+en:white-vinegar,5297,0.8083821030772135,0.8087596752878988,not a marker
+en:creme-fraiche,801,0.8077403245942572,0.815230961298377,not a marker
+en:mashed-potato,998,0.8066132264529058,0.8066132264529058,not a marker
+en:pea-flour,708,0.806497175141243,0.806497175141243,not a marker
+en:palm-olein,1643,0.8064516129032258,0.8076688983566647,not a marker
+en:evaporated-cane-sugar,930,0.8064516129032258,0.8086021505376344,not a marker
+en:vegetable-blend,1357,0.8061901252763449,0.8061901252763449,not a marker
+en:streptococcus-thermophilus,4017,0.8053273587254169,0.8053273587254169,not a marker
+en:e235,5672,0.8051833568406206,0.8051833568406206,not a marker
+en:carrot-juice,3756,0.805111821086262,0.8053780617678381,not a marker
+en:millet-flour,579,0.8048359240069085,0.8082901554404145,not a marker
+en:high-oleic-sunflower-oil,5320,0.8043233082706767,0.806203007518797,not a marker
+en:poultry,36758,0.8038250176832255,0.8043147070025572,not a marker
+en:pre-fried-onions,711,0.8030942334739803,0.8059071729957806,not a marker
+en:turmeric,30988,0.80276235962308,0.8032786885245902,not a marker
+en:mustard,32297,0.802737096324736,0.803727900424188,not a marker
+en:vitamin-c,30050,0.8024292845257903,0.8027953410981697,not a marker
+en:baker-s-yeast,3639,0.802418246771091,0.8057158560043968,not a marker
+en:acerola-juice,975,0.8020512820512821,0.803076923076923,not a marker
+en:instant-coffee,2287,0.8019239177962396,0.8019239177962396,not a marker
+en:lemon,19713,0.8018059148785066,0.8021102825546593,not a marker
+en:spice,209949,0.801361282978247,0.8025282330470733,not a marker
+en:spirit-vinegar,11018,0.8013251043746596,0.8024142312579415,not a marker
+en:coconut,31839,0.8012814472816358,0.801815383648984,not a marker
+en:condiment,213199,0.8011857466498435,0.8023489791227914,not a marker
+en:bone,1024,0.80078125,0.7998046875,not a marker
+en:ginger-powder,2281,0.8005260850504164,0.8027181060938186,not a marker
+en:brown-rice-flour,4150,0.8004819277108434,0.8033734939759036,not a marker
+en:lemon-extract,1653,0.8003629764065335,0.8003629764065335,not a marker
+en:ground-almonds,611,0.8003273322422259,0.8003273322422259,not a marker
+en:popcorn,2337,0.8001711596063329,0.8001711596063329,not a marker
+en:concentrated-orange-juice,1821,0.7995606809445359,0.7995606809445359,not a marker
+en:corn,61166,0.7994801033253769,0.8004773893993395,not a marker
+en:sesame-oil,5208,0.799347158218126,0.8003072196620584,not a marker
+en:e223,7363,0.798315903843542,0.7987233464620399,not a marker
+en:alaska-pollock,1769,0.7981910684002261,0.7981910684002261,not a marker
+en:cinnamon-powder,1060,0.7971698113207547,0.8,not a marker
+en:bourbon-vanilla-beans,523,0.7954110898661568,0.7954110898661568,not a marker
+en:fond,801,0.7952559300873908,0.7952559300873908,not a marker
+en:e222,2028,0.7948717948717948,0.7948717948717948,not a marker
+en:lard,1321,0.7948523845571537,0.8024224072672218,not a marker
+en:lime-oil,942,0.7929936305732485,0.7929936305732485,not a marker
+en:alcohol-vinegar,9816,0.7925835370823145,0.7929910350448248,not a marker
+en:redcurrant,1386,0.7922077922077922,0.7929292929292929,not a marker
+en:maple-sugar,796,0.7914572864321608,0.7914572864321608,not a marker
+en:rice-bran-oil,1397,0.7909806728704366,0.7909806728704366,not a marker
+en:barley-malt-syrup,982,0.790224032586558,0.790224032586558,not a marker
+en:poultry-fond,509,0.7897838899803536,0.7897838899803536,not a marker
+en:wholemeal-flour,22213,0.7896276954936299,0.7928690406518705,not a marker
+en:white-wine,6817,0.7892034619334017,0.789350154026698,not a marker
+en:coconut-milk,5481,0.7885422368180989,0.7887246852764094,not a marker
+en:pickled-cucumber,3404,0.7884841363102233,0.7887779083431258,not a marker
+en:giant-squash,709,0.7884344146685472,0.7898448519040903,not a marker
+en:pickled-gherkin,3364,0.7883472057074911,0.7886444708680143,not a marker
+en:sour-cherry,1614,0.7881040892193308,0.7893432465923172,not a marker
+en:bourbon-vanilla,3227,0.7880384257824605,0.7880384257824605,not a marker
+en:baby-cucumber,3368,0.7880047505938242,0.7883016627078385,not a marker
+en:cereal,298683,0.787413411543342,0.7890204665146661,not a marker
+en:to-promote-color-retention,819,0.7863247863247863,0.7863247863247863,not a marker
+en:berries,69600,0.786264367816092,0.7865517241379311,not a marker
+en:a-b-vitamin,664,0.786144578313253,0.786144578313253,not a marker
+en:water,393179,0.7854514101719573,0.7857362677050402,not a marker
+en:crushed-peeled-tomato,573,0.7853403141361257,0.7853403141361257,not a marker
+en:garlic-paste,978,0.7852760736196319,0.787321063394683,not a marker
+en:mustard-seed,18729,0.7850926370868706,0.7856799615569438,not a marker
+en:grape-juice-from-concentrate,958,0.7849686847599165,0.7849686847599165,not a marker
+en:ground-vanilla-beans,649,0.7842835130970724,0.7873651771956857,not a marker
+en:fish-sauce,1101,0.7838328792007266,0.7838328792007266,not a marker
+en:beer,790,0.7835443037974683,0.7835443037974683,not a marker
+en:malt-syrup,1038,0.7832369942196532,0.7832369942196532,not a marker
+en:mace,2434,0.7826622843056696,0.7843056696795399,not a marker
+en:pork-loin,598,0.782608695652174,0.782608695652174,not a marker
+en:white-pepper,11815,0.7823952602623784,0.7837494710114261,not a marker
+en:pasteurized-skimmed-milk,3257,0.7820079828062634,0.7820079828062634,not a marker
+en:lemon-oil,3225,0.7817054263565891,0.782015503875969,not a marker
+en:milk,164332,0.7816554292529757,0.7820448847455151,not a marker
+en:free-range-eggs,2434,0.7814297452752671,0.7814297452752671,not a marker
+en:blackberry,3851,0.7810958192677226,0.7810958192677226,not a marker
+en:cured-with,762,0.7808398950131233,0.7808398950131233,not a marker
+en:contains-less-than-1-of,634,0.7807570977917981,0.7807570977917981,not a marker
+en:onion,133614,0.7807415390602781,0.7822084512102025,not a marker
+fr:1,590,0.7796610169491526,0.7576271186440678,not a marker
+en:lactase,3567,0.7793664143537987,0.7796467619848613,not a marker
+en:sourdough,4103,0.7791859614915915,0.789422373872776,not a marker
+en:potato-flakes,4899,0.7789344764237599,0.7809757093284344,not a marker
+en:mild-yogurt,995,0.7788944723618091,0.7798994974874371,not a marker
+en:cultured-pasteurized-milk,2409,0.7787463677874636,0.7787463677874636,not a marker
+en:vegetable-oil,258221,0.7786934447624322,0.7797622966373765,not a marker
+en:pasteurised-milk,13130,0.7782939832444783,0.7787509520182787,not a marker
+en:fresh-egg,4339,0.7782899285549666,0.7782899285549666,not a marker
+en:smoked-salmon,748,0.7780748663101604,0.7794117647058824,not a marker
+en:free-range-chicken-eggs,894,0.7774049217002237,0.7774049217002237,not a marker
+en:gherkin,1671,0.7761819269898265,0.7761819269898265,not a marker
+en:broad-bean,1693,0.7761370348493798,0.7773183697578263,not a marker
+en:pulse,81498,0.7759576922133058,0.7784976318437262,not a marker
+en:kelp,855,0.775438596491228,0.775438596491228,not a marker
+en:vinegar,92506,0.7754307828681383,0.7764145028430588,not a marker
+en:cucumber-or-gherkin,1312,0.7751524390243902,0.7751524390243902,not a marker
+en:wheat-sourdough,1919,0.7748827514330381,0.7811360083376758,not a marker
+en:lupin-bean,2127,0.7748001880582981,0.7776210625293841,not a marker
+en:ferrous-sulfate,10024,0.7745411013567438,0.774341580207502,not a marker
+en:brown-cane-sugar,580,0.7741379310344828,0.7775862068965518,not a marker
+en:rice,68926,0.7720743986304153,0.7729594057394887,not a marker
+en:annatto-color,2157,0.7719054242002782,0.7728326379230412,not a marker
+en:durum-wheat-semolina-pasta,1076,0.7713754646840149,0.7723048327137546,not a marker
+en:almond-flour,936,0.7713675213675214,0.7735042735042735,not a marker
+en:soft-white-cheese,2164,0.7712569316081331,0.7735674676524954,not a marker
+en:oat,39269,0.7709643739336373,0.7731543965978253,not a marker
+en:white-grape-juice,1343,0.77066269545793,0.77066269545793,not a marker
+en:green-bell-pepper,5387,0.7701874883979952,0.7703731204752181,not a marker
+en:blueberry,12233,0.7696394997138887,0.7698847380037603,not a marker
+en:tomato-concentrate,28207,0.7693480341759138,0.7700570780302761,not a marker
+en:poppy,3139,0.7690347244345332,0.7722204523733673,not a marker
+en:apple-pulp,630,0.7682539682539683,0.7682539682539683,not a marker
+en:poppyseed,2807,0.7680798004987531,0.7716423227645173,not a marker
+en:lemon-juice,52764,0.767530892275036,0.7679667955424153,not a marker
+en:dried-fruit,2624,0.7675304878048781,0.7682926829268293,not a marker
+en:alcohol,26381,0.7670293013911528,0.7673325499412456,not a marker
+en:e302,545,0.7669724770642202,0.7651376146788991,not a marker
+en:rye-flour,7253,0.7664414724941404,0.7712670619054185,not a marker
+en:celery,24441,0.7662534266192055,0.7678900208665767,not a marker
+en:shoot-vegetable,10607,0.7655321957198077,0.7659093051758273,not a marker
+en:grape-juice,6966,0.7652885443583118,0.7654320987654321,not a marker
+en:sulfite,4237,0.7651640311541185,0.7654000472032099,not a marker
+en:malt,33229,0.7651148093532758,0.7660176351981702,not a marker
+en:cucumber,9454,0.7650729849799027,0.7652845356462873,not a marker
+en:spinach-powder,933,0.7642015005359056,0.7642015005359056,not a marker
+en:acerola,2403,0.7640449438202247,0.7682064086558469,not a marker
+en:paprika-or-bell-pepper,7683,0.7629832096837172,0.7650657295327347,not a marker
+en:natural-spices,841,0.7621878715814506,0.7705112960760999,not a marker
+en:beef-meat,9410,0.7618490967056323,0.7620616365568544,not a marker
+en:wholemeal-cereal,579,0.7616580310880829,0.7616580310880829,not a marker
+en:wine,12987,0.7612997612997613,0.7616077616077616,not a marker
+en:white-sugar,871,0.7611940298507462,0.7611940298507462,not a marker
+en:celeriac,1368,0.7609649122807017,0.7616959064327485,not a marker
+en:balsamic-vinegar,2974,0.7609280430396772,0.761600537995965,not a marker
+en:fried-onion,648,0.7608024691358025,0.7669753086419753,not a marker
+en:lettuce,3174,0.760239445494644,0.7605545053560177,not a marker
+en:potato,39046,0.7599754136147109,0.7608205706090253,not a marker
+en:citrus-oil,1953,0.7588325652841782,0.7588325652841782,not a marker
+en:demerara-sugar,745,0.7583892617449665,0.7597315436241611,not a marker
+en:scallop,716,0.7583798882681564,0.7583798882681564,not a marker
+en:taproot-vegetable,69752,0.7582865007454983,0.7591323546278242,not a marker
+en:tomato-sauce,2966,0.7582602832097101,0.7596089008766015,not a marker
+en:whole-wheat,3939,0.7580604214267581,0.7588220360497588,not a marker
+en:passionfruit,4330,0.7579676674364896,0.7581986143187067,not a marker
+en:cooked-rice,1803,0.7576261785912368,0.7576261785912368,not a marker
+en:crustacean,7845,0.7569152326322498,0.7570427023581899,not a marker
+en:goat-cheese,1207,0.7564208782104391,0.7564208782104391,not a marker
+en:peach,8850,0.756045197740113,0.7566101694915254,not a marker
+en:red-cabbage,1553,0.7559562137797811,0.7559562137797811,not a marker
+en:watermelon,1134,0.7557319223985891,0.7557319223985891,not a marker
+en:root-vegetable,242831,0.7545782869567724,0.7556901713537398,not a marker
+en:oat-bran,1589,0.7545626179987414,0.7551919446192574,not a marker
+en:malted-barley,26173,0.7545180147480228,0.7553585756313759,not a marker
+en:safflower-oil,3931,0.7545153904858815,0.7545153904858815,not a marker
+en:passion-fruit-juice,1437,0.7543493389004872,0.7543493389004872,not a marker
+en:linseed-oil,618,0.7540453074433657,0.7540453074433657,not a marker
+en:cinnamon,23178,0.7539045646733972,0.7549831736991975,not a marker
+en:green-tea,6072,0.7537878787878788,0.7536231884057971,not a marker
+en:garlic,128778,0.7537389926850859,0.7550125021354579,not a marker
+en:starchy-root-vegetable,11771,0.75371676153258,0.7541415342791606,not a marker
+en:onion-family-vegetable,181075,0.7534226149385613,0.7547535551567031,not a marker
+en:double-cream,604,0.7533112582781457,0.7549668874172185,not a marker
+en:prunus-species-fruit,26906,0.7532148963056567,0.7536237270497287,not a marker
+en:nutmeg,11657,0.7524234365617226,0.7539675731320237,not a marker
+en:flaked-almonds,512,0.751953125,0.751953125,not a marker
+en:tuber,45022,0.7512549420283418,0.7521433965616809,not a marker
+en:apple-juice-from-concentrate,3088,0.7506476683937824,0.7509715025906736,not a marker
+en:veal,1223,0.7506132461161079,0.7506132461161079,not a marker
+en:cow-cheese,3342,0.7495511669658886,0.7501496110113705,not a marker
+en:cayenne-pepper,7721,0.7493847947157104,0.7495143116176661,not a marker
+en:sunflower-oil,109304,0.7493138402986167,0.7506770109053649,not a marker
+en:chicken-egg,2313,0.7492434068309555,0.7492434068309555,not a marker
+en:wheat-syrup,673,0.7488855869242199,0.75037147102526,not a marker
+en:shiitake,2349,0.7488292890591741,0.7505321413367391,not a marker
+en:peanut,28090,0.7486294054823781,0.7495550017799929,not a marker
+en:parsley,33684,0.7482187388671179,0.7495249970312314,not a marker
+en:table-vinegar,579,0.7461139896373057,0.768566493955095,not a marker
+en:peppermint,2642,0.7460257380772143,0.7441332323996972,not a marker
+en:pomegranate,2004,0.7460079840319361,0.7460079840319361,not a marker
+en:filtered-water,14525,0.7458175559380379,0.7456798623063683,not a marker
+en:lovage,2374,0.7455770850884583,0.7481044650379107,not a marker
+en:tea,11268,0.7454739084132055,0.7453851615193469,not a marker
+en:yellow-corn,1019,0.7448478900883219,0.7448478900883219,not a marker
+en:almond,37678,0.7448112957163331,0.7453155687669197,not a marker
+en:lemon-zest,1390,0.7446043165467626,0.7453237410071942,not a marker
+en:smoked-paprika,1818,0.7442244224422442,0.7447744774477447,not a marker
+en:honey,31973,0.7438776467644576,0.7442529634379007,not a marker
+en:dried-apple,1673,0.7435744172145846,0.7435744172145846,not a marker
+en:juniper,686,0.7434402332361516,0.7434402332361516,not a marker
+en:pear-juice-concentrate,1328,0.7432228915662651,0.7432228915662651,not a marker
+fr:puree-de-fruits,549,0.7431693989071039,0.7431693989071039,not a marker
+en:stalk-vegetable,28848,0.7429977814753189,0.7443843594009983,not a marker
+en:carrot,55621,0.742435411085741,0.743352330954136,not a marker
+en:sage,2760,0.7416666666666667,0.741304347826087,not a marker
+en:salt,548350,0.7414881006656333,0.7424965806510441,not a marker
+en:mate,566,0.7402826855123675,0.7402826855123675,not a marker
+en:chard,769,0.7399219765929779,0.7399219765929779,not a marker
+en:lingonberry,526,0.7395437262357415,0.7414448669201521,not a marker
+en:mixed-spices,2860,0.7395104895104895,0.7402097902097902,not a marker
+en:wheat-malt,2442,0.7391482391482391,0.7395577395577395,not a marker
+en:garlic-puree,6568,0.7388855054811205,0.7408647990255786,not a marker
+en:papaya,1803,0.7387687188019967,0.7376594564614531,not a marker
+en:nut,94918,0.7372890284245348,0.7380265070903306,not a marker
+en:legume,96443,0.7370467530043653,0.7392967867030267,not a marker
+en:oat-flakes,16996,0.7367027535890798,0.7398799717580608,not a marker
+en:citrus-fruit,51395,0.7360443622920517,0.7362778480396925,not a marker
+en:nutmeg-nut,2549,0.7359748921145547,0.7379364456649666,not a marker
+en:anchovy,3736,0.735813704496788,0.735813704496788,not a marker
+en:semi-skimmed-milk,11411,0.7356936289545176,0.7357812636929278,not a marker
+en:e164,729,0.7352537722908093,0.7352537722908093,not a marker
+en:roasted-peanuts,2402,0.734804329725229,0.7373022481265612,not a marker
+en:fruit-juice,96231,0.7344826511207407,0.7349294925751577,not a marker
+en:shallot,5814,0.7344341245270037,0.7361541107671139,not a marker
+en:juice,98251,0.7340485084121281,0.7345574090848949,not a marker
+en:sugarcane,2706,0.7339246119733924,0.738359201773836,not a marker
+en:wheat-semolina,2409,0.7339144873391449,0.7351598173515982,not a marker
+en:garlic-oil,556,0.7338129496402878,0.7338129496402878,not a marker
+en:red-bell-pepper,24507,0.7328926429183499,0.7337495409474843,not a marker
+en:double-concentrated-tomato,2586,0.7324052590873936,0.7327919566898685,not a marker
+en:bell-pepper,40972,0.7319876989163331,0.7330860099580201,not a marker
+en:puree,15784,0.7316269640141916,0.7325139381652306,not a marker
+en:orange,22447,0.7313226711810041,0.7313672205639952,not a marker
+en:turbinado-sugar,748,0.7312834224598931,0.7312834224598931,not a marker
+en:grapefruit,2068,0.7306576402321083,0.7311411992263056,not a marker
+en:e509,16921,0.7296259086342415,0.7300395957685716,not a marker
+en:shellfish,11545,0.7295799047206583,0.7296665223040277,not a marker
+en:leek,9822,0.729281205457137,0.731113826104663,not a marker
+en:tree-nut,72235,0.7292586696199903,0.7298262615075795,not a marker
+en:fruit,234580,0.7288387756842015,0.729252280671839,not a marker
+en:sunflower,21436,0.7288206754991603,0.7308266467624557,not a marker
+en:whole-grain-oat-flakes,5156,0.7275019394879751,0.7294414274631498,not a marker
+en:cane-sugar,50506,0.7265275412822239,0.7278739159703798,not a marker
+en:lobster,676,0.7263313609467456,0.7263313609467456,not a marker
+en:soda,597,0.7252931323283082,0.7252931323283082,not a marker
+en:grape,24646,0.7252698206605535,0.7257567150856122,not a marker
+en:chipotle,2793,0.7250268528464017,0.7253848907984246,not a marker
+en:mushroom,13796,0.7249202667439838,0.7268773557552914,not a marker
+en:coconut-flakes,918,0.724400871459695,0.7298474945533769,not a marker
+en:red-wine,1809,0.7241569928137093,0.724709784411277,not a marker
+en:shrimp,5328,0.7237237237237237,0.7237237237237237,not a marker
+en:vegetable-broth,2993,0.7236886067490812,0.726027397260274,not a marker
+en:capsicum-annuum,26632,0.7228522078702313,0.7240913187143286,not a marker
+en:lime,10897,0.7224924291089291,0.723134807745251,not a marker
+en:millet,3816,0.7224842767295597,0.7277253668763103,not a marker
+en:soft-wheat-flour,2574,0.721056721056721,0.7214452214452215,not a marker
+en:sesame-seeds,11570,0.7210025929127053,0.7231633535004321,not a marker
+en:white-fish,5070,0.7199211045364892,0.7199211045364892,not a marker
+en:e224,3199,0.7195998749609253,0.7202250703344796,not a marker
+en:wheat-flakes,2812,0.7190611664295875,0.7204836415362731,not a marker
+en:leaf-vegetable,48214,0.7190442610030282,0.7202472310947028,not a marker
+en:dried-oregano,843,0.7188612099644128,0.7200474495848161,not a marker
+en:concentrated-apple-juice,6022,0.718365991364995,0.7198605114579874,not a marker
+en:seaweed,3376,0.7183056872037915,0.7180094786729858,not a marker
+en:chili-pepper,46476,0.7176822445993631,0.7186289697908598,not a marker
+en:cultivated-mushroom,3944,0.7175456389452333,0.7203346855983773,not a marker
+en:concentrated-grape-must,1351,0.7172464840858623,0.7179866765358993,not a marker
+en:chervil,548,0.7171532846715328,0.718978102189781,not a marker
+en:white-wine-vinegar,4368,0.7165750915750916,0.7174908424908425,not a marker
+en:red-chili-pepper,5501,0.7160516269769133,0.7175059080167242,not a marker
+en:vegetable,353598,0.7158326687368142,0.7169582407140311,not a marker
+en:cracked-wheat,591,0.7157360406091371,0.7174280879864636,not a marker
+en:tomato-puree,19354,0.7156143432882092,0.7189211532499742,not a marker
+en:celery-juice,1103,0.7153218495013599,0.7153218495013599,not a marker
+fr:tomates-semi-sechees,628,0.714968152866242,0.7197452229299363,not a marker
+en:pineapple-juice-from-concentrate,817,0.7148102815177478,0.7148102815177478,not a marker
+en:rose-hip,1272,0.714622641509434,0.714622641509434,not a marker
+en:pear-juice,2411,0.7133969307341352,0.7133969307341352,not a marker
+en:pure-vanilla-extract,628,0.7133757961783439,0.714968152866242,not a marker
+en:roasted-peanut,1007,0.7130089374379345,0.7140019860973188,not a marker
+en:melon,1839,0.7128874388254486,0.7128874388254486,not a marker
+en:champignon,1360,0.7125,0.7125,not a marker
+en:wheat-flour-type-0,1217,0.7124075595727198,0.7124075595727198,not a marker
+en:mollusc,4870,0.7123203285420945,0.7125256673511293,not a marker
+en:raisin,10133,0.7122273759005231,0.7131155630119412,not a marker
+en:salad,5789,0.7122128174123338,0.7123855588184488,not a marker
+en:tarragon,1171,0.7113578138343296,0.7113578138343296,not a marker
+en:e220,3777,0.7108816521048451,0.7114111728885358,not a marker
+en:microbial-culture,67035,0.7106735287536362,0.7109271276199001,not a marker
+en:miso,705,0.7106382978723405,0.7106382978723405,not a marker
+en:curry,3700,0.7105405405405405,0.711081081081081,not a marker
+en:tomato,80398,0.709781337844225,0.7111744073235653,not a marker
+en:gluten-free-oats,931,0.7089151450053706,0.7089151450053706,not a marker
+en:vanilla-powder,1671,0.708557749850389,0.7091561938958707,not a marker
+en:fleur-de-sel,1173,0.7084398976982097,0.7084398976982097,not a marker
+en:lime-juice,7648,0.7077667364016736,0.7086820083682008,not a marker
+en:ferment,76205,0.7077619578767798,0.7080244078472541,not a marker
+en:orange-juice-from-concentrate,2411,0.7075902115304853,0.7080049771878888,not a marker
+en:e526,677,0.707533234859675,0.707533234859675,not a marker
+en:pasteurized-semi-skimmed-milk,4593,0.7069453516220335,0.7071630742434138,not a marker
+en:enzyme,69589,0.7068789607552918,0.7074825044188018,not a marker
+en:jalapeno-pepper,12204,0.7065716158636512,0.7071451982956408,not a marker
+en:lactic-ferments,58706,0.7057881647531768,0.7060607092971758,not a marker
+en:pistachio-nuts,5377,0.7055979170541195,0.7055979170541195,not a marker
+en:peanut-oil,4606,0.7038645245332176,0.7040816326530612,not a marker
+en:rye,6822,0.7034593960715333,0.7077103488712987,not a marker
+en:brown-flax-seeds,1468,0.7029972752043597,0.7084468664850136,not a marker
+en:herring,881,0.70261066969353,0.70261066969353,not a marker
+en:cassava,1400,0.7021428571428572,0.7028571428571428,not a marker
+en:white-grape,1313,0.7014470677837015,0.7014470677837015,not a marker
+en:e123,2137,0.7005147402901264,0.7028544688816097,not a marker
+en:kiwi,1364,0.7001466275659824,0.7001466275659824,not a marker
+en:cranberry,9128,0.6998247151621385,0.7008106923751095,not a marker
+en:herb,110899,0.6994742964318885,0.7007006375170199,not a marker
+en:e511,2646,0.6991685563114135,0.7018140589569161,not a marker
+en:pineapple,12990,0.698922247882987,0.6989992301770592,not a marker
+en:mature-cheddar,521,0.6986564299424184,0.6986564299424184,not a marker
+en:pomegranate-juice,1199,0.6972477064220184,0.6972477064220184,not a marker
+en:rhubarb,763,0.6972477064220184,0.6972477064220184,not a marker
+en:pasteurised-cow-s-milk,1565,0.6971246006389776,0.7003194888178914,not a marker
+en:caraway-seed,739,0.6968876860622463,0.6955345060893099,not a marker
+en:red-grape-juice,566,0.696113074204947,0.696113074204947,not a marker
+en:cider-vinegar,6976,0.695670871559633,0.6965309633027523,not a marker
+en:grana-padano,1158,0.6951640759930915,0.6951640759930915,not a marker
+en:sweet-potato,4868,0.695152013147083,0.6967953985209532,not a marker
+en:lentil-flour,613,0.6949429037520392,0.6949429037520392,not a marker
+en:quark,1445,0.6941176470588235,0.6941176470588235,not a marker
+en:mandarin,1974,0.693515704154002,0.6930091185410334,not a marker
+en:wholemeal-oat,5593,0.6930091185410334,0.6955122474521723,not a marker
+en:turmeric-powder,1380,0.6927536231884058,0.6927536231884058,not a marker
+en:sourdough-starter,2265,0.6927152317880795,0.693598233995585,not a marker
+en:guava,1498,0.692256341789052,0.692256341789052,not a marker
+en:cassava-flour,571,0.691768826619965,0.6935201401050788,not a marker
+en:bamboo-shoot,667,0.6911544227886057,0.6911544227886057,not a marker
+en:chickpea-flour,2909,0.6909590924716398,0.6916466139566861,not a marker
+en:golden-flax-seeds,879,0.6905574516496018,0.6985210466439136,not a marker
+en:pepper,69274,0.6904321967837861,0.6917313855126022,not a marker
+en:ginger,23590,0.6899533700720645,0.691225095379398,not a marker
+en:green-chili-pepper,2506,0.6899441340782123,0.6899441340782123,not a marker
+en:macadamia-nut,1614,0.6895910780669146,0.6895910780669146,not a marker
+en:flax,12177,0.6890038597355671,0.6940954258027429,not a marker
+en:flax-seed,11342,0.6884147416681361,0.6937929818374184,not a marker
+en:fruit-vegetable,146827,0.6867197450060275,0.6879048131474457,not a marker
+en:quinoa-flour,970,0.6865979381443299,0.6876288659793814,not a marker
+en:white-cabbage,2112,0.6860795454545454,0.6865530303030303,not a marker
+en:squid,831,0.6859205776173285,0.6859205776173285,not a marker
+en:boletus,1776,0.6852477477477478,0.6897522522522522,not a marker
+en:black-pepper,30532,0.6849207388968951,0.6863618498624394,not a marker
+en:apricot,7315,0.6847573479152427,0.6850307587149692,not a marker
+en:clove,8251,0.6844018906799176,0.6856138649860622,not a marker
+en:sesame,21941,0.6840618021056469,0.6862494872612916,not a marker
+en:crushed-tomato,1908,0.6839622641509434,0.6850104821802935,not a marker
+en:teuthida,841,0.6837098692033293,0.6837098692033293,not a marker
+en:must,3054,0.6827111984282908,0.683366077275704,not a marker
+fr:piment-doux,712,0.6825842696629213,0.6839887640449438,not a marker
+en:green-pepper,2406,0.6824605153782212,0.684954280964256,not a marker
+en:aniseed,2010,0.682089552238806,0.6835820895522388,not a marker
+en:grape-must,3012,0.6816069057104913,0.6822709163346613,not a marker
+en:apple,40852,0.6815088612552629,0.6820718691863311,not a marker
+en:malaceous-fruit,40851,0.6815010648454138,0.6820640865584686,not a marker
+en:fenugreek-seed,618,0.6812297734627831,0.6812297734627831,not a marker
+en:cep,1722,0.681184668989547,0.6858304297328688,not a marker
+en:feta,1059,0.6798866855524079,0.6808309726156752,not a marker
+en:cider,551,0.6787658802177858,0.6787658802177858,not a marker
+en:port,856,0.6787383177570093,0.6799065420560748,not a marker
+en:star-anise,1427,0.6783461807988788,0.6790469516468115,not a marker
+en:pod-and-seed-vegetable,38769,0.6778611777451057,0.6790218989398746,not a marker
+en:bulgur,1378,0.6770682148040639,0.6785195936139332,not a marker
+en:grapefruit-juice,762,0.6758530183727034,0.6758530183727034,not a marker
+en:evaporated-cane-juice,1523,0.6756401838476691,0.6762967826657912,not a marker
+en:seed,123303,0.6748416502437086,0.676601542541544,not a marker
+en:black-tea,3801,0.6745593264930282,0.6745593264930282,not a marker
+en:tofu,1649,0.6743480897513645,0.6943602183141298,not a marker
+en:pork-liver,1958,0.6741573033707865,0.6751787538304392,not a marker
+en:red-onion,2762,0.6741491672700941,0.6752353367125271,not a marker
+en:spring-water,2188,0.6727605118829981,0.6727605118829981,not a marker
+en:may-contain-one-and-more-of-the-following,582,0.6718213058419243,0.6718213058419243,not a marker
+en:cabbage,10741,0.6718182664556372,0.6730285820687086,not a marker
+en:apricot-puree,1447,0.6717346233586731,0.6724257083621286,not a marker
+en:white-rice,1584,0.6717171717171717,0.6723484848484849,not a marker
+en:pasteurised-whole-milk,1855,0.6706199460916442,0.6711590296495957,not a marker
+fr:marron,561,0.6702317290552585,0.6720142602495544,not a marker
+en:caraway,2720,0.66875,0.6691176470588235,not a marker
+en:red-wine-vinegar,2789,0.6679813553244891,0.6694155611330226,not a marker
+en:pineapple-juice,5281,0.6676765764059838,0.6678659344821056,not a marker
+en:sultana,2022,0.6676557863501483,0.6691394658753709,not a marker
+en:apple-pieces,839,0.6674612634088201,0.6674612634088201,not a marker
+en:seedless-grape,625,0.6672,0.6672,not a marker
+en:roasted-almonds,1917,0.667188315075639,0.667188315075639,not a marker
+en:hop-extract,1560,0.6666666666666666,0.6666666666666666,not a marker
+en:brewer-s-yeast,1769,0.6664782362916902,0.6659129451667609,not a marker
+en:chinese-cabbage,557,0.6660682226211849,0.6696588868940754,not a marker
+en:pecorino-romano,682,0.6656891495601173,0.6656891495601173,not a marker
+en:white-seedless-grape,637,0.6656200941915228,0.6656200941915228,not a marker
+en:water-chestnut,762,0.6653543307086615,0.6653543307086615,not a marker
+en:hard-cheese,1039,0.6641000962463908,0.6823869104908566,not a marker
+en:non-gmo-canola-oil,817,0.6634026927784578,0.6682986536107711,not a marker
+en:spinach,11985,0.6633291614518148,0.6649979140592407,not a marker
+en:pear,8092,0.6615175481957489,0.662135442412259,not a marker
+en:pecorino,1068,0.6601123595505618,0.6610486891385767,not a marker
+en:savoy-cabbage,861,0.6596980255516841,0.6596980255516841,not a marker
+en:pecan-nut,5841,0.6589625064201335,0.6594761171032357,not a marker
+en:coriander-seed,1594,0.6580928481806776,0.6599749058971142,not a marker
+en:mint,6245,0.6574859887910328,0.6574859887910328,not a marker
+en:non-iodised-salt,575,0.6573913043478261,0.6591304347826087,not a marker
+en:sugarcane-juice,1793,0.6569994422755159,0.6575571667596207,not a marker
+en:matcha,644,0.656832298136646,0.656832298136646,not a marker
+en:coffee,10997,0.6567245612439756,0.6569973629171593,not a marker
+en:mango,11338,0.6565531839830658,0.6565531839830658,not a marker
+en:fenugreek,3711,0.6561573699811372,0.6566963082727028,not a marker
+en:chopped-tomato,3714,0.6558966074313409,0.6569736133548735,not a marker
+en:barley-flakes,1479,0.6558485463150777,0.658553076402975,not a marker
+en:cumin-seeds,1339,0.655713218820015,0.655713218820015,not a marker
+en:dill,4201,0.6550821233039752,0.6560342775529636,not a marker
+en:wine-vinegar,9914,0.6549324188016946,0.6555376235626387,not a marker
+en:lysozyme-from-eggs,1240,0.6548387096774193,0.6556451612903226,not a marker
+en:black-sesame,664,0.6536144578313253,0.6551204819277109,not a marker
+en:lemongrass,3015,0.6530679933665008,0.6533996683250415,not a marker
+en:rye-flakes,1067,0.6522961574507966,0.6551077788191191,not a marker
+en:sheep,1183,0.6483516483516484,0.6491969568892646,not a marker
+en:walnut,7918,0.6478908815357414,0.6486486486486487,not a marker
+en:cod,2294,0.6477768090671316,0.6477768090671316,not a marker
+en:blood-orange,536,0.6473880597014925,0.6473880597014925,not a marker
+en:coriander,19624,0.64721769262128,0.6483897268650632,not a marker
+en:cocoa-bean,2528,0.6463607594936709,0.6471518987341772,not a marker
+en:fennel-seed,1404,0.646011396011396,0.6467236467236467,not a marker
+en:beans,1841,0.6442151004888648,0.645844649646931,not a marker
+en:lamb,559,0.6440071556350626,0.6457960644007156,not a marker
+en:habanero-chili,1320,0.6439393939393939,0.6446969696969697,not a marker
+en:dried-basil,615,0.6439024390243903,0.6439024390243903,not a marker
+en:tangerine-juice,626,0.6437699680511182,0.6437699680511182,not a marker
+en:tamari,1345,0.6431226765799256,0.6446096654275093,not a marker
+en:coconut-flour,664,0.6430722891566265,0.6430722891566265,not a marker
+en:mango-puree,3646,0.642622051563357,0.642622051563357,not a marker
+en:refined-sunflower-oil,1051,0.6422454804947669,0.6431969552806851,not a marker
+en:oregano,15407,0.6413967677029921,0.6430194067631596,not a marker
+en:coriander-leaf,5708,0.6403293622985283,0.6413805185704274,not a marker
+en:whole-wheat-flakes,850,0.64,0.64,not a marker
+en:apple-juice,15871,0.638775124440804,0.6396572364690316,not a marker
+en:avocado,1924,0.6382536382536382,0.6372141372141372,not a marker
+en:cumin,13369,0.6373700351559578,0.6387164335402797,not a marker
+en:e535,725,0.6372413793103449,0.6372413793103449,not a marker
+en:brassica,17675,0.637057991513437,0.637963224893918,not a marker
+en:apple-puree,5326,0.6366879459256478,0.6374389785955689,not a marker
+en:yellow-bell-pepper,1880,0.6361702127659574,0.6367021276595745,not a marker
+en:peach-puree,1180,0.6347457627118644,0.6364406779661017,not a marker
+en:galangal,1035,0.633816425120773,0.6347826086956522,not a marker
+en:cardamom,4909,0.6331228356080668,0.6345487879405174,not a marker
+en:e1105,2054,0.6329113924050633,0.633398247322298,not a marker
+en:mineral-water,2942,0.6329027872195785,0.6329027872195785,not a marker
+en:broccoli,5471,0.6322427344178395,0.6329738621824164,not a marker
+en:natural-mineral-water,2328,0.6314432989690721,0.6314432989690721,not a marker
+en:poultry-meat,1741,0.6312464101091326,0.6312464101091326,not a marker
+en:cocoa-nibs,883,0.6308040770101925,0.6330690826727067,not a marker
+en:elderflower,539,0.6307977736549165,0.6307977736549165,not a marker
+en:baby-spinach,576,0.6302083333333334,0.6302083333333334,not a marker
+en:celery-powder,1806,0.6301218161683277,0.6306755260243633,not a marker
+en:bay-leaf,6091,0.6274831718929568,0.6279757018551962,not a marker
+en:pumpkin,8764,0.627110908261068,0.6290506617982656,not a marker
+en:parboiled-rice,1313,0.6268088347296268,0.6268088347296268,not a marker
+en:cracked-black-pepper,857,0.6266044340723453,0.6266044340723453,not a marker
+en:dried-tomatoes,1821,0.6249313563975838,0.6265788028555739,not a marker
+en:fig,2642,0.6249053747161242,0.6245268735806208,not a marker
+en:brassica-rapa-l,590,0.6237288135593221,0.6237288135593221,not a marker
+en:pulp,1275,0.6227450980392157,0.6227450980392157,not a marker
+en:brown-rice,4998,0.6226490596238495,0.6234493797519007,not a marker
+en:red,539,0.62152133580705,0.62152133580705,not a marker
+en:coconut-water,2020,0.6212871287128713,0.6222772277227723,not a marker
+en:parsnip,2453,0.6212800652262536,0.625764370158989,not a marker
+en:marjoram,2786,0.6202440775305097,0.6238334529791816,not a marker
+en:orange-juice,10275,0.6190754257907543,0.6191727493917275,not a marker
+en:agave-syrup,3529,0.6180221025786342,0.61830546897138,not a marker
+en:long-grain-parboiled-rice,866,0.6177829099307159,0.6177829099307159,not a marker
+en:nutritional-yeast,946,0.6173361522198731,0.6236786469344608,not a marker
+en:thyme,10933,0.6168480746364219,0.6174883380590872,not a marker
+en:orange-pulp,888,0.615990990990991,0.615990990990991,not a marker
+en:edamame,812,0.6157635467980296,0.6194581280788177,not a marker
+en:allspice,2378,0.6156433978132885,0.6177460050462573,not a marker
+en:white-beans,2754,0.6151053013798112,0.6161946259985476,not a marker
+en:kaffir-lime,715,0.6139860139860139,0.6139860139860139,not a marker
+en:rosemary,7658,0.6134761034212588,0.6141290154087229,not a marker
+en:kale,2848,0.6134129213483146,0.6148174157303371,not a marker
+en:rocket,1252,0.6094249201277955,0.6094249201277955,not a marker
+en:diced-tomatoes-in-tomato-juice,854,0.607728337236534,0.607728337236534,not a marker
+en:fennel,4037,0.6051523408471637,0.6051523408471637,not a marker
+en:yellow-onion,800,0.605,0.6075,not a marker
+en:hot-chili-peppers,1105,0.604524886877828,0.604524886877828,not a marker
+en:pea,11559,0.6042045159615884,0.6048966173544424,not a marker
+en:green-jalapeno-peppers,558,0.6021505376344086,0.6021505376344086,not a marker
+en:plum,2947,0.6019681031557517,0.6026467594163556,not a marker
+en:microbial-coagulating-enzyme,4351,0.6017007584463342,0.6021604228912893,not a marker
+en:radicchio,765,0.6013071895424836,0.6013071895424836,not a marker
+en:minced-beef,692,0.6011560693641619,0.6011560693641619,not a marker
+en:rooibos,584,0.5993150684931506,0.5993150684931506,not a marker
+en:buckwheat-flour,2224,0.5980215827338129,0.5998201438848921,not a marker
+en:grilled-courgette,604,0.597682119205298,0.6059602649006622,not a marker
+en:banana,9840,0.5962398373983739,0.5970528455284553,not a marker
+en:black-cumin,504,0.5952380952380952,0.5972222222222222,not a marker
+en:to-protect-color,663,0.5942684766214178,0.5942684766214178,not a marker
+en:carrot-puree,510,0.592156862745098,0.592156862745098,not a marker
+en:unrefined-sugar,8368,0.5921367112810707,0.5951242829827916,not a marker
+en:sea-salt,75520,0.5921212923728814,0.5937102754237288,not a marker
+en:koji,1153,0.5897658282740676,0.5915004336513443,not a marker
+en:beet-sugar,1299,0.5896843725943033,0.5896843725943033,not a marker
+en:cherry-tomato,1516,0.5890501319261213,0.5943271767810027,not a marker
+en:yellow-carrot,653,0.5880551301684533,0.5895865237366003,not a marker
+en:fish,27099,0.5880290785637846,0.5885088010627698,not a marker
+en:wild-rice,609,0.5878489326765188,0.5878489326765188,not a marker
+en:chia,4847,0.5877862595419847,0.5886115122756345,not a marker
+en:quinoa,6516,0.5876304481276857,0.5897790055248618,not a marker
+en:basil,19130,0.5876110820700471,0.5887611082070047,not a marker
+en:chia-seed,4237,0.5850837856974275,0.5860278498937928,not a marker
+en:colour-retention-agent,1171,0.5849701110162254,0.5849701110162254,not a marker
+en:unrefined-cane-sugar,7655,0.5839320705421294,0.5870672762900065,not a marker
+en:powdered-cellulose-added-to-prevent-caking,554,0.5812274368231047,0.5812274368231047,not a marker
+en:garden-peas,2762,0.5811006517016655,0.5818247646632875,not a marker
+en:green-peas,4177,0.5810390232224084,0.5815178357672971,not a marker
+en:mussel,980,0.5795918367346938,0.5795918367346938,not a marker
+en:durum-wheat-flour,3061,0.5785690950669716,0.5788957856909507,not a marker
+en:buckwheat,4592,0.577308362369338,0.5790505226480837,not a marker
+en:tomato-pulp,1957,0.5769034236075626,0.5779253960143076,not a marker
+en:sunflower-seed,12189,0.5762572811551399,0.5808515874969234,not a marker
+en:black-bean,2645,0.5758034026465029,0.5761814744801512,not a marker
+en:turnip,1060,0.5745283018867925,0.5745283018867925,not a marker
+en:whiteleg-shrimp,600,0.5733333333333334,0.5733333333333334,not a marker
+en:chopped-tomatoes,1131,0.5720601237842617,0.5729442970822282,not a marker
+en:sundried-tomatoes,1084,0.5701107011070111,0.5728782287822878,not a marker
+en:avocado-oil,1204,0.5681063122923588,0.5681063122923588,not a marker
+en:herbes-de-provence,1528,0.5634816753926701,0.5641361256544503,not a marker
+en:himalayan-pink-salt,1250,0.5608,0.5608,not a marker
+en:lemon-balm,665,0.5593984962406015,0.5578947368421052,not a marker
+en:sifted-tomato,580,0.5586206896551724,0.5586206896551724,not a marker
+en:maple-syrup,3062,0.557805355976486,0.558458523840627,not a marker
+en:courgette,5888,0.5574048913043478,0.5591032608695652,not a marker
+en:cooked-grape-must,666,0.5570570570570571,0.5570570570570571,not a marker
+en:pink-salt,1364,0.5557184750733137,0.5557184750733137,not a marker
+en:salt-from-guerande,3531,0.5556499575191164,0.5559331634097989,not a marker
+en:kidney-bean,1400,0.555,0.555,not a marker
+en:pinto-beans,1331,0.5537190082644629,0.5559729526671675,not a marker
+en:wholemeal-rye-flour,1419,0.5532064834390416,0.5630725863284003,not a marker
+fr:farine-de-ble-type-65,622,0.5514469453376206,0.5514469453376206,not a marker
+en:tomato-juice,6754,0.5506366597571809,0.5506366597571809,not a marker
+en:pine-nuts,1912,0.5496861924686193,0.551255230125523,not a marker
+en:dried-apricots,957,0.5475444096133751,0.54858934169279,not a marker
+fr:bonite,1379,0.5474981870920957,0.5496736765772299,not a marker
+en:endive,735,0.5469387755102041,0.5469387755102041,not a marker
+en:wheat-flour-type-00,519,0.5433526011560693,0.5433526011560693,not a marker
+en:duck-fat,1401,0.5424696645253391,0.5424696645253391,not a marker
+en:iceberg-lettuce,590,0.5406779661016949,0.5406779661016949,not a marker
+en:apple-vinegar,1213,0.5399835119538334,0.5523495465787304,not a marker
+en:rock-salt,1266,0.5387045813586098,0.5458135860979463,not a marker
+en:skipjack-tuna,1336,0.5381736526946108,0.5404191616766467,not a marker
+en:chestnut,1361,0.5371050698016164,0.5378398236590742,not a marker
+en:curly-endive,503,0.536779324055666,0.536779324055666,not a marker
+en:mung-bean-sprout,544,0.5367647058823529,0.5367647058823529,not a marker
+en:red-bean,1966,0.534587995930824,0.5366225839267549,not a marker
+en:cauliflower,3220,0.534472049689441,0.5350931677018633,not a marker
+en:long-grain-rice,4749,0.5337965887555275,0.5337965887555275,not a marker
+en:himalayan-salt,1902,0.5325972660357519,0.5325972660357519,not a marker
+en:whole-grain-rice,2842,0.5320197044334976,0.5327234342012667,not a marker
+en:kombucha,561,0.5311942959001783,0.5311942959001783,not a marker
+en:red-quinoa,1019,0.5299313052011776,0.5338567222767419,not a marker
+en:oily-fish,12758,0.5261012697915034,0.5265715629408998,not a marker
+en:pumpkin-seed,5712,0.5259103641456583,0.5285364145658263,not a marker
+en:mung-bean,962,0.5239085239085239,0.5239085239085239,not a marker
+en:mackerel-fillet,514,0.5233463035019456,0.5233463035019456,not a marker
+en:pear-puree,1350,0.5214814814814814,0.5222222222222223,not a marker
+en:flower-honey,698,0.5200573065902578,0.5214899713467048,not a marker
+en:lavender,532,0.5169172932330827,0.5131578947368421,not a marker
+en:e579,1511,0.5155526141628061,0.5155526141628061,not a marker
+en:chickpea,10683,0.5132453430684265,0.5149302630347281,not a marker
+en:snow-pea,581,0.5129087779690189,0.5129087779690189,not a marker
+en:blonde-sugar,871,0.5109070034443168,0.5109070034443168,not a marker
+en:camomile,933,0.5101822079314041,0.5080385852090032,not a marker
+en:semolina,22876,0.5098793495366323,0.510797342192691,not a marker
+en:goji,942,0.5084925690021231,0.5095541401273885,not a marker
+en:black-olive,2988,0.5073627844712182,0.5080321285140562,not a marker
+bg:свинско-месо-от-врат,702,0.5056980056980057,0.5056980056980057,not a marker
+en:nigari,711,0.5049226441631505,0.5133614627285513,not a marker
+en:wholemeal-rye,919,0.5048966267682263,0.5081610446137106,not a marker
+en:blonde-cane-sugar,828,0.5036231884057971,0.5036231884057971,not a marker
+en:cashew-nuts,12341,0.5021473138319423,0.503038651648975,not a marker
+en:espelette-chili-pepper,925,0.5016216216216216,0.5016216216216216,not a marker
+en:cow-s-milk,14276,0.4974782852339591,0.4980386662930793,not a marker
+en:durum-wheat,21002,0.4973335872774022,0.49819064850966577,not a marker
+en:spelt-flour,2582,0.4953524399690163,0.5019364833462432,not a marker
+en:date,6720,0.49523809523809526,0.4967261904761905,not a marker
+en:olive,8357,0.4947947828168003,0.4944358023214072,not a marker
+en:pink-peppercorn,556,0.49460431654676257,0.49640287769784175,not a marker
+en:vegetables-in-variable-proportion,517,0.4932301740812379,0.4932301740812379,not a marker
+en:olive-oil,37802,0.49214327284270676,0.49301624252685045,not a marker
+en:thai-rice,672,0.4895833333333333,0.4895833333333333,not a marker
+en:salmon,5472,0.4872076023391813,0.48830409356725146,not a marker
+en:sweetcorn,1611,0.4860335195530726,0.4866542520173805,not a marker
+en:durum-wheat-semolina,17802,0.48084484889338275,0.4816874508482193,not a marker
+en:butternut-squash,1105,0.47782805429864256,0.47873303167420816,not a marker
+en:basmati-rice,1679,0.4776652769505658,0.4776652769505658,not a marker
+en:tuna,4777,0.4716349173121206,0.4731002721373247,not a marker
+en:spelt,2483,0.4712041884816754,0.4796616995569875,not a marker
+en:palm-sugar,2569,0.4706111327364733,0.4706111327364733,not a marker
+en:sesame-paste,3015,0.46733001658374795,0.4683250414593698,not a marker
+en:duck-meat,1105,0.4660633484162896,0.4660633484162896,not a marker
+en:wholemeal-spelt-flour,947,0.46462513199577615,0.47624076029567053,not a marker
+en:coconut-sugar,2415,0.4629399585921325,0.4629399585921325,not a marker
+en:animal-based-rennet,2022,0.4629080118694362,0.4629080118694362,not a marker
+en:hemp-seed,941,0.46014877789585545,0.461211477151966,not a marker
+en:coagulant,1480,0.4574324324324324,0.4614864864864865,not a marker
+en:coagulating-enzyme,23729,0.45602427409498925,0.45648784188124236,not a marker
+en:virgin-olive-oil,21396,0.45312207889325107,0.45401009534492426,not a marker
+en:extra-virgin-olive-oil,20182,0.45129323159250817,0.45218511544941037,not a marker
+en:white-corn,692,0.4508670520231214,0.4508670520231214,not a marker
+en:atlantic-salmon,2570,0.4501945525291829,0.4521400778210117,not a marker
+en:coffee-beans,516,0.4476744186046512,0.4476744186046512,not a marker
+en:sheeps-milk,2910,0.44673539518900346,0.447766323024055,not a marker
+en:aubergine,2782,0.4460819554277498,0.4475197699496765,not a marker
+en:summer-savory,1055,0.44549763033175355,0.44644549763033176,not a marker
+en:arabica-coffee,1307,0.43993879112471307,0.4407039020657995,not a marker
+en:corn-kernel,512,0.439453125,0.44140625,not a marker
+en:tahini,2006,0.4391824526420738,0.43968095712861416,not a marker
+en:lentils,5463,0.4385868570382574,0.4387699066447007,not a marker
+en:prune,1242,0.43800322061191627,0.4396135265700483,not a marker
+bg:сладък-червен-пипер,549,0.4371584699453552,0.4408014571948998,not a marker
+en:green-olive,2481,0.43087464731962916,0.4312777106005643,not a marker
+en:unrefined-salt,722,0.4307479224376731,0.4307479224376731,not a marker
+en:mackerel,1180,0.4288135593220339,0.4288135593220339,not a marker
+en:kombucha-culture,624,0.42788461538461536,0.42788461538461536,not a marker
+en:capers,1886,0.42735949098621423,0.42895015906680806,not a marker
+en:rennet,18891,0.4268699380657456,0.42734635540733684,not a marker
+en:whole-cane-sugar,663,0.42684766214177977,0.42684766214177977,not a marker
+en:saltwater-fish,3392,0.423938679245283,0.42452830188679247,not a marker
+en:vegetarian-rennet,4787,0.42239398370587006,0.42302068101107165,not a marker
+en:green-bean,4888,0.4208265139116203,0.42225859247135844,not a marker
+en:concentrated-agave-syrup,713,0.42075736325385693,0.4221598877980365,not a marker
+en:unrefined-sea-salt,787,0.420584498094028,0.4218551461245235,not a marker
+en:asparagus,1237,0.4147130153597413,0.4147130153597413,not a marker
+en:brussels-sprouts,543,0.4088397790055249,0.4088397790055249,not a marker
+en:cooked-chickpeas,1188,0.40824915824915825,0.40824915824915825,not a marker
+en:armagnac,1093,0.4062214089661482,0.4071363220494053,not a marker
+en:artichoke,1463,0.40601503759398494,0.4073820915926179,not a marker
+en:fresh-onions,734,0.40599455040871935,0.40735694822888285,not a marker
+en:microbial-rennet,4248,0.4053672316384181,0.4060734463276836,not a marker
+fr:noisettes-decortiquees,554,0.40252707581227437,0.40252707581227437,not a marker
+en:hops,6188,0.39059469941822883,0.390917905623788,not a marker
+en:green-lentils,1066,0.38367729831144465,0.38367729831144465,not a marker
+en:lima-bean,537,0.3649906890130354,0.36685288640595903,not a marker
+en:split-pea,584,0.3647260273972603,0.3664383561643836,not a marker
+en:brazil-nut,1509,0.36249171636845595,0.36249171636845595,not a marker
+en:ground-roasted-coffee,521,0.35892514395393477,0.35892514395393477,not a marker
+en:white-quinoa,650,0.35384615384615387,0.3553846153846154,not a marker
+en:peeled-tomatoes,608,0.3519736842105263,0.3519736842105263,not a marker
+en:e585,509,0.34577603143418467,0.34577603143418467,not a marker
+bg:пресен-чесън,762,0.33727034120734906,0.33727034120734906,not a marker
+en:varietal,539,0.3246753246753247,0.3228200371057514,not a marker
+en:goat-milk,2961,0.3242147922998987,0.32455251604187774,not a marker
+en:ground-coffee,1050,0.32095238095238093,0.32095238095238093,not a marker
+en:red-lentils,1468,0.3188010899182561,0.3188010899182561,not a marker
+en:duck,3276,0.3159340659340659,0.3159340659340659,not a marker
+en:sardine,1900,0.3068421052631579,0.3068421052631579,not a marker
+en:pasteurised-goat-milk,1354,0.2968980797636632,0.2968980797636632,not a marker
+en:kalamata-olive,544,0.29411764705882354,0.2959558823529412,not a marker
+en:penicillium,521,0.28982725527831094,0.28982725527831094,not a marker
+en:yellowfin-tuna,684,0.23976608187134502,0.23976608187134502,not a marker
+en:walnut-kernel,505,0.23366336633663368,0.23366336633663368,not a marker
+en:duck-liver,1956,0.2249488752556237,0.2249488752556237,not a marker
+en:cooking-water,734,0.17029972752043596,0.1771117166212534,not a marker
+en:duck-foie-gras,1740,0.15517241379310345,0.15517241379310345,not a marker
+en:lactic-and-aging-ferments,615,0.15121951219512195,0.15121951219512195,not a marker
+en:superior-quality-durum-wheat-semolina,1651,0.13930950938824954,0.13930950938824954,not a marker
+en:whole-durum-wheat-semolina,552,0.13768115942028986,0.13949275362318841,not a marker

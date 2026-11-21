@@ -1,0 +1,56 @@
+{
+  "products": 1090092,
+  "agreement_ungated": 0.99658,
+  "abstain_rate_gated": 0.01502,
+  "agreement_gated_where_assigned": 0.99718,
+  "abstain_reasons": {
+    "too_many_unknown_ingredients": 15869,
+    "non_food": 505
+  },
+  "confusion_label_by_replica": {
+    "0": {
+      "1": 31,
+      "2": 1,
+      "3": 8,
+      "4": 465
+    },
+    "1": {
+      "1": 125286,
+      "2": 0,
+      "3": 881,
+      "4": 17
+    },
+    "2": {
+      "1": 5,
+      "2": 63931,
+      "3": 873,
+      "4": 0
+    },
+    "3": {
+      "1": 606,
+      "2": 0,
+      "3": 195613,
+      "4": 1
+    },
+    "4": {
+      "1": 108,
+      "2": 14,
+      "3": 713,
+      "4": 701539
+    }
+  },
+  "single_marker_share_of_nova4": 0.2109,
+  "disagreements": 3723,
+  "top_disagreement_pairs": {
+    "label 3 / replica 1": 881,
+    "label 3 / replica 2": 873,
+    "label 3 / replica 4": 713,
+    "label 1 / replica 3": 606,
+    "label 4 / replica 0": 465,
+    "label 1 / replica 4": 108,
+    "label 1 / replica 0": 31,
+    "label 4 / replica 1": 17,
+    "label 2 / replica 4": 14,
+    "label 3 / replica 0": 8
+  }
+}

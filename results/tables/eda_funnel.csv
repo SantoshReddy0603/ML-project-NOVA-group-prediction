@@ -1,0 +1,8 @@
+stage,products
+Open Food Facts products,4797368
+with a NOVA label 1-4,1116015
+one row per barcode,1115994
+near-duplicates removed (cleaned pool),1090092
+"working set, sampled by recipe group",300000
+train,239997
+test (frozen),60003
