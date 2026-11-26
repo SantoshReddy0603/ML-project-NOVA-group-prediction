@@ -1,0 +1,17 @@
+{
+  "model": "random_forest",
+  "best_params": {
+    "max_features": 0.11959003138513692,
+    "min_samples_leaf": 1,
+    "max_depth": 60,
+    "class_weight": "balanced_subsample"
+  },
+  "cv_macro_f1": 0.9874025260609037,
+  "cv_std": 0.0025810325029850248,
+  "tune_rows": 40000,
+  "folds": 3,
+  "trials_finished": 13,
+  "trials_pruned": 7,
+  "tuning_seconds": 1523.8,
+  "trials_interrupted_by_suspend": 0
+}

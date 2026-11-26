@@ -1,0 +1,11 @@
+{
+  "model": "pca_logreg",
+  "best_params": {
+    "C": 1.0,
+    "n_components": 450
+  },
+  "cv_macro_f1": 0.9846203829071585,
+  "tune_rows": 239997,
+  "folds": 3,
+  "method": "grid search, see pca_study.py"
+}

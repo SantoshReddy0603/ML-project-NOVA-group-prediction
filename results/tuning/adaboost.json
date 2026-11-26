@@ -1,0 +1,17 @@
+{
+  "model": "adaboost",
+  "best_params": {
+    "depth": 5,
+    "n_estimators": 250,
+    "learning_rate": 0.4405848041067232,
+    "weight_power": 0.09953748025899001
+  },
+  "cv_macro_f1": 0.9729907769477794,
+  "cv_std": 0.0011882157145194957,
+  "tune_rows": 20000,
+  "folds": 3,
+  "trials_finished": 11,
+  "trials_pruned": 1,
+  "tuning_seconds": 4297.8,
+  "trials_interrupted_by_suspend": 0
+}

@@ -1,0 +1,19 @@
+{
+  "model": "catboost",
+  "best_params": {
+    "iterations": 850,
+    "learning_rate": 0.2835703804419903,
+    "depth": 6,
+    "l2_leaf_reg": 0.571826434244622,
+    "rsm": 0.270862816556248,
+    "weight_power": 0.08326381015675247
+  },
+  "cv_macro_f1": 0.988974279095189,
+  "cv_std": 0.0009703396664032256,
+  "tune_rows": 40000,
+  "folds": 3,
+  "trials_finished": 20,
+  "trials_pruned": 5,
+  "tuning_seconds": 5498.2,
+  "trials_interrupted_by_suspend": 0
+}

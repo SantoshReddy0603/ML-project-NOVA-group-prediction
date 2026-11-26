@@ -1,0 +1,34 @@
+{
+  "model": "decision_tree",
+  "best_params": {
+    "min_samples_leaf": 1,
+    "ccp_alpha": 6.309573444801929e-05
+  },
+  "cv_macro_f1": 0.9889402999542435,
+  "cv_std": 0.0016980009259389354,
+  "tune_rows": 100000,
+  "folds": 3,
+  "method": "grid + cost-complexity pruning, 1-SE rule",
+  "best_depth_config": {
+    "max_depth": 36,
+    "min_samples_leaf": 1,
+    "cv_f1": 0.9897142912538487,
+    "leaves": 429.0
+  },
+  "one_se_depth_config": {
+    "max_depth": 36,
+    "min_samples_leaf": 1,
+    "cv_f1": 0.9897142912538487,
+    "leaves": 429.0
+  },
+  "best_alpha": {
+    "ccp_alpha": 1.584893192461114e-05,
+    "cv_f1": 0.9893826053752705,
+    "leaves": 431.6666666666667
+  },
+  "one_se_alpha": {
+    "ccp_alpha": 6.309573444801929e-05,
+    "cv_f1": 0.9889402999542435,
+    "leaves": 201.66666666666666
+  }
+}

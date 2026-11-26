@@ -1,0 +1,21 @@
+{
+  "model": "xgboost",
+  "best_params": {
+    "n_estimators": 800,
+    "learning_rate": 0.06173570966514274,
+    "max_depth": 5,
+    "min_child_weight": 1.4647697806946456,
+    "colsample_bytree": 0.6065074670910191,
+    "subsample": 0.9993574564887242,
+    "reg_lambda": 0.2780902632830241,
+    "weight_power": 0.12918524264609665
+  },
+  "cv_macro_f1": 0.9913344452443166,
+  "cv_std": 0.0034138799652965613,
+  "tune_rows": 40000,
+  "folds": 3,
+  "trials_finished": 24,
+  "trials_pruned": 1,
+  "tuning_seconds": 2287.6,
+  "trials_interrupted_by_suspend": 1
+}

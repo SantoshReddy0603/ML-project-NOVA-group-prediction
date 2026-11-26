@@ -1,0 +1,20 @@
+{
+  "model": "lightgbm",
+  "best_params": {
+    "n_estimators": 400,
+    "learning_rate": 0.0720192300917215,
+    "num_leaves": 17,
+    "min_child_samples": 21,
+    "colsample_bytree": 0.5504861769422866,
+    "subsample": 0.9414251757375568,
+    "reg_lambda": 0.005701467358494379,
+    "weight_power": 0.188923900431056
+  },
+  "cv_macro_f1": 0.9935441269839359,
+  "cv_std": 0.0034508915821005715,
+  "tune_rows": 40000,
+  "folds": 3,
+  "trials_finished": 22,
+  "trials_pruned": 3,
+  "tuning_seconds": 1125.6
+}
