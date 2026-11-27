@@ -1,0 +1,64 @@
+{
+  "test_rows": 60003,
+  "lightgbm_test_errors": 84,
+  "any_of_9_models_wrong": 1647,
+  "all_9_models_wrong": 53,
+  "all_9_wrong_replica_disagrees": 12,
+  "lightgbm_provenance": {
+    "model": "lightgbm",
+    "label": "LightGBM",
+    "total_errors": 84,
+    "model_agrees_with_replica": 24,
+    "replica_abstains": 3,
+    "single_marker_boundary": 51,
+    "genuine_model_error": 6,
+    "share_agrees_with_replica": 0.2857142857142857,
+    "share_label_artefact_or_boundary": 0.9285714285714286
+  },
+  "family_comparison": {
+    "logreg_total_errors": 583,
+    "logreg_only_vs_lgbm": 512,
+    "logreg_only_all_deciders_dropped_count": 344,
+    "logreg_only_all_deciders_dropped_share": 0.6719,
+    "all_test_all_deciders_dropped_share": 0.063,
+    "dt_total_errors": 349,
+    "dt_only_vs_lgbm": 276,
+    "dt_only_all_deciders_dropped_share": 0.3152,
+    "dt_only_single_marker_share": 0.7283,
+    "outside_denseblock_cols_count": 2045
+  },
+  "oof_label_noise": {
+    "train_rows": 239997,
+    "per_class_thresholds_nova1_to_4": [
+      0.99149,
+      0.99222,
+      0.98887,
+      0.99719
+    ],
+    "total_oof_errors_raw": 466,
+    "total_oof_flagged": 42,
+    "total_oof_conf_ge_090": 161,
+    "total_oof_conf_ge_080": 224,
+    "flagged_share_of_train": 0.00018,
+    "flagged_replica_agrees_with_ensemble": 4,
+    "flagged_share_replica_agrees": 0.0952,
+    "flagged_by_stored_nova": {
+      "1": 6,
+      "2": 9,
+      "3": 4,
+      "4": 23
+    },
+    "flagged_by_predicted_nova": {
+      "1": 14,
+      "3": 21,
+      "4": 7
+    }
+  },
+  "live_off_audit_counts": {
+    "confirmed_model_error": 42,
+    "live_off_withheld_or_missing": 5,
+    "live_off_still_old_but_replica_matches_model": 3
+  },
+  "live_off_audit_total": 50,
+  "case_studies_count": 5
+}

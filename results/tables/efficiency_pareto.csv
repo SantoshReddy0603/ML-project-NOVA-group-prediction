@@ -1,0 +1,10 @@
+model,label,macro_f1,train_seconds,infer_ms_per_1k,size_mb,pareto_train,pareto_infer,pareto_size,pareto_any
+adaboost,AdaBoost (SAMME),0.978238716999459,3730.63,64.052,0.421,False,False,False,False
+catboost,CatBoost,0.9960333785004408,573.49,22.025,1.048,False,True,True,True
+decision_tree,Decision Tree,0.9912280223156631,84.3,2.577,0.014,True,True,True,True
+lightgbm,LightGBM,0.9978724511047621,168.27,48.502,1.25,True,True,True,True
+logreg,Logistic regression (dense block),0.9862436838631324,59.94,11.462,0.022,True,False,False,True
+pca_logreg,PCA + logistic regression (dense block),0.9856624947505614,50.04,9.574,0.87,True,False,False,True
+random_forest,Random Forest,0.9950510716664145,1287.44,29.427,40.225,False,False,False,False
+sklearn_gb,Gradient Boosting (sklearn),0.996363972563667,3180.2,107.707,2.389,False,False,False,False
+xgboost,XGBoost,0.9967551298387187,173.69,27.69,1.324,False,True,False,True

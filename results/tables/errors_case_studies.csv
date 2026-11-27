@@ -1,0 +1,6 @@
+case_type,barcode,product_name,stored_nova,lgbm_pred,lgbm_conf,dt_pred,logreg_pred,replica_ungated,replica_gated,abstain_reason,deciding_markers,ingredients_text_snippet,live_off_nova
+"NOVA 2 stored, LightGBM predicts 3",4316268695428,Kochschinken,2,3,0.9995,3,3,2,2,,ingredients/en:psyllium,"96% Schweinefleisch, Speisesalz, Zucker, Gewürze, Flohsamenschalen, Stabilisator: Natriumcitrate; Antioxidationsmittel: Natriumascorbat; Kon",2
+"NOVA 3 stored, LightGBM predicts 2",7898313920558,BEIJUBOM Tapioca Granulada Beijubom,3,2,0.5877,2,3,3,3,,ingredients/en:starch,"100% Tapioca granulada, Sem OGM, Sem glúten, Sem conservantes, Sem aditivos, Vegano",3
+"NOVA 3 stored, LightGBM predicts 1",3038359008641,Panzani concentre de tomates sans residu de pesticides 3x70g,3,1,0.9998,1,1,3,3,,categories/en:meal-kits,Purée de tomates double concentrée à 28%,3
+"NOVA 3 stored, LightGBM predicts 4",4670018009584,Чисы из вакаме с бананом,3,4,0.9999,4,4,4,4,,ingredients/en:fructose,"Водоросли сушеные Вакаме (Undaria pinnatifida), банан свежий, семена подсолнечника, семена льна, отруби овсяные, фруктоза, соль пищевая.",3
+"NOVA 4 stored, LightGBM predicts 3",6005366000309,Crinkle Cut Beetroot,4,3,0.9997,3,3,4,4,,ingredients/en:anti-foaming-agent,"Beetroot (60%), Water, Sugar, Vinegar, Acidity regulator, Salt, Antifoaming agent.",4

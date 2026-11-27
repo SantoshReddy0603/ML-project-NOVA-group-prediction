@@ -1,0 +1,57 @@
+{
+  "spearman_matrix": {
+    "LightGBM SHAP": {
+      "LightGBM SHAP": 1.0,
+      "XGBoost SHAP": 0.7326,
+      "CatBoost SHAP": 0.621,
+      "RF Impurity": 0.6373
+    },
+    "XGBoost SHAP": {
+      "LightGBM SHAP": 0.7326,
+      "XGBoost SHAP": 1.0,
+      "CatBoost SHAP": 0.5765,
+      "RF Impurity": 0.6638
+    },
+    "CatBoost SHAP": {
+      "LightGBM SHAP": 0.621,
+      "XGBoost SHAP": 0.5765,
+      "CatBoost SHAP": 1.0,
+      "RF Impurity": 0.5884
+    },
+    "RF Impurity": {
+      "LightGBM SHAP": 0.6373,
+      "XGBoost SHAP": 0.6638,
+      "CatBoost SHAP": 0.5884,
+      "RF Impurity": 1.0
+    }
+  },
+  "top20_jaccard": {
+    "LightGBM SHAP": {
+      "LightGBM SHAP": 1.0,
+      "XGBoost SHAP": 0.9048,
+      "CatBoost SHAP": 0.7391,
+      "RF Impurity": 0.3333
+    },
+    "XGBoost SHAP": {
+      "LightGBM SHAP": 0.9048,
+      "XGBoost SHAP": 1.0,
+      "CatBoost SHAP": 0.8182,
+      "RF Impurity": 0.3793
+    },
+    "CatBoost SHAP": {
+      "LightGBM SHAP": 0.7391,
+      "XGBoost SHAP": 0.8182,
+      "CatBoost SHAP": 1.0,
+      "RF Impurity": 0.3333
+    },
+    "RF Impurity": {
+      "LightGBM SHAP": 0.3333,
+      "XGBoost SHAP": 0.3793,
+      "CatBoost SHAP": 0.3333,
+      "RF Impurity": 1.0
+    }
+  },
+  "top50_lgbm_vs_xgb_jaccard": 0.7241,
+  "top50_lgbm_vs_cat_jaccard": 0.6393,
+  "top50_lgbm_vs_rf_jaccard": 0.3158
+}
