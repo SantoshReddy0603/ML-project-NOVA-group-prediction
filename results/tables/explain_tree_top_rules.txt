@@ -1,0 +1,40 @@
+|--- additives_n <= 0.50
+|   |--- ingredients_n <= 2.50
+|   |   |--- has_ingredients_text <= 0.50
+|   |   |   |--- cat=en:waters <= 0.50
+|   |   |   |   |--- class: 1
+|   |   |   |--- cat=en:waters >  0.50
+|   |   |   |   |--- class: 0
+|   |   |--- has_ingredients_text >  0.50
+|   |   |   |--- cat=en:alcoholic-beverages <= 0.50
+|   |   |   |   |--- cat=en:fats <= 0.50
+|   |   |   |   |   |--- truncated branch of depth 21
+|   |   |   |   |--- cat=en:fats >  0.50
+|   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |--- cat=en:alcoholic-beverages >  0.50
+|   |   |   |   |--- class: 2
+|   |--- ingredients_n >  2.50
+|   |   |--- ing=en:flavouring <= 0.50
+|   |   |   |--- ing=en:monosaccharide <= 0.50
+|   |   |   |   |--- ing=en:salt <= 0.50
+|   |   |   |   |   |--- truncated branch of depth 27
+|   |   |   |   |--- ing=en:salt >  0.50
+|   |   |   |   |   |--- truncated branch of depth 23
+|   |   |   |--- ing=en:monosaccharide >  0.50
+|   |   |   |   |--- class: 3
+|   |   |--- ing=en:flavouring >  0.50
+|   |   |   |--- class: 3
+|--- additives_n >  0.50
+|   |--- ing=en:flavouring <= 0.50
+|   |   |--- n_thickener_emulsifier <= 0.50
+|   |   |   |--- n_colour <= 0.50
+|   |   |   |   |--- ing=en:monosaccharide <= 0.50
+|   |   |   |   |   |--- truncated branch of depth 31
+|   |   |   |   |--- ing=en:monosaccharide >  0.50
+|   |   |   |   |   |--- class: 3
+|   |   |   |--- n_colour >  0.50
+|   |   |   |   |--- class: 3
+|   |   |--- n_thickener_emulsifier >  0.50
+|   |   |   |--- class: 3
+|   |--- ing=en:flavouring >  0.50
+|   |   |--- class: 3

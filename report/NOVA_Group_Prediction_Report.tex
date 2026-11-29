@@ -1,0 +1,567 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[margin=0.8in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage[colorlinks=true,linkcolor=navy,citecolor=navy,urlcolor=navy]{hyperref}
+
+\definecolor{navy}{HTML}{1C5CAB}
+\definecolor{accent}{HTML}{EB6834}
+\definecolor{muted}{HTML}{52514E}
+
+\graphicspath{{./}{../}}
+\captionsetup{font=small,labelfont=bf}
+\setlength{\parskip}{4pt}
+\setlength{\parindent}{0pt}
+
+\title{\textbf{How Processed Is This Food?}\\
+\large Predicting NOVA Processing Groups from Packaged-Food Data\\[4pt]
+\normalsize Machine Learning Project Report --- Topic 1}
+
+\author{
+  B Gagan Syam Reddy \and
+  Malikireddy Sai Ranga Reddy \and
+  Santosh Reddy V \and
+  Sai Rishi Kowsik
+}
+\date{November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We formulate and solve the multi-class prediction of NOVA food processing groups (1--4) using Open Food Facts (OFF), evaluated by macro-averaged F1 on a recipe-group-isolated frozen test split of 60,003 products. Across 10 benchmarked models, \textbf{LightGBM} achieves \textbf{0.9979 test macro-F1} (95\% CI: 0.9973--0.9984; accuracy: 0.9986; inference: 48.5 ms per 1,000 rows; serialized size: 1.25 MB). Critically, an independent replica of OFF's rule engine (\texttt{src/nova/rules/off\_nova.py}) reproduces \textbf{99.66\%} of 1,090,092 cleaned labels directly from ingredient, additive, and category taxonomy markers. Because the target is nearly a deterministic function of on-pack tags, all strong tree ensembles reach $\approx 0.995$--$0.998$ macro-F1, shifting the scientific focus to three systematic analyses: (\textbf{A}) exact Shapley ablation and an 8-model $\times$ 13-subset ladder showing Ingredients (+0.3057) and Category (+0.1771) carry almost all signal while Nutrition and Metadata add near-zero incremental lift; (\textbf{E}) error provenance and a 50-product live OFF verification proving 92.9\% (78/84) of LightGBM's test errors stem from stale OFF labels, abstention gates, or single-marker boundaries, while 67.2\% of Logistic Regression's excess errors occur where PCA/dense filtering drops rare deciding markers; and (\textbf{F}) multi-booster TreeSHAP, permutation vs.\ impurity bias diagnostics, and single-marker counterfactuals showing models directly recover OFF's marker hierarchy. All models, analyses, and live barcode lookup are integrated into a 5-page Streamlit application.
+\end{abstract}
+
+\tableofcontents
+
+% ==============================================================================
+\section{Dataset and Label Provenance}
+% ==============================================================================
+
+\subsection{Source, Licence, and Justification}
+We use the public Open Food Facts (OFF) product database exported on Hugging Face (\texttt{openfoodfacts/\allowbreak product-database}, \texttt{food.parquet}), downloaded on \textbf{2026-11-19T14:52:18Z} (1,116,015 extracted rows carrying valid NOVA 1--4; SHA-256 of extracted parquet: \texttt{35a1f67c65b7...}). The database is distributed under the \textbf{Open Database License (ODbL) 1.0} and its individual contents under the \textbf{Database Contents License (DbCL) 1.0}. OFF is uniquely suited to this task: it is the largest public packaged-food corpus with NOVA labels and simultaneously records every input modality named in the project brief---nutrition panels per 100\,g, structured additive tags, canonical ingredient tags and raw text, category hierarchies, and country/packaging/brand metadata.
+
+\subsection{How OFF Produces NOVA Labels: The Rule Replica Finding}
+Crucially for interpreting model quality, OFF does \emph{not} obtain NOVA groups from human raters per product. Instead, OFF's server (\texttt{Food.pm} / \texttt{Config\_off.pm}) computes \texttt{nova\_group} deterministically from taxonomy markers across \texttt{categories}, \texttt{ingredients}, \texttt{additives}, and \texttt{ingredients\_processing}. Starting from NOVA~1, the rule takes 4 if any group-4 marker matches, else 2 if any group-2 marker matches, else 3 if any group-3 marker matches, else 1, subject to abstention gates (missing ingredient text except plain waters, $>50\%$ unknown ingredients, missing category, or non-food).
+
+We built an independent replica (\texttt{src/nova/rules/off\_nova.py}) using OFF's Perl marker table and taxonomy snapshots (\texttt{off\_markers.json}) and evaluated it over all 1,090,092 cleaned products (strictly as an analysis instrument; replica outputs never enter model features):
+\begin{itemize}
+  \item \textbf{Ungated agreement:} \textbf{99.658\%} (only 3,723 disagreements across 1,090,092 products).
+  \item \textbf{Gated agreement:} \textbf{99.718\%} where assigned, with a \textbf{1.502\%} abstention rate (15,869 due to $>50\%$ unknown ingredients, 505 non-food).
+  \item \textbf{Single-marker fragility:} \textbf{21.09\%} of NOVA~4 products are classified as ultra-processed on the strength of a \emph{single} deciding marker tag.
+  \item \textbf{NOVA~3 boundary sensitivity:} The largest label-vs-replica disagreements involve NOVA~3: label~3 / replica~1 (881), label~3 / replica~2 (873), and label~3 / replica~4 (713), alongside label~1 / replica~3 (606) and label~4 / replica~0 non-food (465).
+\end{itemize}
+
+\begin{table}[H]
+\centering
+\small
+\caption{Data extraction, cleaning, and split funnel (all counts verified from \texttt{eda\_funnel.csv} and \texttt{cleaning\_log.json}).}
+\label{tab:funnel}
+\begin{tabular}{lrp{6.8cm}}
+\toprule
+Stage & Products & Notes \\
+\midrule
+Open Food Facts full dump & 4,797,368 & Hugging Face \texttt{food.parquet} (2026-11-19T14:52:18Z) \\
+Valid NOVA label 1--4 & 1,116,015 & Non-obsolete records with \texttt{nova\_group} $\in \{1,2,3,4\}$ \\
+Barcode deduplication & 1,115,994 & Latest \texttt{created\_t} kept per barcode (21 dropped) \\
+Near-duplicate removal & 1,090,092 & Deduplicated by normalised name, first brand, ingredients (25,902 dropped; 917,143 recipe groups) \\
+Working set (group-sampled) & 300,000 & Uniformly sampled by recipe cluster (251,961 groups) \\
+Training split (5 inner folds) & 239,997 & $\sim$48k per inner group fold (folds 0--4) \\
+Frozen test split & 60,003 & Held out strictly until final \texttt{train.py} evaluation \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ==============================================================================
+\section{Exploratory Data Analysis (Train/Pool Only)}
+% ==============================================================================
+
+All exploratory figures and statistics strictly exclude the 60,003 frozen test rows.
+
+\subsection{Class Imbalance, Coverage Artefacts, and Rule Sources}
+NOVA groups are heavily imbalanced across the non-test pool: \textbf{NOVA~4 accounts for 64.4\%} (663,457), \textbf{NOVA~3 for 18.2\%} (187,149), \textbf{NOVA~1 for 11.6\%} (119,026), and \textbf{NOVA~2 for 5.9\%} (60,457) (Figure~\ref{fig:eda_prior}). Consequently, a naive majority-class predictor reaches 64.27\% accuracy while scoring just 0.1956 macro-F1, motivating \textbf{macro-F1} as the primary ranking metric.
+
+Information coverage exposes a major structural artefact (Figure~\ref{fig:eda_cov}): \textbf{only 27.4\% of NOVA~2 products carry an ingredient list} (72.6\% lack ingredient text), whereas NOVA~3 and NOVA~4 carry ingredient text 100.0\% of the time (and NOVA~1 94.8\%). Because OFF's rule needs ingredient text to trigger NOVA~3/4 markers, products without ingredient text falling in culinary-ingredient categories (oils, fats, flours, sugars) default to NOVA~2---creating a predictive shortcut on \texttt{has\_ingredients\_text}. Figure~\ref{fig:eda_decided} confirms from the rule replica that 99.6\% of NOVA~2 labels are decided by \emph{category} markers alone, whereas NOVA~3 is driven by ingredients (93.1\%) and categories (37.7\%), and NOVA~4 by additives (75.5\%) and ingredients (87.9\%).
+
+\begin{figure}[H]
+\centering
+\begin{subfigure}[t]{0.48\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{results/figures/eda/class_prior.png}
+  \caption{Class distribution across the non-test pool (NOVA~4 = 64.4\%, NOVA~2 = 5.9\%).}
+  \label{fig:eda_prior}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.48\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{results/figures/eda/information_coverage.png}
+  \caption{Field completeness by NOVA class (72.6\% of NOVA~2 lack ingredient text).}
+  \label{fig:eda_cov}
+\end{subfigure}
+\caption{Class prior and modality coverage in Open Food Facts (frozen test split excluded).}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\begin{subfigure}[t]{0.46\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{results/figures/eda/decided_by_source.png}
+  \caption{Rule-replica marker sources deciding NOVA 2--4.}
+  \label{fig:eda_decided}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.52\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{results/figures/eda/nova4_by_tag.png}
+  \caption{P(NOVA 4 $|$ tag) for frequent additives and ingredient tags.}
+  \label{fig:eda_lift}
+\end{subfigure}
+\caption{Rule provenance and tag-level NOVA~4 concentration.}
+\end{figure}
+
+\subsection{Tag Lift, Label Drift, Nutrients, and Geographic/Temporal Skew}
+Plotting empirical $P(\text{NOVA } 4 \mid \text{tag})$ across tags appearing on $\ge 500$ products (Figure~\ref{fig:eda_lift}) separates OFF markers (clustering near 1.0) from ordinary probabilistic hints. Crucially, \texttt{en:wheat-protein} ($n = 6{,}219$) appears in 94.5\% stored NOVA~4 vs.\ 100.0\% in our rule replica---an example of \textbf{taxonomy drift} where OFF added a marker rule after older products had already been scored.
+
+Nutrition profiles (Table~\ref{tab:nutr_medians}, Figure~\ref{fig:eda_ecdf}) show clear distributional differences (e.g., median fat 86.7\,g for NOVA~2 cooking fats/oils; median salt 0.88\,g for NOVA~3 vs.\ 0.02\,g for NOVA~1; median sugars 7.14\,g for NOVA~4 vs.\ 2.10\,g for NOVA~3), yet wide overlaps across groups 1, 3, and 4 explain why nutrition alone cannot match tag-based markers. Finally, OFF exhibits strong geographic and temporal skew (Figure~\ref{fig:eda_country}): the United States (351k records) and France (284k) dominate the pool, and 2017/2020 import spikes are heavily weighted toward US bulk imports with higher NOVA~4 shares, meaning a naive chronological split would conflate time drift with country shift.
+
+\begin{table}[H]
+\centering
+\small
+\caption{Median nutrient values (g / 100\,g) by NOVA group on a 200k non-test reservoir sample (\texttt{eda\_nutrient\_medians.csv}).}
+\label{tab:nutr_medians}
+\begin{tabular}{lrrrrrr}
+\toprule
+NOVA Group & Sugars & Fat & Sat.\ Fat & Salt & Fiber & Proteins \\
+\midrule
+NOVA 1 (Unprocessed/minimal) & 3.10 & 0.89 & 0.10 & 0.02 & 2.20 & 3.50 \\
+NOVA 2 (Culinary ingredients) & 0.00 & 86.67 & 11.50 & 0.00 & 0.00 & 0.00 \\
+NOVA 3 (Processed foods) & 2.10 & 7.82 & 1.70 & 0.88 & 1.60 & 7.00 \\
+NOVA 4 (Ultra-processed) & 7.14 & 7.69 & 2.33 & 0.57 & 1.29 & 5.20 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\begin{subfigure}[t]{0.51\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{results/figures/eda/nutrient_ecdf.png}
+  \caption{Nutrient ECDFs by NOVA class (log-scaled above 1\,g).}
+  \label{fig:eda_ecdf}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.47\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{results/figures/eda/nova_by_country.png}
+  \caption{NOVA mix across top 10 countries.}
+  \label{fig:eda_country}
+\end{subfigure}
+\caption{Nutritional overlap and country skew across Open Food Facts.}
+\end{figure}
+
+% ==============================================================================
+\section{Cleaning, Preprocessing, and Leakage Prevention}
+% ==============================================================================
+
+All cleaning is executed in DuckDB (\texttt{src/nova/data/clean.py}) within a 2.5\,GB memory cap:
+\begin{enumerate}
+  \item \textbf{Barcode deduplication:} Keep the most recent \texttt{created\_t} row per barcode ($1{,}116{,}015 \to 1{,}115{,}994$).
+  \item \textbf{Sodium-to-salt imputation:} Fill missing \texttt{salt\_100g} from $2.5 \times \texttt{sodium\_100g}$ (1 row filled).
+  \item \textbf{Physical validity via NULLing (never clipping):} Out-of-bounds values are set to \texttt{NULL} rather than clipped, because a clipped boundary value mimics a valid measurement whereas \texttt{NULL} triggers an informative missingness signal. Rules applied sequentially: each macronutrient outside $[0, 100]$\,g (4,754 fat; 10,650 carbs; 5,169 sugars; 975 protein; 806 salt; 676 sat.\ fat; 316 fiber), energy outside $[0, 900]$\,kcal (11,939), $\text{sat.\ fat} > \text{fat} + 0.5$ (936), $\text{sugars} > \text{carbs} + 0.5$ (1,563), and full panel drop when $\text{fat}+\text{carbs}+\text{proteins}+\text{fiber}+\text{salt} > 105$\,g (19,619).
+  \item \textbf{Near-duplicate removal:} Products sharing normalised name, first brand, and normalised ingredient list keep a single representative (25,902 removed $\to$ 1,090,092 rows).
+  \item \textbf{Strict leakage guards:} \texttt{nova\_group}, \texttt{nova\_groups}, \texttt{nova\_groups\_tags}, and any tag matching prefix \texttt{en:nova} or \texttt{en:ultra-processed} (or containing \texttt{:nova-}) are excluded in \texttt{config.py} and asserted absent after feature construction.
+\end{enumerate}
+
+% ==============================================================================
+\section{Train/Test Split Design}
+% ==============================================================================
+
+Many packaged foods appear under multiple barcodes or retailer white-label brands with identical formulations. A naive row-level split would place copies of the same recipe in both training and test sets, artificially inflating evaluation scores. We therefore assign a recipe cluster identifier \texttt{group\_id = 'i\_' || md5(ingr\_norm)[:16]} whenever normalised ingredient text is non-empty (and barcode-level \texttt{c\_code} otherwise), yielding 917,143 distinct groups.
+
+We draw a uniform 300,000-row working sample by group (251,961 groups) so natural class priors are preserved (train: 11.79\% / 5.60\% / 18.42\% / 64.18\%; test: 11.68\% / 5.81\% / 18.23\% / 64.27\%) and matrix operations stay comfortably within 7.6\,GB RAM. Using stratified group splitting (\texttt{split.py}), 80\% (\textbf{239,997 rows}) form the training pool partitioned into 5 inner group folds ($\sim$47.7k--48.3k rows each) and 20\% (\textbf{60,003 rows}) form the \textbf{frozen test set}. All EDA, tuning, ablation, and model selection decisions use only inner folds; \texttt{train.py} evaluates the frozen test set once per model.
+
+% ==============================================================================
+\section{Feature Engineering}
+% ==============================================================================
+
+A single shared transformer (\texttt{FeatureBuilder} in \texttt{src/nova/features/build.py}) produces \textbf{2,569 sparse CSR \texttt{float32} features} (mean 146.5 non-zeros per test row; fit strictly on train in 60.7\,s). Using one builder guarantees identical preprocessing across offline benchmarking, ablations, and live inference in the Streamlit UI. Features are partitioned into five information groups to support Task~A ablation:
+\begin{itemize}
+  \item \textbf{N --- Nutrition (21 features):} 8 nutrients per 100\,g, 4 nutritional ratios (sugar/carbs, sat-fat/fat, protein/100\,kcal, fiber/100\,kcal), count of present nutrients, and 8 binary missingness flags.
+  \item \textbf{A --- Additives (311 features):} \texttt{additives\_n}, 10 EU E-number functional class counts (e.g., E100--199 colours, E400--499 thickeners/emulsifiers, E950--969 sweeteners), and multi-hot indicators for the top 300 additive tags (min train count 20).
+  \item \textbf{I --- Ingredients (1,587 features):} \texttt{ingredients\_n}, \texttt{unknown\_share}, \texttt{palm\_oil\_n}, \texttt{has\_\allowbreak ingredients\_\allowbreak text}, 7 processing flags (\texttt{proc\_modified}, \texttt{proc\_hydrolysed}, etc.), top 1,500 canonical \texttt{en:} ingredient tags, top 30 ingredient-analysis tags, and 64-dim TruncatedSVD over 1--2 gram TF-IDF of raw \texttt{ingredients\_\allowbreak text}. Using language-independent \texttt{en:} tags maps French, Spanish, and English labels to identical columns.
+  \item \textbf{C --- Category (456 features):} \texttt{n\_categories}, top 400 \texttt{categories\_tags}, and up to 60 \texttt{food\_\allowbreak groups\_\allowbreak tags} (55 passing $\text{min\_count}=20$).
+  \item \textbf{M --- Metadata (194 features):} \texttt{brand\_log\_count}, \texttt{has\_brand}, 32-dim TF-IDF+SVD on \texttt{product\_\allowbreak name}, and top country/\allowbreak label/\allowbreak packaging tags (40/60/60 caps).
+\end{itemize}
+
+Gradient-boosted trees consume sparse CSR matrices with native \texttt{NaN} handling. Scikit-learn tree ensembles and linear models receive \texttt{fill\_missing(X, -1.0)}, which is unambiguous because all nutrients are non-negative and paired with explicit \texttt{missing\_*} flags.
+
+% ==============================================================================
+\section{Model Setup, Tuning, and Selection Studies}
+% ==============================================================================
+
+\subsection{Benchmark Suite and Tuning Protocol}
+We implement all required models plus a Majority baseline: Decision Tree, Random Forest, Logistic Regression (dense block), PCA + Logistic Regression, AdaBoost (SAMME), scikit-learn Gradient Boosting, XGBoost, LightGBM, and CatBoost. Hyperparameters are tuned via Optuna TPE maximizing 3-fold group-CV macro-F1 on stratified training subsamples (40k rows for RF/LGBM/XGB/CatBoost; 20k rows for AdaBoost and sklearn GB due to runtime), with median pruning and soft inverse-frequency sample weights $w_i = w_{\text{bal}}(y_i)^p$ ($p \in [0, 1]$). Tuned weights converged to mild reweighting ($p \in [0.08, 0.20]$). Each tuned configuration is refit on all 239,997 training rows. We also evaluate OOF-fitted coordinate-ascent log-probability offsets (\texttt{decision.py}) to test whether post-hoc threshold tuning improves macro-F1.
+
+\begin{table}[H]
+\centering
+\scriptsize
+\caption{Selected hyperparameters and 3-fold group-CV scores (\texttt{results/tuning/*.json}).}
+\label{tab:tuning}
+\begin{tabular}{lrrrp{7.1cm}}
+\toprule
+Model & Tune rows & Trials (fin/prun) & CV Macro-F1 & Selected Hyperparameters \\
+\midrule
+LightGBM & 40,000 & 22 / 3 & 0.9935 & \texttt{n\_est}=400, \texttt{lr}=0.072, \texttt{leaves}=17, \texttt{min\_child}=21, \texttt{col}=0.55, \texttt{sub}=0.94, $\lambda$=0.0057, $p$=0.189 \\
+XGBoost & 40,000 & 24 / 1 & 0.9913 & \texttt{n\_est}=800, \texttt{lr}=0.062, \texttt{depth}=5, \texttt{min\_child\_w}=1.46, \texttt{col}=0.61, \texttt{sub}=0.999, $\lambda$=0.278, $p$=0.129 \\
+CatBoost & 40,000 & 20 / 5 & 0.9890 & \texttt{iter}=850, \texttt{lr}=0.284, \texttt{depth}=6, \texttt{l2}=0.572, \texttt{rsm}=0.271, $p$=0.083 \\
+Sklearn GB & 20,000 & 11 / 1 & 0.9888 & \texttt{n\_est}=400, \texttt{lr}=0.142, \texttt{depth}=5, \texttt{sub}=0.980, \texttt{max\_feat}=0.121, $p$=0.196 \\
+Random Forest & 40,000 & 13 / 7 & 0.9874 & \texttt{n\_est}=300 (refit), \texttt{max\_feat}=0.120, \texttt{min\_leaf}=1, \texttt{depth}=60, \texttt{class\_weight}=\texttt{balanced\_subsample} \\
+AdaBoost (SAMME) & 20,000 & 11 / 1 & 0.9730 & \texttt{depth}=5, \texttt{n\_est}=250, \texttt{lr}=0.441, $p$=0.100 \\
+Decision Tree & 100,000 & grid+1-SE & 0.9889 & \texttt{min\_samples\_leaf}=1, \texttt{ccp\_alpha}=$6.31\times 10^{-5}$ (195 refit leaves) \\
+LogReg (dense) & 239,997 & grid & 0.9863 & \texttt{DenseBlock}(400), StandardScaler, \texttt{C}=1.0 \\
+PCA + LogReg & 239,997 & grid+1-SE & 0.9846 & \texttt{DenseBlock}(400), \texttt{n\_components}=450 (99.55\% var), \texttt{C}=1.0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Decision Tree Pruning and PCA Pipeline Studies}
+For the Decision Tree (\texttt{tree\_study.py}, 100k stratified subsample, 3 folds), Stage~1 sweeps $\text{max\_depth} \in [2, 50]$ and $\text{min\_samples\_leaf} \in \{1, 5, 20\}$, peaking at depth 36 with $\text{min\_samples\_leaf}=1$ (CV F1 = 0.9897, 429 leaves). Stage~2 sweeps cost-complexity $\alpha$; applying the \textbf{1-SE rule} picks $\texttt{ccp\_alpha} = 6.31 \times 10^{-5}$, cutting CV tree size in half (from 431.7 leaves at 0.9894 to \textbf{201.7 leaves at 0.9889}, a 0.00044 F1 trade-off; 195 leaves on full 240k refit) (Figure~\ref{fig:dt_study}).
+
+Because PCA requires dense mean-centering---making the full $240\text{k} \times 2{,}569$ sparse matrix ($\sim$5\,GB dense float64) infeasible---we construct a 524-column dense block (\texttt{DenseBlock(400)}: all 124 continuous/count/SVD columns plus the 400 most frequent binary tags). Explained variance requires 257, 317, and 419 components for 90\%, 95\%, and 99\% variance, respectively (Figure~\ref{fig:pca_study}). The 1-SE pick $k=450$ (99.55\% variance) yields CV macro-F1 \textbf{0.9846} vs.\ \textbf{0.9863} without PCA for Logistic Regression, and dramatically harms LightGBM (0.8839 at $k=10$, 0.9343 at $k=40$, 0.9570 at $k=300$ vs.\ \textbf{0.9908} without PCA on the same block) because linear projections smear crisp sparse indicator markers across dense axes.
+
+\begin{figure}[H]
+\centering
+\begin{subfigure}[t]{0.44\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{results/figures/models/decision_tree_tuning.png}
+  \caption{Decision Tree depth and 1-SE pruning curves.}
+  \label{fig:dt_study}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.54\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{results/figures/models/pca_study.png}
+  \caption{Dense-block PCA variance, LR/LGBM sensitivity, and PC1/PC2.}
+  \label{fig:pca_study}
+\end{subfigure}
+\caption{Model selection studies for tree regularisation and dimensionality reduction.}
+\end{figure}
+
+% ==============================================================================
+\section{Benchmark Results and Model Efficiency (Task C)}
+% ==============================================================================
+
+Tables~\ref{tab:bench_main}--\ref{tab:bench_extra} summarize every required and novel metric across all 10 models on the 60,003 frozen test rows, alongside Figure~\ref{fig:cm_grid} showing row-normalized confusion matrices. \textbf{LightGBM ranks first with 0.9979 macro-F1} (95\% CI: 0.9973--0.9984), followed by XGBoost (0.9968), sklearn Gradient Boosting (0.9964), and CatBoost (0.9960). OOF-tuned threshold offsets yield tiny gains for CatBoost ($0.9960 \to 0.9962$) and XGBoost ($0.9968 \to 0.9969$) while leaving LightGBM unchanged at 0.9979 (0.99791 vs.\ 0.99787). LightGBM also achieves the lowest ordinal MAE (0.0020), highest quadratic-weighted kappa (0.9982), lowest ECE (0.0005), and 0.9999 UPF recall at 95\% precision.
+
+\begin{table}[H]
+\centering
+\scriptsize
+\caption{Primary test benchmark across all 10 models ($n = 60{,}003$; sorted by test macro-F1).}
+\label{tab:bench_main}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Model & Macro-F1 & 95\% CI & Accuracy & Weighted F1 & OvR AUC & Train (s) & Infer (ms/1k) \\
+\midrule
+\textbf{LightGBM} & \textbf{0.9979} & 0.9973--0.9984 & \textbf{0.9986} & \textbf{0.9986} & \textbf{0.9999} & 168.3 & 48.5 \\
+XGBoost & 0.9968 & 0.9961--0.9974 & 0.9979 & 0.9979 & 0.9999 & 173.7 & 27.7 \\
+Gradient Boosting (sklearn) & 0.9964 & 0.9957--0.9970 & 0.9977 & 0.9977 & 0.9998 & 3180.2 & 107.7 \\
+CatBoost & 0.9960 & 0.9953--0.9967 & 0.9976 & 0.9976 & 0.9999 & 573.5 & 22.0 \\
+Random Forest & 0.9951 & 0.9943--0.9957 & 0.9967 & 0.9967 & 0.9999 & 1287.4 & 29.4 \\
+Decision Tree (pruned) & 0.9912 & 0.9902--0.9922 & 0.9942 & 0.9942 & 0.9988 & 84.3 & \textbf{2.6} \\
+LogReg (dense block) & 0.9862 & 0.9850--0.9875 & 0.9903 & 0.9903 & 0.9993 & 59.9 & 11.5 \\
+PCA + LogReg (dense block) & 0.9857 & 0.9844--0.9868 & 0.9898 & 0.9898 & 0.9993 & \textbf{50.0} & 9.6 \\
+AdaBoost (SAMME) & 0.9782 & 0.9769--0.9796 & 0.9818 & 0.9819 & 0.9945 & 3730.6 & 64.1 \\
+Majority class & 0.1956 & 0.1949--0.1963 & 0.6427 & 0.5029 & 0.5000 & 0.1 & 0.0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\scriptsize
+\caption{Per-class F1, footprint, and novel ordinal/calibration/operational metrics on the frozen test set.}
+\label{tab:bench_extra}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Model & N1 F1 & N2 F1 & N3 F1 & N4 F1 & Ord.\ MAE & QWK & ECE & UPF R@P95 & Size (MB) \\
+\midrule
+LightGBM & 0.9979 & 0.9976 & 0.9966 & 0.9994 & 0.0020 & 0.9982 & 0.0005 & 0.9999 & 1.250 \\
+XGBoost & 0.9959 & 0.9964 & 0.9957 & 0.9990 & 0.0036 & 0.9965 & 0.0026 & 0.9998 & 1.324 \\
+Gradient Boosting (sklearn) & 0.9961 & 0.9954 & 0.9950 & 0.9989 & 0.0037 & 0.9965 & 0.0011 & 0.9998 & 2.389 \\
+CatBoost & 0.9953 & 0.9954 & 0.9943 & 0.9991 & 0.0037 & 0.9968 & 0.0026 & 0.9999 & 1.048 \\
+Random Forest & 0.9942 & 0.9948 & 0.9928 & 0.9984 & 0.0053 & 0.9951 & 0.0176 & 0.9999 & 40.225 \\
+Decision Tree (pruned) & 0.9884 & 0.9913 & 0.9879 & 0.9973 & 0.0094 & 0.9911 & 0.0009 & 0.9980 & 0.014 \\
+LogReg (dense block) & 0.9850 & 0.9852 & 0.9801 & 0.9946 & 0.0149 & 0.9863 & 0.0007 & 0.9983 & 0.022 \\
+PCA + LogReg (dense block) & 0.9828 & 0.9868 & 0.9786 & 0.9945 & 0.0158 & 0.9855 & 0.0011 & 0.9982 & 0.870 \\
+AdaBoost (SAMME) & 0.9697 & 0.9950 & 0.9587 & 0.9895 & 0.0284 & 0.9744 & 0.7071 & 0.9799 & 0.421 \\
+Majority class & 0.0000 & 0.0000 & 0.0000 & 0.7825 & 0.6491 & 0.0000 & 0.3573 & 0.0000 & 0.000 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{results/figures/errors/confusion_matrices.png}
+\caption{Row-normalised test confusion matrices across all 10 benchmark models ($n = 60{,}003$).}
+\label{fig:cm_grid}
+\end{figure}
+
+Figure~\ref{fig:pareto} plots Task~C's efficiency Pareto frontier across training time, inference latency, and model footprint. \textbf{LightGBM} and the pruned \textbf{Decision Tree} are Pareto-optimal on all three axes (DT achieves 0.9912 F1 at 2.6\,ms/1k and 14\,KB---19$\times$ faster inference and 89$\times$ smaller than LightGBM for 0.66 points of F1). \textbf{CatBoost} sits on the inference and size frontiers (22.0\,ms/1k, 1.05\,MB), \textbf{XGBoost} sits on the inference frontier (27.7\,ms/1k), and \textbf{LogReg}/\textbf{PCA+LogReg} anchor the fast-training frontier (59.9\,s / 50.0\,s). By contrast, Random Forest (40.2\,MB, 1,287\,s), sklearn GB (3,180\,s, 107.7\,ms/1k), and AdaBoost (3,731\,s, 0.707 ECE) are strictly dominated on every axis.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{results/figures/efficiency/pareto_frontier.png}
+\caption{Task C efficiency Pareto frontier across training seconds, inference ms/1k, and serialized size.}
+\label{fig:pareto}
+\end{figure}
+
+% ==============================================================================
+\section{Additional Graded Analyses (A, E, F) and Interactive UI}
+% ==============================================================================
+
+\subsection{Analysis A: Feature Ablation and Exact Shapley Attribution}
+To quantify how much of the NOVA label each modality recovers, we evaluate LightGBM over all $2^5 - 1 = 31$ non-empty subsets of $\{N, A, I, C, M\}$ across 3 seeds on 60k rows from inner folds 1--4, scored on inner fold~0 (never touching test), and compute exact cooperative-game \textbf{Shapley values} anchored at the majority baseline (0.1957). By Shapley additivity, the five contributions sum exactly to $+0.7998 = 0.9955 - 0.1957$ (discrepancy $1.1\times 10^{-16}$).
+
+\begin{figure}[H]
+\centering
+\begin{subfigure}[t]{0.49\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{results/figures/ablation/shapley_macro_f1.png}
+  \caption{Overall macro-F1 Shapley values (3-seed mean $\pm$ SD).}
+  \label{fig:shapley_all}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.49\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{results/figures/ablation/shapley_by_class.png}
+  \caption{Per-class Shapley F1 attribution across NOVA 1--4.}
+  \label{fig:shapley_cls}
+\end{subfigure}
+\caption{Exact Shapley value decomposition across the 5 information groups.}
+\end{figure}
+
+As shown in Figure~\ref{fig:shapley_all}, \textbf{Ingredients (\texttt{I}) leads with $+0.3057$ (38.2\%)}, followed by \textbf{Category (\texttt{C}) at $+0.1771$ (22.1\%)}, \textbf{Nutrition (\texttt{N}) at $+0.1366$ (17.1\%)}, \textbf{Metadata (\texttt{M}) at $+0.1195$ (14.9\%)}, and \textbf{Additives (\texttt{A}) at $+0.0608$ (7.6\%)}. Splitting by class (Figure~\ref{fig:shapley_cls}) resolves the apparent surprise of \texttt{C} and \texttt{N} outranking \texttt{A} globally:
+\begin{itemize}
+  \item \textbf{NOVA~2} is driven primarily by \textbf{Category} ($+0.3116$) and Ingredients ($+0.2650$) while Additives contribute almost nothing ($+0.0106$), reflecting the rule artefact that 72.6\% of NOVA~2 products have no ingredient text and are recognized via culinary-ingredient categories.
+  \item \textbf{NOVA~3} is dominated by \textbf{Ingredients} ($+0.4629$) and \textbf{Additives} ($+0.1674$).
+  \item \textbf{NOVA~4} starts near 0.78 F1 from the majority baseline; Ingredients ($+0.1179$) and Additives ($+0.0405$) account for 73\% of its remaining gain.
+  \item \textbf{N} and \textbf{M} score decently when isolated (\texttt{N}=0.678, \texttt{M}=0.618) via correlations (sugar/salt profiles, country/brand priors), which inflates their cooperative Shapley credit on small subsets, even though they add virtually nothing once \texttt{I} and \texttt{C} are present.
+\end{itemize}
+
+To test systematic cross-model generality, we train all 8 non-trivial benchmark models with tuned parameters across a 13-configuration ladder (single groups, cumulative $\text{N} \to \text{NA} \to \text{NAI} \to \text{NAIC} \to \text{NAICM}$, and leave-one-out; Figure~\ref{fig:ablation_heat}--\ref{fig:ablation_loo}). Across every model family, performance jumps steeply upon adding \texttt{I} ($0.71$--$0.78 \to 0.94$--$0.97$) and saturates at \texttt{NAIC} (LightGBM 0.9965 vs.\ 0.9962 full). Leave-one-out drops prove that \textbf{dropping \texttt{I} causes a severe 0.1063--0.1386 F1 collapse across all 8 models}, \textbf{dropping \texttt{C} drops 0.0229--0.0366}, \textbf{dropping \texttt{A} drops 0.0065--0.0392} (largest on AdaBoost and DT, smallest on LightGBM which infers many additives from ingredient tags/SVD), whereas \textbf{dropping \texttt{N} or \texttt{M} changes macro-F1 by $\le 0.0015$} (with \texttt{-M} slightly improving LightGBM, XGBoost, RF, DT, and sklearn GB by 0.0002--0.0005). Linking back to our PCA study, sparse tag markers (\texttt{I}, \texttt{A}, \texttt{C}) contain isolated exact rules that dense linear projection destroys.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{results/figures/ablation/ladder_heatmap.png}
+\caption{Cross-model ablation ladder (8 models $\times$ 13 feature subsets, fold 0 validation macro-F1).}
+\label{fig:ablation_heat}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\begin{subfigure}[t]{0.49\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{results/figures/ablation/cumulative_curve.png}
+  \caption{Cumulative recovery: $\text{N} \to \text{NA} \to \text{NAI} \to \text{NAIC} \to \text{NAICM}$.}
+  \label{fig:ablation_cum}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.49\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{results/figures/ablation/leave_one_out_drop.png}
+  \caption{Leave-one-out macro-F1 drop across all 8 models.}
+  \label{fig:ablation_loo}
+\end{subfigure}
+\caption{Cumulative recovery and leave-one-out sensitivity across model families.}
+\end{figure}
+
+\subsection{Analysis E: Error Provenance, Family Differences, and Label-Noise Audit}
+Across the 60,003 test products, 1,647 are misclassified by at least one of the 9 non-majority models and 53 are missed by all 9 (Figure~\ref{fig:err_overlap}). LightGBM makes only \textbf{84 errors} across 60,003 test rows. Decomposing errors against our rule replica (Figure~\ref{fig:err_prov}) shows that \textbf{92.9\% (78/84) of LightGBM's errors are label artefacts or single-marker boundaries}:
+\begin{itemize}
+  \item \textbf{24 (28.6\%)} occur where LightGBM \emph{agrees with our rule replica} against OFF's stored label (stale labels or taxonomy drift).
+  \item \textbf{3 (3.6\%)} occur where OFF's gated rule replica abstains.
+  \item \textbf{51 (60.7\%)} lie on single-marker boundaries (\texttt{n\_deciding\_markers == 1}).
+  \item Only \textbf{6 errors (7.1\%, or 0.01\% of the test set)} are genuine multi-marker model mistakes.
+\end{itemize}
+
+\begin{figure}[H]
+\centering
+\begin{subfigure}[t]{0.49\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{results/figures/errors/label_provenance.png}
+  \caption{Provenance of test errors across all 9 models.}
+  \label{fig:err_prov}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.49\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{results/figures/errors/error_overlap.png}
+  \caption{Model error consensus and pairwise Jaccard overlap.}
+  \label{fig:err_overlap}
+\end{subfigure}
+\caption{Error provenance and cross-model error clustering on the frozen test set.}
+\end{figure}
+
+Comparing error profiles across model families (Figure~\ref{fig:err_fam}) explains \emph{why} simpler pipelines lag: among the 512 test products where Logistic Regression fails while LightGBM succeeds, \textbf{67.2\% (344/512) have all of their deciding OFF markers excluded by \texttt{DenseBlock(400)}}---a \textbf{10.7$\times$ enrichment} over the 6.3\% rate across all test products. Similarly, among the 276 Decision-Tree-only errors, \textbf{72.8\%} are single-marker boundaries pruned away by \texttt{ccp\_alpha}. Across product characteristics (Figure~\ref{fig:err_char}), errors concentrate in products with 1--10 ingredients (sparse/borderline recipes) and products \emph{with} ingredient text (because products without text fall into the missing-text NOVA~2 shortcut, where error rates drop near zero).
+
+\begin{figure}[H]
+\centering
+\begin{subfigure}[t]{0.49\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{results/figures/errors/family_comparison.png}
+  \caption{Class-pair errors and \texttt{DenseBlock(400)} marker omission.}
+  \label{fig:err_fam}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.49\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{results/figures/errors/error_by_characteristics.png}
+  \caption{Test error rate by ingredient count, text, missingness, country.}
+  \label{fig:err_char}
+\end{subfigure}
+\caption{Mechanistic contrast of family failures and product characteristics.}
+\end{figure}
+
+Using confident learning on the 3-booster out-of-fold ensemble over all 239,997 training products (per-class mean self-confidence thresholds $[0.9915, 0.9922, 0.9889, 0.9972]$), we flag \textbf{42 high-confidence OOF disagreements} (and 161 at $\ge 0.90$, 224 at $\ge 0.80$; Figure~\ref{fig:err_oof}). Live API verification against \texttt{world.openfoodfacts.org} on \textbf{50/50} sampled products (35 OOF-flagged + 15 LightGBM test errors, zero HTTP errors; Figure~\ref{fig:err_live}) reveals three patterns: (a) \textbf{5 products (10\%)} now return 404/withheld on live OFF---every one is a misclassified \emph{non-food} item (e.g., \texttt{elmex} toothpaste, dog food, mouthwash, shaving foam) previously stored as NOVA~1; (b) \textbf{3 products (6\%)} still carry stale stored NOVA~3 on OFF even though our replica and boosters both predict NOVA~4 due to \texttt{modified-starch} or \texttt{textured-soy} markers; and (c) \textbf{42 products (84\%)} confirm real model misses where live OFF matches the stored label, predominantly rare single-marker tags like \texttt{en:sequestrant}, \texttt{en:carbonating-agent}, or \texttt{en:mechanically-separated-meat} below our 1,500-tag ingredient vocabulary cap. Table~\ref{tab:case_studies} details 5 concrete NOVA~3 boundary case studies.
+
+\begin{figure}[H]
+\centering
+\begin{subfigure}[t]{0.52\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{results/figures/errors/label_noise_oof.png}
+  \caption{Confident-learning OOF flags across 239,997 train rows.}
+  \label{fig:err_oof}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.46\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{results/figures/errors/off_live_audit.png}
+  \caption{Live OFF API verification ($n = 50$, 0 HTTP errors).}
+  \label{fig:err_live}
+\end{subfigure}
+\caption{Training label-noise flagging and live Open Food Facts verification.}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\scriptsize
+\caption{Five NOVA~2/3/4 test boundary case studies (\texttt{errors\_case\_studies.csv}).}
+\label{tab:case_studies}
+\begin{tabularx}{\textwidth}{llcccclX}
+\toprule
+Barcode & Product & Stored & LGBM & Replica & Live & Deciding Marker & Diagnosis \\
+\midrule
+\texttt{4316268695428} & Kochschinken & 2 & 3 & 2 & --- & \texttt{en:psyllium} & Pork/sugar/additives recipe; NOVA~2 stored label artefact \\
+\texttt{7898313920558} & Tapioca Granulada & 3 & 2 & 3 & 3 & \texttt{en:starch} & Pure tapioca starch; borderline culinary starch vs.\ processed \\
+\texttt{3038359008641} & Panzani Tomato Paste & 3 & 1 & 3 & 3 & \texttt{cat:meal-kits} & Pure tomato puree; category tag \texttt{meal-kits} forces NOVA~3 \\
+\texttt{4670018009584} & Wakame Banana Chips & 3 & 4 & 4 & --- & \texttt{en:fructose} & Stale stored NOVA~3; replica and all models predict NOVA~4 \\
+\texttt{6005366000309} & Crinkle Cut Beetroot & 4 & 3 & 4 & 4 & \texttt{en:anti-foaming-agent} & Single rare NOVA~4 marker outside top-1500 ingredient vocab \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Analysis F: Interpretability, Rule Alignment, and Counterfactuals}
+Computing multi-class TreeSHAP over 3,000 stratified test products across LightGBM, XGBoost, and CatBoost reveals strong cross-model consensus (Figure~\ref{fig:shap_agree}): Top-20 Jaccard overlap is \textbf{0.905} between LightGBM and XGBoost, \textbf{0.818} between XGBoost and CatBoost, and \textbf{0.739} between LightGBM and CatBoost (compared with only 0.33--0.38 against Random Forest MDI impurity). Class-wise LightGBM TreeSHAP (Figures~\ref{fig:shap_top20}--\ref{fig:shap_bee}) shows each class mirrors OFF's decision hierarchy: absence of \texttt{salt}, \texttt{sugar}, \texttt{starch}, and \texttt{vegetable-oil} pushes toward NOVA~1; missing \texttt{has\_ingredients\_text} and \texttt{cat=en:fats} drive NOVA~2; \texttt{ing=en:salt} with absent NOVA~4 markers drives NOVA~3; and \texttt{ing=en:flavouring}, \texttt{ing=en:monosaccharide}, \texttt{n\_thickener\_emulsifier}, \texttt{n\_colour}, \texttt{add=en:e322}, and \texttt{ing=en:maltodextrin} dominate NOVA~4.
+
+\begin{figure}[H]
+\centering
+\begin{subfigure}[t]{0.49\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{results/figures/explain/shap_model_agreement.png}
+  \caption{Top-20 Jaccard / Spearman agreement across 4 models.}
+  \label{fig:shap_agree}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.49\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{results/figures/explain/group_shap_vs_ablation.png}
+  \caption{Group TreeSHAP shares vs.\ Task A Shapley ablation.}
+  \label{fig:shap_group}
+\end{subfigure}
+\caption{Cross-model feature-importance consensus and group attribution comparison.}
+\end{figure}
+
+Summing $|\text{SHAP}|$ by information group (Figure~\ref{fig:shap_group}) yields \textbf{64.0--65.7\% for \texttt{I}}, \textbf{14.7--19.1\% for \texttt{A}}, \textbf{10.8--14.1\% for \texttt{C}}, \textbf{3.4--3.9\% for \texttt{N}}, and \textbf{1.9--4.5\% for \texttt{M}} across all three boosters. Comparing this with Task~A Shapley ablation illustrates a textbook methodological distinction: Shapley ablation credits \texttt{N} (17.1\%) and \texttt{M} (14.9\%) via proxy correlations on small subsets lacking \texttt{I/C}, whereas TreeSHAP on the full model sees that once \texttt{I}, \texttt{A}, and \texttt{C} are available, \texttt{N} and \texttt{M} contribute under 4.5\% of actual decision log-odds. Meanwhile, held-out permutation importance on fold~0 ($n=5{,}000$; Figure~\ref{fig:perm}) exposes training MDI impurity bias: Random Forest ranks \texttt{ingredients\_n} first by MDI (9.2\% share) despite a negligible 0.0012 validation F1 drop (0.13\% share), and assigns \texttt{ingtext\_svd0} 3.6\% MDI for zero permutation drop ($-0.0001$), while sparse markers (\texttt{ing=en:flavouring} $+0.165$, \texttt{ing=en:salt} $+0.145$, \texttt{n\_thickener\_emulsifier} $+0.114$) drive true generalization.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{results/figures/explain/shap_top20_by_class_lgbm.png}
+\caption{Top 20 LightGBM TreeSHAP features per NOVA class ($n = 3{,}000$ test rows).}
+\label{fig:shap_top20}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{results/figures/explain/shap_beeswarm_lgbm.png}
+\caption{LightGBM TreeSHAP beeswarm distributions across NOVA 1--4.}
+\label{fig:shap_bee}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{results/figures/explain/impurity_vs_permutation.png}
+\caption{Training MDI impurity vs.\ validation fold-0 permutation F1 drop ($n = 5{,}000$).}
+\label{fig:perm}
+\end{figure}
+
+Inspecting the 1-SE pruned Decision Tree (195 leaves, 83 unique split features; Figure~\ref{fig:dt_rule}) confirms the tree directly rediscovered OFF's rule engine: \textbf{51/83 splits are exact OFF markers} and \textbf{10 are structural rule proxies} (73.5\% overall; \textbf{20/25 = 80\%} of top-25 splits). Remarkably, its top left branch isolates \texttt{additives\_n <= 0.5} $\to$ \texttt{ingredients\_n <= 2.5} $\to$ \texttt{has\_\allowbreak ingredients\_\allowbreak text <= 0.5} $\to$ \texttt{cat=en:waters}, automatically recovering OFF's explicit water exception (missing-ingredient waters map to NOVA~1 instead of NOVA~2).
+
+Finally, PDP/ICE perturbations and single-feature counterfactuals over 2,000 NOVA~4 test products (Figures~\ref{fig:pdp}--\ref{fig:cf}) verify causal rule sensitivity: changing continuous nutrients (sugars, salt) or raw counts alone leaves mean $P(\text{NOVA } 4)$ virtually flat around 0.64, whereas toggling a single NOVA~4 marker jumps $P(\text{NOVA } 4)$ by $+0.47$ to $+0.97$ across all three boosters, and dropping \texttt{has\_ingredients\_text} shifts LightGBM $P(\text{NOVA } 2)$ by $+0.238$. Removing \texttt{ing=en:flavouring} alone flips \textbf{143/1,162 (12.3\%)} NOVA~4 products to NOVA~3, followed by \texttt{ing=en:monosaccharide} (42/628), \texttt{ing=en:gluten} (19/97, 19.6\%), \texttt{add=en:e322} (17/404), and \texttt{ing=en:maltodextrin} (10/219).
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{results/figures/explain/tree_vs_rule.png}
+\caption{Pruned Decision Tree top splits classified against OFF markers and top depth 0--2 structure.}
+\label{fig:dt_rule}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\begin{subfigure}[t]{0.57\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{results/figures/explain/pdp_and_sensitivity.png}
+  \caption{PDP/ICE curves, marker toggles, and text-shortcut test.}
+  \label{fig:pdp}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.41\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{results/figures/explain/pivotal_markers.png}
+  \caption{Top pivotal single-feature counterfactual removals.}
+  \label{fig:cf}
+\end{subfigure}
+\caption{Input perturbation sensitivity and single-marker counterfactuals ($n = 2{,}000$ NOVA~4 rows).}
+\end{figure}
+
+\subsection{Interactive Streamlit Application}
+We developed a 5-page Streamlit web application (\texttt{app/streamlit\_app.py} + \texttt{app/pages/}) integrated directly with \texttt{models/feature\_builder.joblib}, all 9 trained models, \texttt{OffNova}, and \texttt{explain\_one()}:
+\begin{enumerate}
+  \item \textbf{Predict:} Live Open Food Facts API v2 barcode lookup (displaying stored NOVA solely for post-hoc comparison), offline curated presets, and manual product form, reporting per-class probabilities, rule-replica markers, all 9 model verdicts side-by-side, and interactive Plotly TreeSHAP drivers. Verified live on three test barcodes: \texttt{3760055458023} (OFF=1, LGBM=1 at 0.998), \texttt{0852953001470} (OFF=3, LGBM=3 at 1.000), and \texttt{0851100003336} (OFF=4, LGBM=4 at 1.000).
+  \item \textbf{Benchmark:} Interactive results table, confusion-matrix inspector, tuning/PCA curves, and Task~C Pareto frontier.
+  \item \textbf{Insights:} Dedicated tabs for Task~A Shapley/ladder visualizations, Task~E error provenance and a filterable OOF mislabel browser, and Task~F SHAP/counterfactual tables.
+  \item \textbf{What-If Lab:} Live counterfactual toggles for additives, ingredient markers, missing ingredient text, and nutrient sliders.
+  \item \textbf{Batch Predict:} CSV upload with downloadable template, bulk scoring via \texttt{FeatureBuilder}, rule-replica comparison, and downloadable predictions.
+\end{enumerate}
+
+% ==============================================================================
+\section{Limitations and Conclusion}
+% ==============================================================================
+
+\begin{itemize}
+  \item \textbf{Rule-derived target vs.\ clinical ground truth:} Because OFF computes NOVA via deterministic tag rules (99.66\% reproduced), a 0.9979 macro-F1 indicates faithful recovery of OFF's rule engine rather than clinical assessment of unlabelled processing methods (e.g., extrusion or ultra-pasteurization absent from ingredient tags).
+  \item \textbf{Vocabulary truncation on rare markers:} Capping multi-hot vocabularies at the top 1,500 ingredients and 300 additives drops tail markers such as \texttt{en:sequestrant} and \texttt{en:anti-foaming-agent}, accounting for most confirmed model errors on live OFF checks.
+  \item \textbf{Crowd-sourced noise and geographic skew:} Non-food items mislabelled NOVA~1, stale pre-taxonomy labels (\texttt{en:wheat-protein}), and missing ingredient panels (72.6\% of NOVA~2) reflect crowd-sourced OFF data quality, while France and the US dominate sample coverage.
+  \item \textbf{Compute subsampling and comparability:} Working with a 300k group sample of 1.09M products and tuning Optuna on 20k--40k subsets reflects 7.6\,GB laptop memory limits; test scores depend on our recipe-group-isolated split and are not directly comparable to ungrouped random splits.
+\end{itemize}
+
+\textbf{Conclusion.} By grounding model benchmarking in OFF's rule provenance and combining Shapley feature ablation, live API error auditing, and multi-booster SHAP/counterfactual explainability, we show that sparse gradient-boosted trees---led by LightGBM at 0.9979 macro-F1---recover the NOVA taxonomy rule with minimal latency, while explaining almost all remaining discrepancies as taxonomy drift, non-food contamination, or single-marker boundaries.
+
+\begin{thebibliography}{9}
+\bibitem{off} Open Food Facts Contributors. \emph{Open Food Facts Product Database} (\texttt{openfoodfacts/product-database}, Hugging Face Parquet export, downloaded 2026-11-19). ODbL 1.0 / DbCL 1.0. \url{https://world.openfoodfacts.org}
+\bibitem{monteiro} Monteiro, C.\,A., Cannon, G., Levy, R.\,B., et al.\ (2019). Ultra-processed foods: what they are and how to identify them. \emph{Public Health Nutrition}, 22(5), 936--941.
+\bibitem{treeshap} Lundberg, S.\,M., Erion, G., Chen, H., et al.\ (2020). From local explanations to global understanding with explainable AI for trees. \emph{Nature Machine Intelligence}, 2, 56--67.
+\bibitem{cleanlab} Northcutt, C., Jiang, L., \& Chuang, I.\ (2021). Confident learning: Estimating uncertainty in dataset labels. \emph{Journal of Artificial Intelligence Research}, 70, 1373--1411.
+\end{thebibliography}
+
+\end{document}

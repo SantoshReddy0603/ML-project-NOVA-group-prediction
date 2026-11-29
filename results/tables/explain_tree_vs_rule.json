@@ -1,0 +1,184 @@
+{
+  "total_nodes": 389,
+  "n_leaves": 195,
+  "max_depth": 35,
+  "unique_split_features": 83,
+  "all_splits_breakdown": {
+    "exact_off_marker": 51,
+    "other_feature": 22,
+    "rule_structural_proxy": 10
+  },
+  "top25_breakdown": {
+    "exact_off_marker": 11,
+    "rule_structural_proxy": 9,
+    "other_feature": 5
+  },
+  "depth3_unique_features": 9,
+  "depth3_breakdown": {
+    "rule_structural_proxy": 5,
+    "exact_off_marker": 2,
+    "other_feature": 2
+  },
+  "top20_features": [
+    {
+      "feature": "additives_n",
+      "group": "A",
+      "impurity_importance": 0.2967560685156186,
+      "n_splits": 1,
+      "off_relation": "rule_structural_proxy",
+      "off_marker_group": null
+    },
+    {
+      "feature": "ing=en:flavouring",
+      "group": "I",
+      "impurity_importance": 0.10589168033277145,
+      "n_splits": 5,
+      "off_relation": "exact_off_marker",
+      "off_marker_group": 4
+    },
+    {
+      "feature": "ingredients_n",
+      "group": "I",
+      "impurity_importance": 0.10178689678045154,
+      "n_splits": 1,
+      "off_relation": "rule_structural_proxy",
+      "off_marker_group": null
+    },
+    {
+      "feature": "has_ingredients_text",
+      "group": "I",
+      "impurity_importance": 0.06268888262976828,
+      "n_splits": 1,
+      "off_relation": "rule_structural_proxy",
+      "off_marker_group": null
+    },
+    {
+      "feature": "ing=en:salt",
+      "group": "I",
+      "impurity_importance": 0.047564117791735354,
+      "n_splits": 3,
+      "off_relation": "exact_off_marker",
+      "off_marker_group": 3
+    },
+    {
+      "feature": "ing=en:monosaccharide",
+      "group": "I",
+      "impurity_importance": 0.04494851538339199,
+      "n_splits": 4,
+      "off_relation": "other_feature",
+      "off_marker_group": null
+    },
+    {
+      "feature": "ing=en:added-sugar",
+      "group": "I",
+      "impurity_importance": 0.035495915692476496,
+      "n_splits": 3,
+      "off_relation": "other_feature",
+      "off_marker_group": null
+    },
+    {
+      "feature": "n_thickener_emulsifier",
+      "group": "A",
+      "impurity_importance": 0.02774023069901988,
+      "n_splits": 1,
+      "off_relation": "rule_structural_proxy",
+      "off_marker_group": null
+    },
+    {
+      "feature": "cat=en:alcoholic-beverages",
+      "group": "C",
+      "impurity_importance": 0.021118767755506477,
+      "n_splits": 3,
+      "off_relation": "exact_off_marker",
+      "off_marker_group": 3
+    },
+    {
+      "feature": "cat=en:fats",
+      "group": "C",
+      "impurity_importance": 0.02098372546080734,
+      "n_splits": 9,
+      "off_relation": "exact_off_marker",
+      "off_marker_group": 2
+    },
+    {
+      "feature": "cat=en:waters",
+      "group": "C",
+      "impurity_importance": 0.02017903666836358,
+      "n_splits": 1,
+      "off_relation": "other_feature",
+      "off_marker_group": null
+    },
+    {
+      "feature": "add=en:e322",
+      "group": "A",
+      "impurity_importance": 0.018393201251806088,
+      "n_splits": 1,
+      "off_relation": "exact_off_marker",
+      "off_marker_group": 4
+    },
+    {
+      "feature": "ing=en:gluten",
+      "group": "I",
+      "impurity_importance": 0.017604779746120784,
+      "n_splits": 8,
+      "off_relation": "exact_off_marker",
+      "off_marker_group": 4
+    },
+    {
+      "feature": "n_colour",
+      "group": "A",
+      "impurity_importance": 0.014653965591710595,
+      "n_splits": 1,
+      "off_relation": "rule_structural_proxy",
+      "off_marker_group": null
+    },
+    {
+      "feature": "ing=en:modified-starch",
+      "group": "I",
+      "impurity_importance": 0.014352276485431723,
+      "n_splits": 4,
+      "off_relation": "exact_off_marker",
+      "off_marker_group": 4
+    },
+    {
+      "feature": "ing=en:vegetable-fiber",
+      "group": "I",
+      "impurity_importance": 0.010752178526513936,
+      "n_splits": 6,
+      "off_relation": "other_feature",
+      "off_marker_group": null
+    },
+    {
+      "feature": "ing=en:maltodextrin",
+      "group": "I",
+      "impurity_importance": 0.009027154175605335,
+      "n_splits": 5,
+      "off_relation": "exact_off_marker",
+      "off_marker_group": 4
+    },
+    {
+      "feature": "n_categories",
+      "group": "C",
+      "impurity_importance": 0.008820178942918734,
+      "n_splits": 4,
+      "off_relation": "rule_structural_proxy",
+      "off_marker_group": null
+    },
+    {
+      "feature": "ing=en:whey",
+      "group": "I",
+      "impurity_importance": 0.008458097770451813,
+      "n_splits": 6,
+      "off_relation": "exact_off_marker",
+      "off_marker_group": 4
+    },
+    {
+      "feature": "n_sweetener",
+      "group": "A",
+      "impurity_importance": 0.00844944966712223,
+      "n_splits": 1,
+      "off_relation": "rule_structural_proxy",
+      "off_marker_group": null
+    }
+  ]
+}

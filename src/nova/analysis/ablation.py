@@ -127,4 +127,5 @@ def ladder(models=None):
 
 
 if __name__ == "__main__":
-    {"subsets": subsets, "ladder": lambda: ladder(sys.argv[2:] or None)}[sys.argv[1]]()
+    from nova.analysis.ablation_plots import main as plots
+    {"subsets": subsets, "ladder": lambda: ladder(sys.argv[2:] or None), "plots": plots}[sys.argv[1]]()
