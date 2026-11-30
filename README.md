@@ -54,6 +54,7 @@ $PY -m nova.analysis.ablation plots   # Task A: Shapley, heatmap, cumulative & L
 $PY -m nova.analysis.efficiency       # Task C: Efficiency Pareto frontier (time, latency, size)
 $PY -m nova.analysis.errors           # Task E: Confusion grid, provenance, OOF flags & live OFF audit
 $PY -m nova.analysis.explain          # Task F: Multi-booster TreeSHAP, permutation, DT vs rule, counterfactuals
+$PY -m nova.analysis.vocab_study      # Does a larger tag vocabulary fix rare-marker errors? (inner fold 0 only)
 
 # 6. Interactive Streamlit UI (loads saved models/*.joblib and results/)
 PYTHONPATH=src streamlit run app/streamlit_app.py
@@ -73,7 +74,7 @@ PYTHONPATH=src streamlit run app/streamlit_app.py
 │   ├── features/                # build.py (shared FeatureBuilder), cache.py
 │   ├── rules/                   # off_nova.py, agreement.py, off_markers.json
 │   ├── models/                  # zoo.py, tune.py, tree_study.py, pca_study.py, train.py, decision.py, evaluate.py
-│   └── analysis/                # style.py, eda.py, ablation.py, ablation_plots.py, efficiency.py, errors.py, explain.py
+│   └── analysis/                # style.py, eda.py, ablation.py, ablation_plots.py, efficiency.py, errors.py, explain.py, vocab_study.py
 ├── results/
 │   ├── results_table.{csv,md}   # Complete test benchmark across all 10 models
 │   ├── metrics/<model>.json     # Per-model test metrics, confusion matrices, OOF-tuned thresholds
