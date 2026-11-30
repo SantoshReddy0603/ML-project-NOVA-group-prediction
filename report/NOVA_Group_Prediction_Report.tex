@@ -559,6 +559,26 @@ We developed a 5-page Streamlit web application (\texttt{app/streamlit\_app.py} 
 
 \textbf{Conclusion.} By grounding model benchmarking in OFF's rule provenance and combining Shapley feature ablation, live API error auditing, and multi-booster SHAP/counterfactual explainability, we show that sparse gradient-boosted trees---led by LightGBM at 0.9979 macro-F1---recover the NOVA taxonomy rule with minimal latency, while explaining almost all remaining discrepancies as taxonomy drift, non-food contamination, or single-marker boundaries.
 
+% ==============================================================================
+\section{Team Contributions}
+% ==============================================================================
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{}p{4.6cm}X@{}}
+\toprule
+\textbf{Member} & \textbf{Contribution} \\
+\midrule
+Gagan Syam Reddy & Problem framing and choice of macro-F1; Open Food Facts dataset acquisition, licence and label provenance; OFF NOVA rule replica (99.66\% label agreement). \\
+Santosh Reddy & Exploratory data analysis; data cleaning and leakage prevention (removal of NOVA columns and tags); recipe-group train/test split with 5 inner folds. \\
+Rishi Kowsik & Feature engineering (N/A/I/C/M groups, 2,569 columns); Optuna tuning, class weighting and missing-value handling; decision-tree pruning study and PCA vs.\ no-PCA study. \\
+Vutukuru Rohith & Benchmark of all nine models and results table; Task~C model efficiency (train time, inference speed, model size); Task~A feature-group ablation and Shapley values. \\
+Malikireddy Sai Ranga Reddy & Task~E error and label-noise analysis, including the live Open Food Facts check; Task~F SHAP interpretability; Streamlit UI; limitations and conclusion. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
 \begin{thebibliography}{9}
 \bibitem{off} Open Food Facts Contributors. \emph{Open Food Facts Product Database} (\texttt{openfoodfacts/product-database}, Hugging Face Parquet export, downloaded 2026-11-19). ODbL 1.0 / DbCL 1.0. \url{https://world.openfoodfacts.org}
 \bibitem{monteiro} Monteiro, C.\,A., Cannon, G., Levy, R.\,B., et al.\ (2019). Ultra-processed foods: what they are and how to identify them. \emph{Public Health Nutrition}, 22(5), 936--941.
