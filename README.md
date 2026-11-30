@@ -4,6 +4,16 @@ Multi-class classification of packaged food products into **NOVA processing grou
 
 ---
 
+## Team
+
+- Gagan Syam Reddy
+- Santosh Reddy
+- Sai Rishi Kowsik
+- Rohith Vutu
+- Malikireddy Sai Ranga Reddy
+
+---
+
 ## Dataset & Provenance
 
 - **Source:** Open Food Facts product database (`openfoodfacts/product-database`, `food.parquet` on Hugging Face)
