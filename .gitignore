@@ -15,11 +15,10 @@ venv/
 *.csv.gz
 models/*.joblib
 
-# Local tooling
-CLAUDE.md
-AGENTS.md
-.claude/
-.build/
+# Local files
+.*/
+/*.md
+!/README.md
 .env
 docs/
 

@@ -6,10 +6,12 @@ Multi-class classification of packaged food products into **NOVA processing grou
 
 ## Team
 
+Team W, PID 1
+
 - Gagan Syam Reddy
 - Santosh Reddy
-- Sai Rishi Kowsik
-- Rohith Vutu
+- Rishi Kowsik
+- Vutukuru Rohith
 - Malikireddy Sai Ranga Reddy
 
 ---

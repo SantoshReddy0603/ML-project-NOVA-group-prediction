@@ -18,7 +18,6 @@ requests>=2.32
 pyyaml>=6.0
 joblib>=1.4
 tqdm>=4.66
-anthropic>=0.40
 pydantic>=2.8
 ipykernel>=6.29
 nbformat>=5.10
