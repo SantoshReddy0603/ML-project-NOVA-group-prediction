@@ -50,7 +50,7 @@ st.dataframe(
             "macro_f1_tuned_rule": lambda v: "—" if pd.isna(v) else f"{v:.4f}",
         }
     ),
-    use_container_width=True,
+    width="stretch",
     hide_index=True,
 )
 
@@ -73,7 +73,7 @@ with col1:
         height=390,
         margin=dict(t=15, b=15),
     )
-    st.plotly_chart(fig_f1, use_container_width=True)
+    st.plotly_chart(fig_f1, width="stretch")
 
 with col2:
     st.subheader("Inspect Model Confusion Matrix")
@@ -86,24 +86,24 @@ with col2:
     cm_df = pd.DataFrame(cm, index=[f"True {i}" for i in (1, 2, 3, 4)], columns=[f"Pred {i}" for i in (1, 2, 3, 4)])
     fig_cm = px.imshow(cm_df, text_auto=True, color_continuous_scale="Blues", aspect="auto")
     fig_cm.update_layout(height=340, margin=dict(t=15, b=15), coloraxis_showscale=False)
-    st.plotly_chart(fig_cm, use_container_width=True)
+    st.plotly_chart(fig_cm, width="stretch")
 
 st.subheader("Task C: Model Efficiency Pareto Frontier")
 pareto_fig = FIGURES / "efficiency" / "pareto_frontier.png"
 if pareto_fig.exists():
-    st.image(str(pareto_fig), use_container_width=True)
+    st.image(str(pareto_fig), width="stretch")
 pareto_df = load_table("tables/efficiency_pareto.csv")
 if pareto_df is not None:
     with st.expander("Pareto Optimality Table"):
-        st.dataframe(pareto_df, use_container_width=True, hide_index=True)
+        st.dataframe(pareto_df, width="stretch", hide_index=True)
 
 st.subheader("Decision Tree Pruning & PCA Pipeline Studies")
 c_dt, c_pca = st.columns(2)
 with c_dt:
     dt_img = FIGURES / "models" / "decision_tree_tuning.png"
     if dt_img.exists():
-        st.image(str(dt_img), caption="1-SE depth & cost-complexity pruning curves", use_container_width=True)
+        st.image(str(dt_img), caption="1-SE depth & cost-complexity pruning curves", width="stretch")
 with c_pca:
     pca_img = FIGURES / "models" / "pca_study.png"
     if pca_img.exists():
-        st.image(str(pca_img), caption="Explained variance & PCA impact on LogReg vs LightGBM", use_container_width=True)
+        st.image(str(pca_img), caption="Explained variance & PCA impact on LogReg vs LightGBM", width="stretch")

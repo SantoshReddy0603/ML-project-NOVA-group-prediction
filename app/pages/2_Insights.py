@@ -26,7 +26,7 @@ tab_a, tab_e, tab_f = st.tabs([
 def show_fig(subpath, caption=""):
     p = FIGURES / subpath
     if p.exists():
-        st.image(str(p), caption=caption, use_container_width=True)
+        st.image(str(p), caption=caption, width="stretch")
     else:
         st.warning(f"Figure not found yet: {p}")
 
@@ -61,7 +61,7 @@ with tab_a:
     ladder_df = load_table("tables/ablation_ladder.csv")
     if ladder_df is not None:
         with st.expander("Raw Ablation Ladder Table"):
-            st.dataframe(ladder_df, use_container_width=True, hide_index=True)
+            st.dataframe(ladder_df, width="stretch", hide_index=True)
 
 with tab_e:
     st.subheader("Error Provenance & Model-Family Differences")
@@ -90,12 +90,12 @@ with tab_e:
     audit_df = load_table("tables/errors_off_live_audit.csv")
     if audit_df is not None:
         with st.expander("Live Open Food Facts Verification Audit (50 Flagged Products)"):
-            st.dataframe(audit_df, use_container_width=True, hide_index=True)
+            st.dataframe(audit_df, width="stretch", hide_index=True)
 
     cs_df = load_table("tables/errors_case_studies.csv")
     if cs_df is not None:
         with st.expander("NOVA 2 vs 3 & NOVA 3 Boundary Case Studies"):
-            st.dataframe(cs_df, use_container_width=True, hide_index=True)
+            st.dataframe(cs_df, width="stretch", hide_index=True)
 
     st.subheader("Flagged Likely Mislabels Browser (Confident Learning on 3-Booster OOF)")
     flagged = load_table("tables/errors_flagged_oof.csv")
@@ -125,7 +125,7 @@ with tab_e:
                 "code", "product_name", "stored_nova", "ens_pred", "ens_conf",
                 "n_boosters_agree", "replica", "replica_matches_ens", "deciding_markers", "ingredients_text",
             ]].head(200),
-            use_container_width=True,
+            width="stretch",
             hide_index=True,
         )
 
@@ -157,4 +157,4 @@ with tab_f:
     cf_df = load_table("tables/explain_counterfactuals.csv")
     if cf_df is not None:
         with st.expander("Single-Feature Removal Counterfactuals (2,000 NOVA 4 Test Products)"):
-            st.dataframe(cf_df.head(50), use_container_width=True, hide_index=True)
+            st.dataframe(cf_df.head(50), width="stretch", hide_index=True)

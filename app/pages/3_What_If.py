@@ -140,8 +140,8 @@ with c_res:
     fig.add_bar(name="Perturbed", x=comp_df["NOVA"], y=comp_df["Perturbed"], marker_color="#eb6834")
     fig.update_layout(barmode="group", yaxis_range=[0, 1.05], height=330, margin=dict(t=20, b=20),
                       yaxis_title="LightGBM Probability")
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
     st.markdown("#### Perturbed Top TreeSHAP Drivers")
     drv = pd.DataFrame(mod_res["shap"]["top_drivers"])
-    st.dataframe(drv, use_container_width=True, hide_index=True)
+    st.dataframe(drv, width="stretch", hide_index=True)

@@ -104,9 +104,9 @@ if uploaded is not None:
         text_auto=True,
     )
     fig.update_layout(showlegend=False, height=280, margin=dict(t=15, b=15))
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
-    st.dataframe(out_df, use_container_width=True, hide_index=True)
+    st.dataframe(out_df, width="stretch", hide_index=True)
     st.download_button(
         "Download Predictions CSV",
         data=out_df.to_csv(index=False),
