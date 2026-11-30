@@ -67,7 +67,7 @@ if input_mode == "Live OFF Barcode Lookup":
     with c2:
         st.write("")
         st.write("")
-        fetch_clicked = st.button("Lookup & Predict", type="primary", use_container_width=True)
+        fetch_clicked = st.button("Lookup & Predict", type="primary", width="stretch")
 
     if fetch_clicked or "last_barcode_data" not in st.session_state:
         try:
@@ -214,7 +214,7 @@ if product_dict is not None:
             color="NOVA", color_discrete_map={f"NOVA {i}": NOVA_COLORS[i] for i in (1, 2, 3, 4)},
         )
         fig_p.update_layout(showlegend=False, yaxis_range=[0, 1.08], height=330, margin=dict(t=15, b=15))
-        st.plotly_chart(fig_p, use_container_width=True)
+        st.plotly_chart(fig_p, width="stretch")
 
         st.markdown("#### Rule Replica Markers Found")
         markers_flat = []
@@ -222,7 +222,7 @@ if product_dict is not None:
             for kind, tag in items:
                 markers_flat.append({"Marker NOVA": g, "Source": kind, "Tag": tag})
         if markers_flat:
-            st.dataframe(pd.DataFrame(markers_flat), use_container_width=True, hide_index=True)
+            st.dataframe(pd.DataFrame(markers_flat), width="stretch", hide_index=True)
         else:
             st.write("No NOVA 2/3/4 markers found -> defaults to NOVA 1 (unless abstained).")
 
@@ -248,7 +248,7 @@ if product_dict is not None:
             height=420,
             margin=dict(t=15, b=20, l=10, r=40),
         )
-        st.plotly_chart(fig_s, use_container_width=True)
+        st.plotly_chart(fig_s, width="stretch")
 
     st.markdown("#### All 9 Benchmark Models Side-by-Side")
     all_df = res["all_models_df"].copy()
@@ -259,6 +259,6 @@ if product_dict is not None:
         all_df[["label", "pred_nova", "confidence", "p1", "p2", "p3", "p4", "Matches OFF"]].style.format(
             {"confidence": "{:.2%}", "p1": "{:.3f}", "p2": "{:.3f}", "p3": "{:.3f}", "p4": "{:.3f}"}
         ),
-        use_container_width=True,
+        width="stretch",
         hide_index=True,
     )
